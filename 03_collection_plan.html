@@ -762,7 +762,7 @@ async function build() {
     const g = box(w + 0.02, h * 0.55, d + 0.02, M(0xa9bfdc, { transparent: true, opacity: 0.55, roughness: 0.2 })); g.position.set(x, h * 0.55, z); scene.add(g);
   });
 
-  // 유리 엘리베이터 샤프트(지붕 ~ 최하층)와 엘리베이터 칸
+  // 유리 엘리베이터 샤프트(지붕 ~ 최하층)와 엘리베이터 카
   const shaftH = ROOF - BOT;
   const shaft = box(0.9, shaftH, 0.9, M(0xbfd6e6, { transparent: true, opacity: 0.28, roughness: 0.1, depthWrite: false }));
   shaft.position.set(EV_X, BOT + shaftH / 2, DP / 2 - 0.55); scene.add(shaft);
@@ -1056,7 +1056,7 @@ async function build() {
       if (k >= 1) tween = null;
     }
     controls.update();
-    // 엘리베이터 칸
+    // 엘리베이터 카
     if (!REDUCED) {
       const ty = evTo ? carStop(evTo) : (FH('00') * 0.2 + (BOT - FH('00') * 0.2) * (0.5 - 0.5 * Math.cos(now / 9000)));
       evCar.position.y += (ty - evCar.position.y) * Math.min(1, dt * (evTo ? 2.2 : 6));
