@@ -577,6 +577,15 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 .tw-nb a b{font-size:13px}
 .tw-elev{order:0}
 @media (max-width:900px){.tw-dc .tw-pane{max-height:62vh;overflow:auto;padding-right:2px}}
+.tw-pcs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tw-pcl{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;text-decoration:none;color:var(--text);border:2px solid #1f2224;border-radius:10px;padding:6px 9px;background:#fff4d6;box-shadow:2px 2px 0 #1f2224}
+.tw-pcl.b3{background:#e3f4ea}
+.tw-pcl i{grid-row:span 2;font-style:normal;font-size:20px}
+.tw-pcl b{font-size:12.5px;line-height:1.3}
+.tw-pcl span{font-size:11px;color:var(--muted);line-height:1.35}
+.tw-pcl:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 #1f2224}
+.tw-open{font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none;border:1.5px solid #1f2224;border-radius:7px;padding:4px 8px;background:#fff4d6;color:#1f2224}
+@media (max-width:600px){.tw-pcs{grid-template-columns:1fr}}
 
 </style>
 <section class="tower tw-idx" id="tower" data-floor="00" aria-label="Findata 集团 数据中心 — 建筑指南">
@@ -591,6 +600,7 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 <aside class="tw-panel tw-dc" aria-label="地上1层数据中心指南">
 <p class="tw-co"><b>Findata 集团</b> 汝矣岛地下数据中心 · <span>FinData Group</span></p>
 <div class="tw-fl"><span class="tw-badge" style="--c:#5d6278">1F</span><div><h2>数据中心</h2><p class="tw-en">Data Center Desk · 地上1层 · 分析部门在楼下（B1~B15）</p></div></div>
+<div class="tw-pcs"><a class="tw-pcl" href="https://adminmrobo.github.io/ahnboat_lab_cover_status/practice_cards.html?all=1" target="_blank" rel="noopener"><i>🎫</i><b>Sia·Moa 的数据实践卡</b><span>用这里的数据亲自验证其他研究室模型的 16 张卡</span></a><a class="tw-pcl b3" href="https://adminmrobo.github.io/ahn_boat_lab_town/?floor=B3" target="_blank" rel="noopener"><i>🛗</i><b>实验小镇地下3层数据实践室</b><span>小春和 Moa 引导，X1~X3 担任实践助教</span></a></div>
 <div class="tw-tabs" role="tablist" aria-label="1层数据中心窗口"><button type="button" role="tab" id="twt-inv" aria-controls="twp-inv" aria-selected="true">数据清单</button><button type="button" role="tab" id="twt-colab" aria-controls="twp-colab" aria-selected="false" tabindex="-1">用 Colab 获取</button><button type="button" role="tab" id="twt-dir" aria-controls="twp-dir" aria-selected="false" tabindex="-1">楼下指南</button></div>
 <div class="tw-pane" role="tabpanel" id="twp-inv" aria-labelledby="twt-inv"><p class="tw-tip">共 17 个文件 · 合计 219,859 行。 <a href="https://github.com/fintech-data" target="_blank" rel="noopener">fintech-data</a>的公开数据已复制到本仓库的 <code>data/</code> 文件夹。 <b>B1·B2…</b>是使用该数据的地下楼层（讲次），<b>实践 A~F</b>是实践篇 #01 的数据包。行数和列数在构建时直接从文件中统计。</p><ol class="tw-dsl"><li class="tw-ds"><div class="tw-dsi"><b>Bank_customers_data.csv</b><span>信用卡客户20列与流失标记</span><small>Revolution · 10,127行 × 21列 · 1.2MB</small><p class="tw-fls"><a href="01_fintech_industry.html" style="--c:#3f5fa8" title="第01课 · 金融科技产业认知与金融科技数据">B1</a><a href="04_analysis_concepts.html" style="--c:#2563c9" title="第04课 · 数据分析概念入门">B4</a><a href="05_preprocessing.html" style="--c:#a8329f" title="第05课 · 分类模型（1）— Colab 与数据预处理">B5</a><a href="06_knn_svm.html" style="--c:#b77800" title="第06课 · 数据分析实操 — KNN·SVM·划分·标准化">B6</a><a href="07_model_evaluation.html" style="--c:#14899a" title="第07课 · 数据分析模型的评估">B7</a><a href="10_logistic_tree.html" style="--c:#138a52" title="第10回 · 数据分析模型：回归模型（2）——逻辑回归·决策树·特征工程">B10</a><span class="tw-ho" title="实践篇 #01 数据包">实践 A</span></p></div><div class="tw-act"><button type="button" data-copy="import pandas as pd
 bank = pd.read_csv(&#x27;https://raw.githubusercontent.com/adminmrobo/fintech_data_analysis/main/data/Revolution/Bank_customers_data.csv&#x27;)

@@ -213,6 +213,29 @@ def _floor_data(f):
     return ('<h3>이 층에서 쓰는 데이터</h3><p class="tw-tip">1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.</p>'
             f'<ul class="tw-use">{li}</ul>{nbl}')
 
+# ── 시아·모아의 데이터 실습 카드(ahnboat_lab_cover_status practice_cards.html) · 랩타운 지하 3층 데이터 실습실 ──
+PC_PAGE = 'https://adminmrobo.github.io/ahnboat_lab_cover_status/practice_cards.html'
+LT_B3 = 'https://adminmrobo.github.io/ahn_boat_lab_town/?floor=B3'
+def _pcards():
+    try:
+        import practice_cards_data as PCD
+    except Exception:
+        return []
+    cat = [k for k, _ in PCD.CATS]; lev = dict(PCD.LEVELS)
+    cs = sorted(PCD.L, key=lambda c: (c['level'], cat.index(c['cat'])))
+    return [dict(no=f'P-{i + 1:02d}', key=c['key'], short=c['short'], level=c['level'], lname=lev[c['level']], floors=c['floors']) for i, c in enumerate(cs)]
+PCARDS = _pcards()
+
+def _pc_links():
+    return (f'<div class="tw-pcs"><a class="tw-pcl" href="{PC_PAGE}?all=1" target="_blank" rel="noopener"><i>🎫</i><b>시아·모아의 데이터 실습 카드</b><span>여기 데이터로 다른 연구실 콘텐츠의 모델을 직접 검증하는 카드 {len(PCARDS)}장</span></a>'
+            f'<a class="tw-pcl b3" href="{LT_B3}" target="_blank" rel="noopener"><i>🛗</i><b>랩타운 지하 3층 데이터 실습실</b><span>하루·모아가 안내하고 X1~X3가 실습 조교로 도와요</span></a></div>')
+
+def _floor_cards(f):
+    cs = [c for c in PCARDS if f['key'] in c['floors']]
+    if not cs: return ''
+    li = ''.join(f'<li><div><code>{c["no"]}</code><span>{e(c["short"])} · Lv.{c["level"]} {e(c["lname"])}</span></div><a class="tw-open" href="{PC_PAGE}?all=1#{c["key"]}" target="_blank" rel="noopener">카드 열기 ↗</a></li>' for c in cs)
+    return f'<h3>이 층과 이어진 실습 카드</h3><p class="tw-tip">시아·모아의 데이터 실습 카드에서 이 층의 데이터로 다른 연구실의 모델을 검증해 봐요.</p><ul class="tw-use">{li}</ul>'
+
 def _data(cur):
     fl = [dict(key=f['key'], label=f['label'], dept=f['dept'], en=f['en'], branch=f['branch'], title=f['title'], ep=f['ep'], file=f['file'],
                biz=f['biz'], color=f['color'], rooms=[dict(id=a, name=b, sec=c) for a, b, c in f['rooms']]) for f in FLOORS]
@@ -240,7 +263,7 @@ def _panel_floor(f):
             f'<p class="tw-biz">{e(f["biz"])}</p>\n'
             f'<nav class="tw-elev" aria-label="엘리베이터 — 층 이동">{"".join(el)}</nav>\n'
             f'<h3>이 층 둘러보는 순서</h3>\n<p class="tw-tip">{first}</p>\n<ol class="tw-route">{_route_items(f)}</ol>\n'
-            f'{_floor_data(f)}\n</aside>')
+            f'{_floor_data(f)}\n{_floor_cards(f)}\n</aside>')
 
 def _panel_index(f):
     rows = [f'<li data-k="00" class="here"><a href="#three"><span class="tw-badge" style="--c:{f["color"]}">1F</span><b>데이터 센터 · 안내 데스크</b><span>지금 계신 곳 · 이 목차 쪽</span></a></li>']
@@ -249,6 +272,7 @@ def _panel_index(f):
     return (f'<aside class="tw-panel tw-dc" aria-label="1F 데이터 센터 안내">\n'
             f'<p class="tw-co"><b>{e(COMPANY["ko"])}</b> {e(COMPANY["hq"])} · <span>{e(COMPANY["en"])}</span></p>\n'
             f'<div class="tw-fl"><span class="tw-badge" style="--c:{f["color"]}">1F</span><div><h2>데이터 센터</h2><p class="tw-en">Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)</p></div></div>\n'
+            f'{_pc_links()}\n'
             '<div class="tw-tabs" role="tablist" aria-label="1층 데이터 센터 창구">'
             '<button type="button" role="tab" id="twt-inv" aria-controls="twp-inv" aria-selected="true">데이터 내역서</button>'
             '<button type="button" role="tab" id="twt-colab" aria-controls="twp-colab" aria-selected="false" tabindex="-1">Colab으로 받기</button>'

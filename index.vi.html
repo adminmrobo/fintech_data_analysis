@@ -577,6 +577,15 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 .tw-nb a b{font-size:13px}
 .tw-elev{order:0}
 @media (max-width:900px){.tw-dc .tw-pane{max-height:62vh;overflow:auto;padding-right:2px}}
+.tw-pcs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tw-pcl{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;text-decoration:none;color:var(--text);border:2px solid #1f2224;border-radius:10px;padding:6px 9px;background:#fff4d6;box-shadow:2px 2px 0 #1f2224}
+.tw-pcl.b3{background:#e3f4ea}
+.tw-pcl i{grid-row:span 2;font-style:normal;font-size:20px}
+.tw-pcl b{font-size:12.5px;line-height:1.3}
+.tw-pcl span{font-size:11px;color:var(--muted);line-height:1.35}
+.tw-pcl:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 #1f2224}
+.tw-open{font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none;border:1.5px solid #1f2224;border-radius:7px;padding:4px 8px;background:#fff4d6;color:#1f2224}
+@media (max-width:600px){.tw-pcs{grid-template-columns:1fr}}
 
 </style>
 <section class="tower tw-idx" id="tower" data-floor="00" aria-label="Nhóm Pindata trung tâm dữ liệu — hướng dẫn tòa nhà">
@@ -591,6 +600,7 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 <aside class="tw-panel tw-dc" aria-label="Hướng dẫn trung tâm dữ liệu tầng 1">
 <p class="tw-co"><b>Nhóm Pindata</b> Trung tâm dữ liệu ngầm Yeouido · <span>FinData Group</span></p>
 <div class="tw-fl"><span class="tw-badge" style="--c:#5d6278">1F</span><div><h2>Trung tâm dữ liệu</h2><p class="tw-en">Data Center Desk · Tầng 1 · Các phòng phân tích ở tầng dưới (B1–B15)</p></div></div>
+<div class="tw-pcs"><a class="tw-pcl" href="https://adminmrobo.github.io/ahnboat_lab_cover_status/practice_cards.html?all=1" target="_blank" rel="noopener"><i>🎫</i><b>Thẻ thực hành dữ liệu của Sia & Moa</b><span>16 thẻ để kiểm chứng mô hình của phòng lab khác bằng dữ liệu này</span></a><a class="tw-pcl b3" href="https://adminmrobo.github.io/ahn_boat_lab_town/?floor=B3" target="_blank" rel="noopener"><i>🛗</i><b>Phòng thực hành dữ liệu B3 ở Lab Town</b><span>Haru và Moa dẫn đường, X1–X3 là trợ giảng thực hành</span></a></div>
 <div class="tw-tabs" role="tablist" aria-label="Quầy trung tâm dữ liệu tầng 1"><button type="button" role="tab" id="twt-inv" aria-controls="twp-inv" aria-selected="true">Bảng kê dữ liệu</button><button type="button" role="tab" id="twt-colab" aria-controls="twp-colab" aria-selected="false" tabindex="-1">Tải vào Colab</button><button type="button" role="tab" id="twt-dir" aria-controls="twp-dir" aria-selected="false" tabindex="-1">Các tầng dưới</button></div>
 <div class="tw-pane" role="tabpanel" id="twp-inv" aria-labelledby="twt-inv"><p class="tw-tip">17 tệp · tổng 219,859 dòng. <a href="https://github.com/fintech-data" target="_blank" rel="noopener">fintech-data</a>: dữ liệu công khai được sao chép vào thư mục <code>data/</code> của kho này. <b>B1·B2…</b> là các tầng hầm (buổi học) dùng dữ liệu đó, <b>Thực hành A–F</b> là các gói của Thực hành #01. Số dòng · cột được đếm trực tiếp từ tệp khi build.</p><ol class="tw-dsl"><li class="tw-ds"><div class="tw-dsi"><b>Bank_customers_data.csv</b><span>Khách hàng thẻ tín dụng: 20 cột và nhãn rời bỏ</span><small>Revolution · 10,127 dòng × 21 cột · 1.2MB</small><p class="tw-fls"><a href="01_fintech_industry.html" style="--c:#3f5fa8" title="Buổi 01 · Hiểu về ngành fintech và dữ liệu fintech">B1</a><a href="04_analysis_concepts.html" style="--c:#2563c9" title="Buổi 04 · Hiểu khái niệm phân tích dữ liệu">B4</a><a href="05_preprocessing.html" style="--c:#a8329f" title="Buổi 05 · Mô hình phân loại (1) — Colab và tiền xử lý dữ liệu">B5</a><a href="06_knn_svm.html" style="--c:#b77800" title="Buổi 06 · Thực hành phân tích dữ liệu — KNN·SVM·chia·chuẩn hóa">B6</a><a href="07_model_evaluation.html" style="--c:#14899a" title="Buổi 07 · Đánh giá mô hình phân tích dữ liệu">B7</a><a href="10_logistic_tree.html" style="--c:#138a52" title="Bài 10 · Mô hình phân tích dữ liệu: Mô hình hồi quy (2) — Logistic·cây quyết định·kỹ thuật đặc trưng">B10</a><span class="tw-ho" title="Gói Thực hành #01">Thực hành A</span></p></div><div class="tw-act"><button type="button" data-copy="import pandas as pd
 bank = pd.read_csv(&#x27;https://raw.githubusercontent.com/adminmrobo/fintech_data_analysis/main/data/Revolution/Bank_customers_data.csv&#x27;)

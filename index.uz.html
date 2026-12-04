@@ -577,6 +577,15 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 .tw-nb a b{font-size:13px}
 .tw-elev{order:0}
 @media (max-width:900px){.tw-dc .tw-pane{max-height:62vh;overflow:auto;padding-right:2px}}
+.tw-pcs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tw-pcl{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;text-decoration:none;color:var(--text);border:2px solid #1f2224;border-radius:10px;padding:6px 9px;background:#fff4d6;box-shadow:2px 2px 0 #1f2224}
+.tw-pcl.b3{background:#e3f4ea}
+.tw-pcl i{grid-row:span 2;font-style:normal;font-size:20px}
+.tw-pcl b{font-size:12.5px;line-height:1.3}
+.tw-pcl span{font-size:11px;color:var(--muted);line-height:1.35}
+.tw-pcl:hover{transform:translate(-1px,-1px);box-shadow:3px 3px 0 #1f2224}
+.tw-open{font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none;border:1.5px solid #1f2224;border-radius:7px;padding:4px 8px;background:#fff4d6;color:#1f2224}
+@media (max-width:600px){.tw-pcs{grid-template-columns:1fr}}
 
 </style>
 <section class="tower tw-idx" id="tower" data-floor="00" aria-label="Pindata guruhi maʼlumotlar markazi — bino yoʻriqnomasi">
@@ -591,6 +600,7 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 <aside class="tw-panel tw-dc" aria-label="Birinchi qavat maʼlumotlar markazi yoʻriqnomasi">
 <p class="tw-co"><b>Pindata guruhi</b> Yeouido yer osti maʼlumotlar markazi · <span>FinData Group</span></p>
 <div class="tw-fl"><span class="tw-badge" style="--c:#5d6278">1F</span><div><h2>Maʼlumotlar markazi</h2><p class="tw-en">Data Center Desk · Birinchi qavat · Tahlil boʻlimlari pastda (B1–B15)</p></div></div>
+<div class="tw-pcs"><a class="tw-pcl" href="https://adminmrobo.github.io/ahnboat_lab_cover_status/practice_cards.html?all=1" target="_blank" rel="noopener"><i>🎫</i><b>Sia va Moaning maʼlumot amaliyoti kartalari</b><span>Shu maʼlumot bilan boshqa laboratoriyalar modelini tekshiradigan 16 ta karta</span></a><a class="tw-pcl b3" href="https://adminmrobo.github.io/ahn_boat_lab_town/?floor=B3" target="_blank" rel="noopener"><i>🛗</i><b>Laboratoriya shaharchasi B3 maʼlumot amaliyoti xonasi</b><span>Haru va Moa yoʻl koʻrsatadi, X1–X3 amaliyot yordamchilari</span></a></div>
 <div class="tw-tabs" role="tablist" aria-label="1-qavat maʼlumotlar markazi darchasi"><button type="button" role="tab" id="twt-inv" aria-controls="twp-inv" aria-selected="true">Maʼlumotlar roʻyxati</button><button type="button" role="tab" id="twt-colab" aria-controls="twp-colab" aria-selected="false" tabindex="-1">Colabga yuklash</button><button type="button" role="tab" id="twt-dir" aria-controls="twp-dir" aria-selected="false" tabindex="-1">Pastki qavatlar</button></div>
 <div class="tw-pane" role="tabpanel" id="twp-inv" aria-labelledby="twt-inv"><p class="tw-tip">17 ta fayl · jami 219,859 qator. <a href="https://github.com/fintech-data" target="_blank" rel="noopener">fintech-data</a> ochiq maʼlumotlari ushbu omborning <code>data/</code> papkasiga nusxalangan. <b>B1·B2…</b> — shu maʼlumotdan foydalanadigan yer osti qavatlari (mashgʻulotlar), <b>Amaliyot A–F</b> — Amaliyot #01 toʻplamlari. Qator va ustunlar soni qurishda fayldan bevosita sanaladi.</p><ol class="tw-dsl"><li class="tw-ds"><div class="tw-dsi"><b>Bank_customers_data.csv</b><span>Kredit karta mijozlari: 20 ustun va ketish belgisi</span><small>Revolution · 10,127 qator × 21 ustun · 1.2MB</small><p class="tw-fls"><a href="01_fintech_industry.html" style="--c:#3f5fa8" title="1-dars · Fintech sanoatini tushunish va fintech maʼlumoti">B1</a><a href="04_analysis_concepts.html" style="--c:#2563c9" title="4-dars · Ma&#x27;lumot tahlili tushunchalarini o&#x27;zlashtirish">B4</a><a href="05_preprocessing.html" style="--c:#a8329f" title="5-dars · Tasniflash modeli (1) — Colab va ma’lumotni qayta ishlash">B5</a><a href="06_knn_svm.html" style="--c:#b77800" title="6-dars · Ma&#x27;lumot tahlili amaliyoti — KNN, SVM, bo&#x27;lish, standartlash">B6</a><a href="07_model_evaluation.html" style="--c:#14899a" title="7-dars · Ma’lumot tahlili modelini baholash">B7</a><a href="10_logistic_tree.html" style="--c:#138a52" title="10-dars · Maʼlumot tahlili modeli: regressiya modeli (2) — logistik·qaror daraxti·xususiyat muhandisligi">B10</a><span class="tw-ho" title="Amaliyot #01 toʻplami">Amaliyot A</span></p></div><div class="tw-act"><button type="button" data-copy="import pandas as pd
 bank = pd.read_csv(&#x27;https://raw.githubusercontent.com/adminmrobo/fintech_data_analysis/main/data/Revolution/Bank_customers_data.csv&#x27;)
