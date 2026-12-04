@@ -1,5 +1,5 @@
-/* 핀데이터 그룹 본사 타워 — 3D 첫 화면 (흰 연구실 테마에 맞춤) */
-.tower{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#eef3fb 0%,#f8fafd 60%,#fff 100%)}
+/* 핀데이터 그룹 지하 데이터센터 — 3D 첫 화면 (흰 연구실 테마에 맞춤) */
+.tower{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#eef3fb 0%,#f6f4f0 30%,#efe9e1 100%)}
 .tw-stage{position:relative;height:min(78vh,720px);min-height:460px;overflow:hidden}
 .tw-cv{position:absolute;inset:0}
 .tw-cv canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
@@ -80,3 +80,42 @@
 .tw-go3d{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:12px 18px;border-radius:999px;border:1px solid #9ab0d0;background:#fff;color:#1f3a63;font:600 15px/1.2 inherit;cursor:pointer;white-space:nowrap;box-shadow:0 2px 10px rgba(30,60,110,.12)}
 .tw-light .tw-stage{height:200px;min-height:200px}
 .tw-light .tw-tools{display:none}
+
+/* 1F 데이터 센터 창구: 탭 · 데이터 내역서 · Colab */
+.tw-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;position:sticky;top:-20px;z-index:2;background:#fff;padding:6px 0;margin:0 -2px}
+.tw-tabs button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--rule);background:var(--panel);color:var(--muted);border-radius:8px;padding:7px 4px;cursor:pointer}
+.tw-tabs button[aria-selected=true]{background:var(--seq);border-color:var(--seq);color:#fff}
+.tw-pane{display:flex;flex-direction:column;gap:8px}
+.tw-pane[hidden]{display:none}
+.tw-pane code,.tw-panel code{font-size:12px;background:var(--panel2);border-radius:4px;padding:0 4px}
+.tw-dsl,.tw-use,.tw-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.tw-ds{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;border:1px solid var(--rule);border-radius:9px;padding:7px 9px;background:#fff}
+.tw-dsi{min-width:0;display:flex;flex-direction:column}
+.tw-dsi b{font-size:13px;overflow-wrap:anywhere}
+.tw-dsi span{font-size:12px;color:#3a3f55}
+.tw-dsi small{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tw-fls{margin:3px 0 0;display:flex;flex-wrap:wrap;gap:3px}
+.tw-fls a,.tw-ho{font-size:11px;font-weight:700;line-height:1;padding:3px 5px;border-radius:5px;text-decoration:none}
+.tw-fls a{color:#fff;background:var(--c)}
+.tw-ho{color:var(--muted);border:1px dashed var(--rule)}
+.tw-act{display:flex;flex-direction:column;gap:4px}
+.tw-act button,.tw-act a,.tw-use button,.tw-code button{font:inherit;font-size:12px;white-space:nowrap;text-align:center;border:1px solid var(--rule);border-radius:7px;padding:5px 8px;background:#fff;color:var(--text);text-decoration:none;cursor:pointer}
+.tw-act button,.tw-use button,.tw-code button{border-color:#f2a516;background:#fff7e6;color:#7a4b00;font-weight:700}
+.tw-act button:hover,.tw-use button:hover,.tw-code button:hover{background:#ffe9b8}
+.tw-act a:hover{border-color:var(--seq)}
+.tw-act button.ok,.tw-use button.ok,.tw-code button.ok{background:#138a52;border-color:#138a52;color:#fff}
+.tw-dup{font-size:12px;color:var(--muted)}
+.tw-dup ul{margin:4px 0 0;padding-left:18px}
+.tw-btn{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:#fff;background:#e8710a;border-radius:8px;padding:6px 11px;margin:2px 0}
+.tw-btn:hover{background:#c95f04}
+.tw-steps>li{font-size:13px;border-left:3px solid #f2a516;padding:4px 0 4px 10px}
+.tw-code{position:relative;margin-top:6px}
+.tw-code pre{margin:0;max-height:220px;overflow:auto;background:#1d2433;color:#e6edf7;border-radius:8px;padding:10px 10px 10px 12px;font-size:11px;line-height:1.5;white-space:pre}
+.tw-code button{position:absolute;right:6px;top:6px}
+.tw-use li{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;border:1px solid var(--rule);border-radius:8px;padding:6px 8px;background:#fff}
+.tw-use li div{display:flex;flex-direction:column;min-width:0}
+.tw-use li code{overflow-wrap:anywhere}
+.tw-use li span{font-size:12px;color:var(--muted)}
+.tw-nb a b{font-size:13px}
+.tw-elev{order:0}
+@media (max-width:900px){.tw-dc .tw-pane{max-height:62vh;overflow:auto;padding-right:2px}}
