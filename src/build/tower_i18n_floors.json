@@ -1,0 +1,2876 @@
+{
+ "en": {
+  "00": {
+   "dept": "Lobby · information desk",
+   "en": "Lobby & Directory",
+   "branch": "Yeouido headquarters",
+   "title": "Contents — Fundamentals of Fintech Data Analysis",
+   "ep": "Contents",
+   "biz": "The lobby of the headquarters tower. Pick a department (session) from the floor directory to go up to that floor.",
+   "rooms": [
+    "Information desk",
+    "Floor directory",
+    "One-line key points board",
+    "Overall situation room",
+    "Concept staircase",
+    "Data warehouse",
+    "Team lounge",
+    "Document archive"
+   ],
+   "secs": [
+    "3-line summary",
+    "Session map",
+    "One-line key points collection",
+    "Overall dashboard",
+    "Concept flow",
+    "Practice data",
+    "Team · How to use",
+    "Sources and principles"
+   ]
+  },
+  "01": {
+   "dept": "Fintech Strategy Planning Office",
+   "en": "Fintech Strategy",
+   "branch": "Partner branch Seoul",
+   "title": "Understanding the Fintech Industry and Fintech Data",
+   "ep": "Session 01",
+   "biz": "This office sorts out how fintech differs from traditional finance and what data internet banks, simple payments, and robo-advisors use to make money.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Bank comparison meeting room",
+    "Payment flow dashboard",
+    "Customer data reading room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① What is fintech",
+    "Step ② Business model",
+    "Step ③ Fintech data",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "02": {
+   "dept": "Data Collection Team",
+   "en": "Data Acquisition",
+   "branch": "Partner branch Singapore",
+   "title": "Fintech Data Collection Techniques",
+   "ep": "Session 02",
+   "biz": "This is the team that gathers data through surveys, Open APIs, public datasets, and web scraping, and checks whether personal information is adequately protected.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Data map room",
+    "Collection method lab",
+    "Privacy inspection room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Data characteristics",
+    "Step ② Collection techniques",
+    "Step ③ Collection considerations",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "03": {
+   "dept": "Data Planning Office",
+   "en": "Data Planning",
+   "branch": "Partner branch London",
+   "title": "Preparing data for analysis — collection planning",
+   "ep": "Session 03",
+   "biz": "This is the department that sets analysis goals first, then writes the plan for what to collect, how often, and from where.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Planning room",
+    "Platform analysis room",
+    "Data dictionary archive",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Collection plan",
+    "Step ② Services and platforms",
+    "Step ③ Detailed plan",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "04": {
+   "dept": "Analysis Tools Support Desk",
+   "en": "Analytics Enablement",
+   "branch": "Partner branch New York",
+   "title": "Understanding data analysis concepts",
+   "ep": "Session 04",
+   "biz": "This department picks the tools from Excel to Python and sets the standards for how AI models are built and validated.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Tool consultation room",
+    "Model classification board",
+    "Validation lab",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Analysis tools",
+    "Step ② Types of AI models",
+    "Step ③ Development and validation process",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "05": {
+   "dept": "Data Preparation Center",
+   "en": "Data Preparation",
+   "branch": "Partner branch Seoul",
+   "title": "Classification model (1): Colab and data preprocessing",
+   "ep": "Session 05",
+   "biz": "A \"kitchen\"-style department where you set up the analysis environment, load data, and fix missing values, outliers, and labels.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Colab workroom",
+    "Outlier inspection room",
+    "Labeling workbench",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Environment and data structure",
+    "Step ② Missing values and outliers",
+    "Step ③ Labels and data setup",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "06": {
+   "dept": "Customer Churn Analysis Team",
+   "en": "Churn Analytics",
+   "branch": "Partner branch Toronto",
+   "title": "Data analysis practice: KNN, SVM, splitting, standardization",
+   "ep": "Session 06",
+   "biz": "This team uses nearest neighbors (KNN) and dividing boundaries (SVM) to identify which customers will leave.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Neighbor voting room",
+    "Boundary design room",
+    "Scale balancing room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① KNN",
+    "Step ② SVM",
+    "Step ③ Splitting and standardization",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "07": {
+   "dept": "Model Validation Lab",
+   "en": "Model Validation",
+   "branch": "Partner branch Frankfurt",
+   "title": "Evaluating data analysis models",
+   "ep": "Session 07",
+   "biz": "The department that checks with confusion matrices, ROC, and cross-validation whether a model is truly usable, and stamps it before release.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Confusion matrix review room",
+    "ROC outlook room",
+    "Cross-validation lab",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Confusion matrix and metrics",
+    "Step ② ROC and AUC",
+    "Step ③ Optimization",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "08": {
+   "dept": "Midterm Check Lounge",
+   "en": "Sky Bridge Lounge",
+   "branch": "Skybridge connecting the main and annex buildings",
+   "title": "Midterm summary and quiz — lessons 1–7",
+   "ep": "Checkpoint for sessions 1–7",
+   "biz": "A skybridge lounge where staff who toured floors 1–7 of the main building rest before crossing to the east building, reviewing summaries and checking themselves with textbook questions and work calculations.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Summary gallery",
+    "Course question exam hall",
+    "Business calculation room",
+    "Scoreboard",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Part 1 summary",
+    "Part 2 course questions",
+    "Part 3 business calculations",
+    "Score per session",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "09": {
+   "dept": "Insurance Pricing Team",
+   "en": "Insurance Pricing",
+   "branch": "Partner branch Zurich",
+   "title": "Data analysis models: regression (1)",
+   "ep": "Session 09",
+   "biz": "A department that builds regression models predicting \"how much\" (such as insurance premiums or spending) and measures error with MSE, RMSE, and R².",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "KNN regression room",
+    "Curve-fitting workshop",
+    "Error measurement room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Regression and KNN regression",
+    "Step ② Linear and nonlinear",
+    "Step ③ Performance metrics",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "10": {
+   "dept": "Credit Risk Modeling Lab",
+   "en": "Credit Risk Modeling",
+   "branch": "Partner branch London",
+   "title": "Data analysis model: Regression model (2) — logistic, decision tree, feature engineering",
+   "ep": "Session 10",
+   "biz": "This department handles logistic regression, which outputs probabilities; decision trees, which are easy to explain; and feature engineering, which creates good features.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Probability curve room",
+    "Decision tree garden",
+    "Feature workshop",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Logistic regression",
+    "Step ② Decision trees",
+    "Step ③ Feature engineering",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "11": {
+   "dept": "Market Data Lab",
+   "en": "Market Data Lab",
+   "branch": "Partner branch New York",
+   "title": "Deep learning models and time series data analysis",
+   "ep": "Session 11",
+   "biz": "A lab for learning the principles of neural networks and handling time series such as stock prices with stationarity, AR, and ARIMA. (Educational only · not investment advice)",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Neuron lab",
+    "Time series observatory",
+    "Forecast simulator",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Neural networks",
+    "Step ② Time series and stationarity",
+    "Step ③ AR models",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "12": {
+   "dept": "Data Visualization Studio",
+   "en": "Visualization Studio",
+   "branch": "Partner branch Paris",
+   "title": "FinTech data visualization",
+   "ep": "Session 12",
+   "biz": "A studio where you show the center, spread, and correlation with pictures, and pick the right chart for your purpose to build a report.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Distribution gallery",
+    "Correlation heatmap room",
+    "Chart selection room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Central tendency and skew",
+    "Step ② Correlation and causation",
+    "Step ③ Choosing charts",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "13": {
+   "dept": "Robo-advisor business unit",
+   "en": "Robo-Advisory",
+   "branch": "Partner branch Singapore",
+   "title": "Data-driven fintech service planning — robo-advisors",
+   "ep": "Session 13",
+   "biz": "This is the service division that takes customers' investment profiles as data, divides assets, and evaluates rule-based trading and performance. (Educational only · not investment advice)",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Investment profile consultation room",
+    "Fee comparison room",
+    "Trading rules lab",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Data-based services",
+    "Step ② Service planning",
+    "Step ③ Algorithms and performance",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "14": {
+   "dept": "Information Security and Data Governance Center",
+   "en": "Security & Data Governance",
+   "branch": "Yeouido headquarters direct",
+   "title": "Data security and quality management",
+   "ep": "Session 14",
+   "biz": "This center upholds the three security pillars and laws, and manages data to make it trustworthy through de-identification and quality checks.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Security control room",
+    "De-identification room",
+    "Quality diagnosis room",
+    "Situation room",
+    "Showdown hall",
+    "Summary desk",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Step ① Security and governance",
+    "Step ② De-identification and privacy",
+    "Step ③ Quality and standardization",
+    "Dashboard at a glance",
+    "Fruit Fly vs AbaBot showdown",
+    "Summary",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "15": {
+   "dept": "Observation deck · final check",
+   "en": "Observatory & Final Review",
+   "branch": "Shared space for all branches",
+   "title": "Final summary review and quiz — Sessions 9–14",
+   "ep": "Checkpoint for sessions 9–14",
+   "biz": "After walking through floors 9–14, this is where you look out over the whole building from the top-floor observatory to wrap up with a summary and quiz.",
+   "rooms": [
+    "Information desk",
+    "Team lounge",
+    "Summary gallery",
+    "Course question exam hall",
+    "Business calculation room",
+    "Scoreboard",
+    "Reference room"
+   ],
+   "secs": [
+    "3-line summary",
+    "Lab cast",
+    "Part 1 summary",
+    "Part 2 course questions",
+    "Part 3 business calculations",
+    "Score per session",
+    "Knowledge index · Bundle"
+   ]
+  },
+  "_company": {
+   "ko": "Pindata Group",
+   "en": "FinData Group",
+   "hq": "Yeouido headquarters tower",
+   "motto": "A fintech company that designs financial services with customer data",
+   "note": "A fictional fintech company. Each floor houses one department, and each department works with that session's data analysis tools."
+  }
+ },
+ "zh": {
+  "00": {
+   "dept": "大厅 · 服务台",
+   "en": "Lobby & Directory",
+   "branch": "汝矣岛总部",
+   "title": "目录 — 金融科技数据分析基础",
+   "ep": "目录",
+   "biz": "总部大楼的大堂。在各层指示牌上选择部门（课时）即可上楼。",
+   "rooms": [
+    "问询台",
+    "楼层指示牌",
+    "一句话核心公告栏",
+    "综合指挥室",
+    "概念阶梯",
+    "数据仓库",
+    "同事休息室",
+    "资料保管室"
+   ],
+   "secs": [
+    "三行摘要",
+    "章节地图",
+    "一句话核心合集",
+    "综合仪表盘",
+    "概念脉络",
+    "实践数据",
+    "同事 · 使用说明",
+    "资料与原则"
+   ]
+  },
+  "01": {
+   "dept": "金融科技战略策划室",
+   "en": "Fintech Strategy",
+   "branch": "首尔合作分部",
+   "title": "金融科技产业认知与金融科技数据",
+   "ep": "第01课",
+   "biz": "这里负责梳理金融科技与传统金融的差异，以及互联网银行、简易支付、智能投顾靠什么数据赚钱。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "银行对比会议室",
+    "支付流程指挥板",
+    "客户数据阅览室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 什么是金融科技",
+    "第②步 商业模式",
+    "第③步 金融科技数据",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "02": {
+   "dept": "数据收集团队",
+   "en": "Data Acquisition",
+   "branch": "新加坡合作分部",
+   "title": "金融科技数据采集技术",
+   "ep": "第02课",
+   "biz": "通过问卷、Open API、公共数据和网络爬取来收集数据，并检查个人信息保护的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "数据地图室",
+    "收集方法实验室",
+    "个人信息检查室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 数据特征",
+    "第②步 收集技术",
+    "第③步 收集时的注意事项",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "03": {
+   "dept": "数据策划室",
+   "en": "Data Planning",
+   "branch": "伦敦合作分部",
+   "title": "数据分析的准备 — 采集计划",
+   "ep": "第03课",
+   "biz": "这是先确定分析目标，再撰写收集什么、多久收集一次、从哪里收集的计划书的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "计划制定室",
+    "平台分析室",
+    "数据预先档案库",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 收集计划",
+    "第②步 服务与平台",
+    "第③步 详细计划",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "04": {
+   "dept": "分析工具支持室",
+   "en": "Analytics Enablement",
+   "branch": "纽约合作分部",
+   "title": "数据分析概念入门",
+   "ep": "第04课",
+   "biz": "负责从 Excel 到 Python 选择工具，并确定如何构建、验证 AI 模型的标准部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "工具咨询室",
+    "模型分类板",
+    "验证实验室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 分析工具",
+    "第②步 AI 模型的种类",
+    "第③步 开发·验证过程",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "05": {
+   "dept": "数据预处理中心",
+   "en": "Data Preparation",
+   "branch": "首尔合作分部",
+   "title": "分类模型（1）— Colab 与数据预处理",
+   "ep": "第05课",
+   "biz": "负责搭建分析环境、输入数据，并处理缺失值、异常值和标签的“厨房”式部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "Colab 工作室",
+    "异常值检查室",
+    "标注工作台",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 环境与数据结构",
+    "第②步 缺失值·异常值",
+    "第③步 标签与数据设置",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "06": {
+   "dept": "客户流失分析团队",
+   "en": "Churn Analytics",
+   "branch": "多伦多合作分部",
+   "title": "数据分析实操 — KNN·SVM·划分·标准化",
+   "ep": "第06课",
+   "biz": "用近邻（KNN）和分界线（SVM）判断哪些客户会流失的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "邻居投票室",
+    "界线设计室",
+    "调整天平的房间",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 KNN",
+    "第②步 SVM",
+    "第③步 切分与标准化",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "07": {
+   "dept": "模型验证室",
+   "en": "Model Validation",
+   "branch": "法兰克福合作分部",
+   "title": "数据分析模型的评估",
+   "ep": "第07课",
+   "biz": "用混淆矩阵、ROC、交叉验证，检验模型是否真的可用，并在上线前盖上通过印章的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "混淆矩阵审查室",
+    "ROC 瞭望室",
+    "交叉验证实验室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 混淆矩阵与指标",
+    "第②步 ROC 与 AUC",
+    "第③步 优化",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "08": {
+   "dept": "期中检查休息室",
+   "en": "Sky Bridge Lounge",
+   "branch": "连接西馆与东馆的天桥",
+   "title": "中期总结与测验——第1~7回",
+   "ep": "第1~7课 复习",
+   "biz": "这是在西楼1~7层巡视完的员工们去东楼之前稍作休息、回顾摘要、用讲义题与业务计算进行检查的空中连廊休息室。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "摘要画廊",
+    "教案习题考场",
+    "业务计算室",
+    "记分牌",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第1部分 摘要",
+    "第2部分 教案习题",
+    "第3部分 业务计算",
+    "各回得分",
+    "知识索引 · 合集"
+   ]
+  },
+  "09": {
+   "dept": "保险定价团队",
+   "en": "Insurance Pricing",
+   "branch": "苏黎世合作分部",
+   "title": "数据分析模型：回归模型(1)",
+   "ep": "第09课",
+   "biz": "构建预测保费、消费金额等“多少钱”的回归模型，并用 MSE、RMSE、R² 衡量误差的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "KNN 回归室",
+    "曲线拟合工坊",
+    "误差测量室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 回归与 KNN 回归",
+    "第②步 线性·非线性",
+    "第③步 性能指标",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "10": {
+   "dept": "信用风险建模室",
+   "en": "Credit Risk Modeling",
+   "branch": "伦敦合作分部",
+   "title": "数据分析模型：回归模型（2）——逻辑回归·决策树·特征工程",
+   "ep": "第10回",
+   "biz": "负责输出概率的逻辑回归、易于解释的决策树，以及构造好特征的特征工程的部门。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "概率曲线室",
+    "决策树花园",
+    "特征工坊",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 逻辑回归",
+    "第②步 决策树",
+    "第③步 特征工程",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "11": {
+   "dept": "市场数据实验室",
+   "en": "Market Data Lab",
+   "branch": "纽约合作分部",
+   "title": "深度学习模型与时间序列数据分析",
+   "ep": "第11回",
+   "biz": "这里学习神经网络的原理，并用平稳性、AR、ARIMA 处理股价等时间序列。（仅供教育 · 非投资建议）",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "神经元实验室",
+    "时间序列观测站",
+    "预测模拟器",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 神经网络",
+    "第②步 时间序列与平稳性",
+    "第③步 AR 模型",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "12": {
+   "dept": "数据可视化工作室",
+   "en": "Visualization Studio",
+   "branch": "巴黎合作分部",
+   "title": "金融科技数据可视化",
+   "ep": "第12回",
+   "biz": "这是一间把代表值、离散程度与相关以图形呈现，并按目的选择图表来制作报告的工作室。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "分布画廊",
+    "相关热图室",
+    "选图表的房间",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 代表值与偏斜",
+    "第②步 相关与因果",
+    "第③步 选择图表",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "13": {
+   "dept": "智能投顾事业部",
+   "en": "Robo-Advisory",
+   "branch": "新加坡合作分部",
+   "title": "数据驱动的金融科技服务规划 — 智能投顾",
+   "ep": "第13回",
+   "biz": "这是一个通过数据收集客户投资倾向，分配资产，并评估基于规则的交易与绩效的服务部门。（教育用途 · 非投资建议）",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "投资倾向咨询室",
+    "手续费比较室",
+    "交易规则研究室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 数据驱动的服务",
+    "第②步 服务策划",
+    "第③步 算法与业绩",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "14": {
+   "dept": "信息保护·数据治理中心",
+   "en": "Security & Data Governance",
+   "branch": "汝矣岛总部直辖",
+   "title": "数据安全与质量管理",
+   "ep": "第14回",
+   "biz": "以安全三要素与法规为准绳，通过去标识化处理和质量检查，让数据变得可信的中心。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "安全监控室",
+    "去标识化处理室",
+    "质量诊断室",
+    "指挥室",
+    "对决厅",
+    "整理服务台",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第①步 安全与治理",
+    "第②步 去标识化与隐私",
+    "第③步 质量与标准化",
+    "一览仪表盘",
+    "果蝇 vs 算盘宝 对决",
+    "总结",
+    "知识索引 · 合集"
+   ]
+  },
+  "15": {
+   "dept": "瞭望台 · 期末检查",
+   "en": "Observatory & Final Review",
+   "branch": "各分部共用空间",
+   "title": "期末总结与测验 — 第9~14章",
+   "ep": "第9~14课 复习",
+   "biz": "穿过 9~14 层之后，在最高层观景台俯瞰整栋大楼进行总结，并以测验收尾的地方。",
+   "rooms": [
+    "问询台",
+    "团队休息室",
+    "摘要画廊",
+    "教案习题考场",
+    "业务计算室",
+    "记分牌",
+    "资料室"
+   ],
+   "secs": [
+    "三行摘要",
+    "实验室成员",
+    "第1部分 摘要",
+    "第2部分 教案习题",
+    "第3部分 业务计算",
+    "各回得分",
+    "知识索引 · 合集"
+   ]
+  },
+  "_company": {
+   "ko": "Findata 集团",
+   "en": "FinData Group",
+   "hq": "汝矣岛总部大楼",
+   "motto": "以客户数据设计金融服务的金融科技公司",
+   "note": "这是一家虚构的金融科技公司。每层都有一个部门，每个部门都用该章节的数据分析工具工作。"
+  }
+ },
+ "ja": {
+  "00": {
+   "dept": "ロビー・案内デスク",
+   "en": "Lobby & Directory",
+   "branch": "汝矣島本社",
+   "title": "目次 — フィンテックのデータ分析入門",
+   "ep": "目次",
+   "biz": "本社タワーのロビーです。階ごとの案内板で部署（回）を選ぶと、その階に上がります。",
+   "rooms": [
+    "案内デスク",
+    "フロア案内板",
+    "一行要点の掲示板",
+    "総合状況室",
+    "概念の階段",
+    "データ倉庫",
+    "仲間のラウンジ",
+    "資料保管室"
+   ],
+   "secs": [
+    "3行要約",
+    "回マップ",
+    "一行要点まとめ",
+    "総合ダッシュボード",
+    "概念の流れ",
+    "実習データ",
+    "仲間・使い方",
+    "資料と原則"
+   ]
+  },
+  "01": {
+   "dept": "フィンテック戦略企画室",
+   "en": "Fintech Strategy",
+   "branch": "協業支社ソウル",
+   "title": "フィンテック産業の理解とフィンテックデータ",
+   "ep": "第1回",
+   "biz": "既存金融とフィンテックが何が違うのか、インターネット専業銀行・簡単決済・ロボアドバイザーがどのようなデータで稼ぐのかを整理する部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "銀行比較会議室",
+    "決済フロー状況板",
+    "顧客データ閲覧室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① フィンテックとは",
+    "ステップ② ビジネスモデル",
+    "ステップ③ フィンテックデータ",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "02": {
+   "dept": "データ収集チーム",
+   "en": "Data Acquisition",
+   "branch": "協業支社シンガポール",
+   "title": "フィンテックデータ収集技術",
+   "ep": "第2回",
+   "biz": "アンケート・Open API・公共データ・ウェブスクレイピングでデータを集め、個人情報保護を点検する部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "データ地図室",
+    "収集方法の実験室",
+    "個人情報点検室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① データの特徴",
+    "ステップ② 収集技術",
+    "ステップ③ 収集時の考慮事項",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "03": {
+   "dept": "データ企画室",
+   "en": "Data Planning",
+   "branch": "協業支社ロンドン",
+   "title": "データ分析のための準備 — 収集計画",
+   "ep": "第3回",
+   "biz": "分析の目標を先に決め、何をどれくらいの頻度でどこから集めるかを計画書にまとめる部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "計画策定室",
+    "プラットフォーム分析室",
+    "データ辞書書庫",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 収集計画",
+    "ステップ② サービスとプラットフォーム",
+    "ステップ③ 詳細計画",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "04": {
+   "dept": "分析ツール支援室",
+   "en": "Analytics Enablement",
+   "branch": "協業支社ニューヨーク",
+   "title": "データ分析の概念の理解",
+   "ep": "第4回",
+   "biz": "ExcelからPythonまでツールを選び、AIモデルをどう作り、どう検証するかの基準を定める部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "ツール相談室",
+    "モデル分類ボード",
+    "検証実験室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 分析ツール",
+    "ステップ② AIモデルの種類",
+    "ステップ③ 開発・検証の過程",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "05": {
+   "dept": "データ前処理センター",
+   "en": "Data Preparation",
+   "branch": "協業支社ソウル",
+   "title": "分類モデル(1) — Colabとデータ前処理",
+   "ep": "第5回",
+   "biz": "分析環境を作り、データを入力し、欠損値・外れ値・ラベルを整える「台所」のような部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "Colab作業室",
+    "外れ値点検室",
+    "ラベリング作業台",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 環境とデータ構造",
+    "ステップ② 欠損値・外れ値",
+    "ステップ③ ラベルとデータ設定",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "06": {
+   "dept": "顧客離脱分析チーム",
+   "en": "Churn Analytics",
+   "branch": "協業支社トロント",
+   "title": "データ分析の実習 — KNN・SVM・分割・標準化",
+   "ep": "第6回",
+   "biz": "どの顧客が離れるかを、近所の人（KNN）と境界線（SVM）で見分ける部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "隣人投票室",
+    "境界線設計室",
+    "天秤を合わせる部屋",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① KNN",
+    "ステップ② SVM",
+    "ステップ③ 分割と標準化",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "07": {
+   "dept": "モデル検証室",
+   "en": "Model Validation",
+   "branch": "協業支社フランクフルト",
+   "title": "データ分析モデルの評価",
+   "ep": "第7回",
+   "biz": "モデルが本当に使えるかを混同行列・ROC・交差検証で確かめ、リリース前に合格の判を押す部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "混同行列審査室",
+    "ROC展望室",
+    "交差検証実験室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 混同行列と指標",
+    "ステップ② ROCとAUC",
+    "ステップ③ 最適化",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "08": {
+   "dept": "中間点検ラウンジ",
+   "en": "Sky Bridge Lounge",
+   "branch": "西館と東館をつなぐスカイブリッジ",
+   "title": "中間まとめと小テスト — 第1〜7回",
+   "ep": "第1〜7回の点検",
+   "biz": "西館1〜7階を回ってきた社員たちが、東館へ渡る前に休みながら要約を見て、講義問題と業務計算で点検するスカイブリッジのラウンジです。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "要約ギャラリー",
+    "教材問題の試験場",
+    "業務計算室",
+    "スコアボード",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "第1部 要約",
+    "第2部 教材問題",
+    "第3部 業務計算",
+    "回ごとの点数",
+    "知識索引・パッケージ"
+   ]
+  },
+  "09": {
+   "dept": "保険価格算定チーム",
+   "en": "Insurance Pricing",
+   "branch": "協業支社チューリッヒ",
+   "title": "データ分析モデル：回帰モデル(1)",
+   "ep": "第9回",
+   "biz": "保険料・消費金額のように「いくら」を当てる回帰モデルを作り、誤差をMSE・RMSE・R²で測る部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "KNN回帰室",
+    "曲線フィッティング工房",
+    "誤差計測室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 回帰とKNN回帰",
+    "ステップ② 線形・非線形",
+    "ステップ③ 性能指標",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "10": {
+   "dept": "信用リスクモデリング室",
+   "en": "Credit Risk Modeling",
+   "branch": "協業支社ロンドン",
+   "title": "データ分析モデル: 回帰モデル(2) — ロジスティック・決定木・特徴量工学",
+   "ep": "第10回",
+   "biz": "確率を出すロジスティック回帰、説明しやすい決定木、良い特徴量を作る特徴量工学を扱う部署です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "確率曲線室",
+    "決定木の庭",
+    "特徴量工房",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① ロジスティック回帰",
+    "ステップ② 決定木",
+    "ステップ③ 特徴量エンジニアリング",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "11": {
+   "dept": "マーケットデータラボ",
+   "en": "Market Data Lab",
+   "branch": "協業支社ニューヨーク",
+   "title": "ディープラーニングモデルと時系列データ分析",
+   "ep": "第11回",
+   "biz": "ニューラルネットワークの原理を学び、株価などの時系列を定常性・AR・ARIMAで扱うラボです。（教育用・投資助言ではありません）",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "ニューロン実験室",
+    "時系列観測所",
+    "予測シミュレーター",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① ニューラルネットワーク",
+    "ステップ② 時系列と定常性",
+    "ステップ③ ARモデル",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "12": {
+   "dept": "データ可視化スタジオ",
+   "en": "Visualization Studio",
+   "branch": "協業支社パリ",
+   "title": "フィンテックデータ可視化",
+   "ep": "第12回",
+   "biz": "代表値・ばらつき・相関をグラフで見せ、目的に合ったグラフを選んでレポートを作るスタジオです。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "分布ギャラリー",
+    "相関ヒートマップ室",
+    "グラフの選び方の部屋",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① 代表値と歪み",
+    "ステップ② 相関と因果",
+    "ステップ③ グラフの選択",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "13": {
+   "dept": "ロボアドバイザー事業部",
+   "en": "Robo-Advisory",
+   "branch": "協業支社シンガポール",
+   "title": "データに基づくフィンテックサービスの企画 — ロボアドバイザー",
+   "ep": "第13回",
+   "biz": "お客さんの投資性向をデータで受け取り、資産を分け、ルールに基づく売買と成果を評価するサービス部門です。（教育用 · 投資助言ではありません）",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "投資性向相談室",
+    "手数料比較室",
+    "売買ルール研究室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① データに基づくサービス",
+    "ステップ② サービス企画",
+    "ステップ③ アルゴリズムと成果",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "14": {
+   "dept": "情報保護・データガバナンスセンター",
+   "en": "Security & Data Governance",
+   "branch": "汝矣島本社直轄",
+   "title": "データセキュリティと品質管理",
+   "ep": "第14回",
+   "biz": "保安の3要素と法規を守り、非識別化措置と品質点検でデータを信頼できるように管理するセンターです。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "セキュリティ管制室",
+    "非識別化処理室",
+    "品質診断室",
+    "状況室",
+    "対決ホール",
+    "整理デスク",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "ステップ① セキュリティとガバナンス",
+    "ステップ② 非識別化とプライバシー",
+    "ステップ③ 品質と標準化",
+    "一目でわかるダッシュボード",
+    "ショウジョウバエ対アバボット対決",
+    "まとめ",
+    "知識索引・パッケージ"
+   ]
+  },
+  "15": {
+   "dept": "展望台・期末点検",
+   "en": "Observatory & Final Review",
+   "branch": "全支社共用スペース",
+   "title": "期末まとめと確認クイズ — 第9～14回",
+   "ep": "第9〜14回の点検",
+   "biz": "9〜14階を見て回ったあと、最上階の展望台から建物全体を見渡して要約し、クイズで締めくくる場所です。",
+   "rooms": [
+    "案内デスク",
+    "チームラウンジ",
+    "要約ギャラリー",
+    "教材問題の試験場",
+    "業務計算室",
+    "スコアボード",
+    "資料室"
+   ],
+   "secs": [
+    "3行要約",
+    "研究室の仲間",
+    "第1部 要約",
+    "第2部 教材問題",
+    "第3部 業務計算",
+    "回ごとの点数",
+    "知識索引・パッケージ"
+   ]
+  },
+  "_company": {
+   "ko": "ピンデータグループ",
+   "en": "FinData Group",
+   "hq": "汝矣島本社タワー",
+   "motto": "顧客データで金融サービスを設計するフィンテック企業",
+   "note": "架空のフィンテック企業です。フロアごとに一つの部署があり、部署ごとにその回のデータ分析ツールで仕事をしています。"
+  }
+ },
+ "uz": {
+  "00": {
+   "dept": "Lobbi · axborot stoli",
+   "en": "Lobby & Directory",
+   "branch": "Yeouido bosh ofisi",
+   "title": "Mundarija — Fintech maʼlumot tahlili asoslari",
+   "ep": "Mundarija",
+   "biz": "Bosh ofis minorasining lobbisi. Qavatlar koʻrsatkichida boʻlim (raqam)ni tanlasangiz oʻsha qavatga koʻtarilasiz.",
+   "rooms": [
+    "Axborot stoli",
+    "Qavatlar ko‘rsatkichi",
+    "Bir qatorli asosiy taxta",
+    "Umumiy vaziyat markazi",
+    "Tushunchalar zinasi",
+    "Maʼlumotlar omborxonasi",
+    "Xodimlar lounji",
+    "Hujjatlar saqlash xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Darslar xaritasi",
+    "Bir qatorli asosiy toʻplam",
+    "Umumiy boshqaruv paneli",
+    "Tushunchalar oqimi",
+    "Amaliy ma'lumot",
+    "Xodimlar · Foydalanish qoʻllanmasi",
+    "Manbalar va tamoyillar"
+   ]
+  },
+  "01": {
+   "dept": "Fintech strategik rejalashtirish xonasi",
+   "en": "Fintech Strategy",
+   "branch": "Hamkor filial Seul",
+   "title": "Fintech sanoatini tushunish va fintech maʼlumoti",
+   "ep": "1-dars",
+   "biz": "An’anaviy moliya va fintech o‘rtasidagi farq, internet-banklar, mobil to‘lovlar va robo-maslahatchilar qaysi ma’lumotlar bilan pul topishini tushuntiruvchi bo‘lim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Bank taqqoslash yigʻilish xonasi",
+    "Toʻlov oqimi taxtasi",
+    "Mijoz maʼlumotlari oʻqish xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Fintech nima",
+    "② bosqich: Biznes modeli",
+    "③ bosqich: Fintech maʼlumotlari",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "02": {
+   "dept": "Ma'lumot yigʻish jamoasi",
+   "en": "Data Acquisition",
+   "branch": "Hamkor filial Singapur",
+   "title": "Fintech ma'lumotlarini yig'ish texnologiyasi",
+   "ep": "2-dars",
+   "biz": "So'rovnoma, Open API, ochiq ma'lumotlar va veb-scraping orqali ma'lumot yig'adi va shaxsiy ma'lumotlar himoyasini tekshiradi.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Maʼlumot xaritasi xonasi",
+    "Yigʻish usullari laboratoriyasi",
+    "Shaxsiy maʼlumot nazorat xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Maʼlumot xususiyatlari",
+    "② bosqich: Yigʻish texnologiyasi",
+    "③ bosqich: Yigʻishda eʼtibor berish kerak boʻlgan masalalar",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "03": {
+   "dept": "Ma'lumotlar rejalashtirish xonasi",
+   "en": "Data Planning",
+   "branch": "Hamkor filial London",
+   "title": "Ma'lumot tahlilga tayyorlash — yig'ish rejasi",
+   "ep": "3-dars",
+   "biz": "Avval tahlil maqsadini belgilab, nimani, qancha vaqtda va qayerdan yig'ishni reja hujjatida yozadigan bo'lim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Reja tuzish xonasi",
+    "Platforma tahlil xonasi",
+    "Maʼlumot lugʻati arxivi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Yigʻish rejasi",
+    "② bosqich: Xizmat va platforma",
+    "③ bosqich: Batafsil reja",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "04": {
+   "dept": "Tahlil vositalari xizmati",
+   "en": "Analytics Enablement",
+   "branch": "Hamkor filial Nyu-York",
+   "title": "Ma'lumot tahlili tushunchalarini o'zlashtirish",
+   "ep": "4-dars",
+   "biz": "Excel’dan Python’gacha vositalarni tanlaydi va sun’iy intellekt modellarini qanday yaratib tekshirishning standartini belgilaydigan bo‘lim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Vositalar maslahat xonasi",
+    "Model tasnif taxtasi",
+    "Tekshirish laboratoriyasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Tahlil vositalari",
+    "② bosqich: AI modellari turlari",
+    "③ bosqich: Ishlab chiqish va tekshirish jarayoni",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "05": {
+   "dept": "Ma'lumotni oldindan ishlash markazi",
+   "en": "Data Preparation",
+   "branch": "Hamkor filial Seul",
+   "title": "Tasniflash modeli (1) — Colab va ma’lumotni qayta ishlash",
+   "ep": "5-dars",
+   "biz": "Tahlil muhitini yaratadigan, maʼlumotni kiritadigan va yetishmayotgan qiymat, chetga chiqqan qiymat va yorliqlarni tuzatadigan \"oshxona\" boʻlimi.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Colab ish xonasi",
+    "Chetga chiqqan qiymat tekshiruv xonasi",
+    "Yorliqlash stoli",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Muhit va maʼlumot tuzilmasi",
+    "② bosqich: Yetishmayotgan qiymat · chetga chiqqan qiymat",
+    "③ bosqich: Yorliq va maʼlumot sozlash",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "06": {
+   "dept": "Mijoz ketishini tahlil qilish jamoasi",
+   "en": "Churn Analytics",
+   "branch": "Hamkor filial Toronto",
+   "title": "Ma'lumot tahlili amaliyoti — KNN, SVM, bo'lish, standartlash",
+   "ep": "6-dars",
+   "biz": "Qaysi mijoz ketishini yaqin qo‘shnilar (KNN) va chegara chizig‘i (SVM) orqali aniqlaydigan bo‘lim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Qoʻshni ovoz berish xonasi",
+    "Chegara loyihalash xonasi",
+    "Tarozi sozlash xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: KNN",
+    "② bosqich: SVM",
+    "③ bosqich: Boʻlish va standartlashtirish",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "07": {
+   "dept": "Model tekshiruv xonasi",
+   "en": "Model Validation",
+   "branch": "Hamkor filial Frankfurt",
+   "title": "Ma’lumot tahlili modelini baholash",
+   "ep": "7-dars",
+   "biz": "Model haqiqatan foydali ekanini chalkashlik matritsasi, ROC va oʻzaro tekshiruv bilan tekshiradigan va chiqarishdan oldin tasdiq muhri qoʻyadigan boʻlim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Chalkashlik matritsasi tekshiruv xonasi",
+    "ROC kuzatuv xonasi",
+    "Kross-tekshiruv laboratoriyasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Chalkashlik matritsasi va koʻrsatkichlar",
+    "② bosqich: ROC va AUC",
+    "③ bosqich: Optimallashtirish",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "08": {
+   "dept": "Oraliq nazorat lounge'i",
+   "en": "Sky Bridge Lounge",
+   "branch": "Shimoliy va janubiy binolarni bogʻlovchi osma koʻprik",
+   "title": "Oraliq xulosa va test — 1–7-mashgʻulotlar",
+   "ep": "1–7 darslar nazorati",
+   "biz": "G'arbiy binoning 1–7 qavatlarini ko'zdan kechirgan xodimlar Sharqiy binoga o'tishdan oldin dam olib, xulosani ko'radi va dars savollari hamda biznes hisob-kitoblari bilan tekshiradigan osma ko'prik lounge'i.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Xulosa galereyasi",
+    "Dars savollari imtihon zali",
+    "Ish hisoblash xonasi",
+    "Ballar taxtasi",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "1-qism xulosa",
+    "2-qism dars savollari",
+    "3-qism ish hisoblash",
+    "Mashgʻulot boʻyicha ball",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "09": {
+   "dept": "Sugʻurta narxlash jamoasi",
+   "en": "Insurance Pricing",
+   "branch": "Hamkor filial Sürix",
+   "title": "Ma'lumot tahlili modellari: regressiya (1)",
+   "ep": "9-dars",
+   "biz": "Sugʻurta toʻlovi, xarajat kabi \"qancha\"ni topadigan regressiya modelini yaratib, xatolikni MSE·RMSE·R² bilan oʻlchaydigan boʻlim.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "KNN regressiya xonasi",
+    "Egri chiziq moslash ustaxonasi",
+    "Xatolik oʻlchash xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Regressiya va KNN regressiya",
+    "② bosqich: Chiziqli · nochiziqli",
+    "③ bosqich: Samaradorlik koʻrsatkichlari",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "10": {
+   "dept": "Kredit riskini modellashtirish xonasi",
+   "en": "Credit Risk Modeling",
+   "branch": "Hamkor filial London",
+   "title": "Maʼlumot tahlili modeli: regressiya modeli (2) — logistik·qaror daraxti·xususiyat muhandisligi",
+   "ep": "10-dars",
+   "biz": "Ehtimollik beradigan logistik regressiya, tushuntirish oson qaror daraxti va yaxshi xususiyat yaratish — shu boʻlim bilan shugʻullanadi.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Ehtimollik egri chizigʻi xonasi",
+    "Qaror daraxti bogʻi",
+    "Xususiyat ustaxonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Logistik regressiya",
+    "② bosqich: Qaror daraxti",
+    "③ bosqich: Xususiyat muhandisligi",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "11": {
+   "dept": "Bozor ma’lumotlari laboratoriyasi",
+   "en": "Market Data Lab",
+   "branch": "Hamkor filial Nyu-York",
+   "title": "Chuqur o‘rganish modellari va vaqt qatorlarini tahlil qilish",
+   "ep": "11-dars",
+   "biz": "Neyron tarmoq tamoyillarini o‘rganasiz, aksiya kabi vaqt qatorlarini barqarorlik, AR va ARIMA bilan tahlil qilasiz. (Ta’limiy · investitsiya bo‘yicha maslahat emas)",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Neyron laboratoriyasi",
+    "Vaqt qatori kuzatuv stansiyasi",
+    "Bashorat simulyatori",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Neyron tarmoq",
+    "② bosqich: Vaqt qatori va statsionarlik",
+    "③ bosqich: AR modeli",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "12": {
+   "dept": "Ma'lumot vizualizatsiyasi studiyasi",
+   "en": "Visualization Studio",
+   "branch": "Hamkor filial Parij",
+   "title": "Fintech ma’lumotlarini vizualizatsiya qilish",
+   "ep": "12-dars",
+   "biz": "Markaziy qiymat, tarqalish va korrelyatsiyani rasmda ko'rsatib, maqsadga mos grafikni tanlab, hisobot tuzadigan studiya.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Taqsimot galereyasi",
+    "Korrelyatsiya issiqlik xaritasi xonasi",
+    "Diagramma tanlash xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Markaziy qiymat va ogʻish",
+    "② bosqich: Korrelyatsiya va sabab",
+    "③ bosqich: Diagramma tanlash",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "13": {
+   "dept": "Robo-maslahatchi bo‘limi",
+   "en": "Robo-Advisory",
+   "branch": "Hamkor filial Singapur",
+   "title": "Ma’lumotga asoslangan fintech xizmat loyihasi — robo-maslahatchi",
+   "ep": "13-dars",
+   "biz": "Mijozning investitsion profilini ma’lumot sifatida qabul qilib, aktivlarni taqsimlaydigan, qoidaga asoslangan savdo va samaradorlikni baholaydigan xizmat bo‘limi. (Ta’limiy · investitsiya bo‘yicha maslahat emas)",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Investitsiya profili maslahat xonasi",
+    "Komissiya taqqoslash xonasi",
+    "Savdo qoidalari tadqiqot xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Maʼlumotga asoslangan xizmat",
+    "② bosqich: Xizmat rejalashtirish",
+    "③ bosqich: Algoritm va natija",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "14": {
+   "dept": "Axborot xavfsizligi va ma’lumot boshqaruvi markazi",
+   "en": "Security & Data Governance",
+   "branch": "Yeouido bosh ofis bevosita boshqaruvi",
+   "title": "Ma’lumot xavfsizligi va sifatini boshqarish",
+   "ep": "14-dars",
+   "biz": "Xavfsizlikning uchta elementi va qonunlarga rioya qilib, shaxssizlantirish va sifat tekshiruvi orqali ma’lumotga ishonch hosil qiluvchi markaz.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Xavfsizlik nazorat xonasi",
+    "Identifikatsiyasizlantirish xonasi",
+    "Sifat diagnostikasi xonasi",
+    "Vaziyat markazi",
+    "Bellashuv zali",
+    "Xulosa stoli",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "① bosqich: Xavfsizlik va boshqaruv",
+    "② bosqich: Identifikatsiyasizlantirish va maxfiylik",
+    "③ bosqich: Sifat va standartlashtirish",
+    "Bir qarashda boshqaruv paneli",
+    "Drozofila va AbaBot bellashuvi",
+    "Xulosa",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "15": {
+   "dept": "Kuzatuv maydoni · yakuniy takrorlash",
+   "en": "Observatory & Final Review",
+   "branch": "Barcha filiallar umumiy maydoni",
+   "title": "Yakuniy xulosa va test — 9–14-darslar",
+   "ep": "9–14 darslar nazorati",
+   "biz": "9–14-qavatlarni aylanib chiqib, eng tepadagi kuzatuv maydonidan butun binoga qarab xulosa qilish va test bilan yakunlash joyi.",
+   "rooms": [
+    "Axborot stoli",
+    "Jamoa lounji",
+    "Xulosa galereyasi",
+    "Dars savollari imtihon zali",
+    "Ish hisoblash xonasi",
+    "Ballar taxtasi",
+    "Hujjatlar xonasi"
+   ],
+   "secs": [
+    "3 qatorli xulosa",
+    "Tadqiqot laboratoriyasi oilasi",
+    "1-qism xulosa",
+    "2-qism dars savollari",
+    "3-qism ish hisoblash",
+    "Mashgʻulot boʻyicha ball",
+    "Bilimlar indeksi · toʻplam"
+   ]
+  },
+  "_company": {
+   "ko": "Pindata guruhi",
+   "en": "FinData Group",
+   "hq": "Yeouido bosh ofis minorasi",
+   "motto": "Mijoz maʼlumotlari bilan moliyaviy xizmatni loyihalaydigan fintech kompaniya",
+   "note": "Bu xayoliy fintech kompaniya. Har bir qavatda bitta bo‘lim bor, u yerda o‘sha darsning ma’lumot tahlili vositasi bilan ishlashadi."
+  }
+ },
+ "ru": {
+  "00": {
+   "dept": "Холл · стойка информации",
+   "en": "Lobby & Directory",
+   "branch": "Головной офис в Ёидо",
+   "title": "Оглавление — основы анализа финтех-данных",
+   "ep": "Оглавление",
+   "biz": "Вестибюль главного офиса. На табличке с этажами выберите отдел (урок), и вы поднимитесь на его этаж.",
+   "rooms": [
+    "Справочная стойка",
+    "Указатель этажей",
+    "Доска ключевых мыслей",
+    "Оперативный штаб",
+    "Лестница понятий",
+    "Хранилище данных",
+    "Комната отдыха команды",
+    "Архив материалов"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Карта занятий",
+    "Сборник ключевых мыслей",
+    "Общая панель",
+    "Цепочка понятий",
+    "Учебные данные",
+    "Команда · как пользоваться",
+    "Материалы и принципы"
+   ]
+  },
+  "01": {
+   "dept": "Отдел стратегического планирования финтеха",
+   "en": "Fintech Strategy",
+   "branch": "Филиал-партнёр в Сеоуле",
+   "title": "Понимание финтех-индустрии и финтех-данные",
+   "ep": "Урок 1",
+   "biz": "Отдел, который разбирается, как финтех в отличие от традиционных финансов, а также интернет-банки, простые платежи и роботоконсультанты зарабатывают на данных.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Зал сравнения банков",
+    "Табло платёжного потока",
+    "Читальный зал клиентских данных",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Что такое финтех",
+    "Шаг ② Бизнес-модель",
+    "Шаг ③ Финтех-данные",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "02": {
+   "dept": "Команда сбора данных",
+   "en": "Data Acquisition",
+   "branch": "Филиал-партнёр в Сингапуре",
+   "title": "Технологии сбора финтех-данных",
+   "ep": "Урок 2",
+   "biz": "Отдел, который собирает данные через опросы, Open API, открытые данные и веб-скрейпинг и проверяет защиту персональных данных.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Картографическая комната данных",
+    "Лаборатория методов сбора",
+    "Комната проверки персональных данных",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Особенности данных",
+    "Шаг ② Технологии сбора",
+    "Шаг ③ Что учесть при сборе",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "03": {
+   "dept": "Отдел планирования данных",
+   "en": "Data Planning",
+   "branch": "Филиал-партнёр в Лондоне",
+   "title": "Подготовка к анализу данных — план сбора",
+   "ep": "Урок 3",
+   "biz": "Отдел, где сначала ставят цель анализа, а потом пишут план: что, как часто и откуда собирать.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Комната планирования",
+    "Комната анализа платформ",
+    "Архив словаря данных",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① План сбора",
+    "Шаг ② Сервисы и платформы",
+    "Шаг ③ Детальный план",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "04": {
+   "dept": "Отдел поддержки аналитических инструментов",
+   "en": "Analytics Enablement",
+   "branch": "Филиал-партнёр в Нью-Йорке",
+   "title": "Понимание концепций анализа данных",
+   "ep": "Урок 4",
+   "biz": "Отдел, который выбирает инструменты от Excel до Python и задаёт стандарты создания и проверки моделей ИИ.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Консультация по инструментам",
+    "Доска классификации моделей",
+    "Лаборатория проверки",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Инструменты анализа",
+    "Шаг ② Виды ИИ-моделей",
+    "Шаг ③ Процесс разработки и проверки",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "05": {
+   "dept": "Центр предобработки данных",
+   "en": "Data Preparation",
+   "branch": "Филиал-партнёр в Сеоуле",
+   "title": "Модель классификации (1) — Colab и предобработка данных",
+   "ep": "Урок 5",
+   "biz": "Отдел, где создают среду анализа, загружают данные и правят пропуски, выбросы и метки — «кухня» анализа.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Мастерская Colab",
+    "Комната проверки выбросов",
+    "Верстак разметки",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Среда и структура данных",
+    "Шаг ② Пропуски и выбросы",
+    "Шаг ③ Метки и подготовка данных",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "06": {
+   "dept": "Отдел анализа оттока клиентов",
+   "en": "Churn Analytics",
+   "branch": "Филиал-партнёр в Торонто",
+   "title": "Практика анализа — KNN, SVM, разбиение и стандартизация",
+   "ep": "Урок 6",
+   "biz": "Отдел, который с помощью ближайших соседей (KNN) и границы (SVM) выясняет, какие клиенты уйдут.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Зал голосования соседей",
+    "Студия разделяющей границы",
+    "Комната уравновешивания весов",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① KNN",
+    "Шаг ② SVM",
+    "Шаг ③ Разбиение и стандартизация",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "07": {
+   "dept": "Зал проверки моделей",
+   "en": "Model Validation",
+   "branch": "Филиал-партнёр во Франкфурте",
+   "title": "Оценка моделей анализа данных",
+   "ep": "Урок 7",
+   "biz": "Отдел, который проверяет, действительно ли модель пригодна к использованию, с помощью матрицы ошибок, ROC и кросс-валидации, и ставит штамп одобрения перед запуском.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Зал экспертизы матрицы ошибок",
+    "Обзорная комната ROC",
+    "Лаборатория перекрёстной проверки",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Матрица ошибок и метрики",
+    "Шаг ② ROC и AUC",
+    "Шаг ③ Оптимизация",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "08": {
+   "dept": "Зал промежуточной проверки",
+   "en": "Sky Bridge Lounge",
+   "branch": "Скайбридж, соединяющий западное и восточное крыло",
+   "title": "Итоговое повторение и квиз — занятия 1–7",
+   "ep": "Проверка уроков 1–7",
+   "biz": "Это зал на скайбридже, где сотрудники, прошедшие этажи 1–7 основного корпуса, перед переходом в восточный корпус отдыхают, читают итоги и проверяют себя пособием и рабочими расчётами.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Галерея резюме",
+    "Зал экзаменационных задач",
+    "Расчётная комната",
+    "Табло очков",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Резюме части 1",
+    "Задачи части 2",
+    "Расчёты части 3",
+    "Баллы по занятиям",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "09": {
+   "dept": "Отдел ценообразования страхования",
+   "en": "Insurance Pricing",
+   "branch": "Филиал-партнёр в Цюрихе",
+   "title": "Модели анализа данных: регрессия (1)",
+   "ep": "Урок 9",
+   "biz": "Отдел, где строят регрессионные модели, предсказывающие «сколько» (страховой взнос, сумма расходов), и измеряют ошибку через MSE, RMSE и R².",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Лаборатория регрессии KNN",
+    "Мастерская подгонки кривых",
+    "Лаборатория измерения ошибок",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Регрессия и KNN-регрессия",
+    "Шаг ② Линейные и нелинейные модели",
+    "Шаг ③ Показатели качества",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "10": {
+   "dept": "Лаборатория моделирования кредитного риска",
+   "en": "Credit Risk Modeling",
+   "branch": "Филиал-партнёр в Лондоне",
+   "title": "Модели анализа данных: регрессия (2) — логистическая, дерево решений, конструирование признаков",
+   "ep": "Занятие 10",
+   "biz": "Отдел, который выдаёт вероятности логистической регрессией, объясняет дерево решений и создаёт хорошие признаки инженерией.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Лаборатория кривых вероятности",
+    "Сад деревьев решений",
+    "Мастерская признаков",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Логистическая регрессия",
+    "Шаг ② Деревья решений",
+    "Шаг ③ Конструирование признаков",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "11": {
+   "dept": "Лаборатория рыночных данных",
+   "en": "Market Data Lab",
+   "branch": "Филиал-партнёр в Нью-Йорке",
+   "title": "Модели глубокого обучения и анализ временных рядов",
+   "ep": "Занятие 11",
+   "biz": "Лаборатория, где вы осваиваете принципы нейронных сетей и работаете с временными рядами, такими как котировки, через стационарность, AR и ARIMA. (Учебный материал, не инвестиционная рекомендация.)",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Нейронная лаборатория",
+    "Наблюдательная станция временных рядов",
+    "Симулятор прогноза",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Нейронные сети",
+    "Шаг ② Временные ряды и стационарность",
+    "Шаг ③ Модель AR",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "12": {
+   "dept": "Студия визуализации данных",
+   "en": "Visualization Studio",
+   "branch": "Филиал-партнёр в Париже",
+   "title": "Визуализация финтех-данных",
+   "ep": "Занятие 12",
+   "biz": "Студия, где центральные значения, разброс и корреляция показываются рисунками, а график подбирается под задачу и собирается в отчёт.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Галерея распределений",
+    "Лаборатория тепловых карт корреляции",
+    "Комната выбора диаграмм",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Средние значения и асимметрия",
+    "Шаг ② Корреляция и причинность",
+    "Шаг ③ Выбор диаграммы",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "13": {
+   "dept": "Подразделение робо-советников",
+   "en": "Robo-Advisory",
+   "branch": "Филиал-партнёр в Сингапуре",
+   "title": "Проектирование финтех-сервисов на основе данных — роботизированный советник",
+   "ep": "Занятие 13",
+   "biz": "Подразделение, которое принимает данные об инвестиционной склонности клиента, распределяет активы, оценивает правила торговли и результаты. (Только в учебных целях · не инвестиционная консультация)",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Консультация по инвестиционному профилю",
+    "Лаборатория сравнения комиссий",
+    "Лаборатория торговых правил",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Сервисы на основе данных",
+    "Шаг ② Планирование сервиса",
+    "Шаг ③ Алгоритмы и результаты",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "14": {
+   "dept": "Центр информационной безопасности и управления данными",
+   "en": "Security & Data Governance",
+   "branch": "Прямое подчинение главному офису",
+   "title": "Безопасность данных и управление качеством",
+   "ep": "Занятие 14",
+   "biz": "Центр, который соблюдает три принципа безопасности и законы, а также обеспечивает надёжность данных через обезличивание и проверку качества.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Центр контроля безопасности",
+    "Лаборатория обезличивания",
+    "Лаборатория диагностики качества",
+    "Штаб",
+    "Зал поединка",
+    "Справочный стол",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Шаг ① Безопасность и управление",
+    "Шаг ② Обезличивание и приватность",
+    "Шаг ③ Качество и стандартизация",
+    "Дашборд одним взглядом",
+    "Поединок: Дрозофила против АбаБота",
+    "Итоги",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "15": {
+   "dept": "Смотровая площадка · итоговая проверка",
+   "en": "Observatory & Final Review",
+   "branch": "Общее пространство всех филиалов",
+   "title": "Итоговый конспект и тест — занятия 9–14",
+   "ep": "Проверка уроков 9–14",
+   "biz": "После обхода 9–14 этажей наверху смотровой площадки можно обозреть всё здание, подвести итоги и закончить тестом.",
+   "rooms": [
+    "Справочная стойка",
+    "Командная комната",
+    "Галерея резюме",
+    "Зал экзаменационных задач",
+    "Расчётная комната",
+    "Табло очков",
+    "Материалы"
+   ],
+   "secs": [
+    "Краткое резюме (3 пункта)",
+    "Коллеги лаборатории",
+    "Резюме части 1",
+    "Задачи части 2",
+    "Расчёты части 3",
+    "Баллы по занятиям",
+    "Указатель терминов · набор карточек"
+   ]
+  },
+  "_company": {
+   "ko": "Группа Fintech Data",
+   "en": "FinData Group",
+   "hq": "Головной офис, башня в Ёидо",
+   "motto": "Финтех-компания, которая проектирует финансовые сервисы на основе клиентских данных",
+   "note": "Вымышленная финтех-компания. На каждом этаже есть отдел, и каждый отдел работает с аналитическим инструментом данных своего занятия."
+  }
+ },
+ "vi": {
+  "00": {
+   "dept": "Sảnh · bàn hướng dẫn",
+   "en": "Lobby & Directory",
+   "branch": "Trụ sở Yeouido",
+   "title": "Mục lục — Cơ bản về phân tích dữ liệu fintech",
+   "ep": "Mục lục",
+   "biz": "Sảnh tòa trụ sở. Chọn bộ phận (buổi học) trên bảng chỉ dẫn từng tầng để lên tầng đó.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Bảng chỉ dẫn tầng",
+    "Bảng ghi điểm chính trong một dòng",
+    "Phòng điều hành tổng hợp",
+    "Cầu thang khái niệm",
+    "Kho dữ liệu",
+    "Phòng nghỉ đồng nghiệp",
+    "Phòng lưu tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Bản đồ buổi học",
+    "Tổng hợp điểm chính trong một dòng",
+    "Bảng điều khiển tổng hợp",
+    "Luồng khái niệm",
+    "Dữ liệu thực hành",
+    "Đồng nghiệp · Cách sử dụng",
+    "Tài liệu và nguyên tắc"
+   ]
+  },
+  "01": {
+   "dept": "Phòng Chiến lược Fintech",
+   "en": "Fintech Strategy",
+   "branch": "Chi nhánh cộng tác Seoul",
+   "title": "Hiểu về ngành fintech và dữ liệu fintech",
+   "ep": "Buổi 01",
+   "biz": "Phòng này tổng hợp sự khác biệt giữa tài chính truyền thống và fintech, cùng các dữ liệu mà ngân hàng internet, thanh toán đơn giản và robo-advisor dùng để kiếm tiền.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng họp so sánh ngân hàng",
+    "Bảng điều khiển dòng thanh toán",
+    "Phòng đọc dữ liệu khách hàng",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Fintech là gì",
+    "Bước ② Mô hình kinh doanh",
+    "Bước ③ Dữ liệu fintech",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "02": {
+   "dept": "Nhóm thu thập dữ liệu",
+   "en": "Data Acquisition",
+   "branch": "Chi nhánh cộng tác Singapore",
+   "title": "Kỹ thuật thu thập dữ liệu fintech",
+   "ep": "Buổi 02",
+   "biz": "Phòng chịu trách nhiệm thu thập dữ liệu bằng khảo sát, Open API, dữ liệu công cộng và thu thập dữ liệu web, đồng thời kiểm tra việc bảo vệ thông tin cá nhân.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng bản đồ dữ liệu",
+    "Phòng thí nghiệm phương pháp thu thập",
+    "Phòng kiểm tra quyền riêng tư",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Đặc điểm dữ liệu",
+    "Bước ② Kỹ thuật thu thập",
+    "Bước ③ Điều cần cân nhắc khi thu thập",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "03": {
+   "dept": "Phòng kế hoạch dữ liệu",
+   "en": "Data Planning",
+   "branch": "Chi nhánh cộng tác London",
+   "title": "Chuẩn bị cho phân tích dữ liệu — kế hoạch thu thập",
+   "ep": "Buổi 03",
+   "biz": "Đây là bộ phận đặt mục tiêu phân tích trước, rồi viết kế hoạch về cần thu thập gì, bao lâu một lần và từ đâu.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng lập kế hoạch",
+    "Phòng phân tích nền tảng",
+    "Kho từ điển dữ liệu",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Kế hoạch thu thập",
+    "Bước ② Dịch vụ và nền tảng",
+    "Bước ③ Kế hoạch chi tiết",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "04": {
+   "dept": "Phòng hỗ trợ công cụ phân tích",
+   "en": "Analytics Enablement",
+   "branch": "Chi nhánh cộng tác New York",
+   "title": "Hiểu khái niệm phân tích dữ liệu",
+   "ep": "Buổi 04",
+   "biz": "Bộ phận chọn công cụ từ Excel đến Python và đặt chuẩn về cách xây dựng và kiểm định mô hình AI.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng tư vấn công cụ",
+    "Bảng phân loại mô hình",
+    "Phòng thí nghiệm kiểm định",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Công cụ phân tích",
+    "Bước ② Các loại mô hình AI",
+    "Bước ③ Quá trình phát triển và kiểm định",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "05": {
+   "dept": "Trung tâm tiền xử lý dữ liệu",
+   "en": "Data Preparation",
+   "branch": "Chi nhánh cộng tác Seoul",
+   "title": "Mô hình phân loại (1) — Colab và tiền xử lý dữ liệu",
+   "ep": "Buổi 05",
+   "biz": "Bộ phận chuẩn bị môi trường phân tích, nhập dữ liệu, xử lý giá trị thiếu, ngoại lai và nhãn, như một \"nhà bếp\".",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng làm việc Colab",
+    "Phòng kiểm tra ngoại lai",
+    "Bàn gán nhãn",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Môi trường và cấu trúc dữ liệu",
+    "Bước ② Giá trị thiếu·ngoại lai",
+    "Bước ③ Thiết lập nhãn và dữ liệu",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "06": {
+   "dept": "Nhóm phân tích rời bỏ khách hàng",
+   "en": "Churn Analytics",
+   "branch": "Chi nhánh cộng tác Toronto",
+   "title": "Thực hành phân tích dữ liệu — KNN·SVM·chia·chuẩn hóa",
+   "ep": "Buổi 06",
+   "biz": "Phòng dự đoán khách sẽ rời đi hay không bằng láng giềng gần (KNN) và đường biên (SVM).",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng bỏ phiếu láng giềng",
+    "Phòng thiết kế ranh giới",
+    "Phòng cân chỉnh",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① KNN",
+    "Bước ② SVM",
+    "Bước ③ Chia và chuẩn hóa",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "07": {
+   "dept": "Phòng kiểm định mô hình",
+   "en": "Model Validation",
+   "branch": "Chi nhánh cộng tác Frankfurt",
+   "title": "Đánh giá mô hình phân tích dữ liệu",
+   "ep": "Buổi 07",
+   "biz": "Bộ phận kiểm tra mô hình có thực sự dùng được không bằng ma trận nhầm lẫn, ROC và kiểm định chéo, và đóng dấu thông qua trước khi ra mắt.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng thẩm định ma trận nhầm lẫn",
+    "Phòng dự báo ROC",
+    "Phòng thí nghiệm kiểm định chéo",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Ma trận nhầm lẫn và chỉ số",
+    "Bước ② ROC và AUC",
+    "Bước ③ Tối ưu hóa",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "08": {
+   "dept": "Sảnh kiểm tra giữa kỳ",
+   "en": "Sky Bridge Lounge",
+   "branch": "Cầu kết nối tòa Tây và tòa Đông",
+   "title": "Tổng kết giữa kỳ và câu đố — bài 1~7",
+   "ep": "Kiểm tra buổi 1~7",
+   "biz": "Đây là phòng nghỉ cầu nối nơi nhân viên đi qua các tầng 1~7 tòa Tây có thể nghỉ, xem tóm tắt và kiểm tra bằng câu hỏi giáo trình và tính toán nghiệp vụ trước khi sang tòa Đông.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng trưng bày tóm tắt",
+    "Phòng thi câu hỏi giáo trình",
+    "Phòng tính toán nghiệp vụ",
+    "Bảng điểm",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Tóm tắt phần 1",
+    "Câu hỏi giáo trình phần 2",
+    "Tính toán nghiệp vụ phần 3",
+    "Điểm theo buổi",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "09": {
+   "dept": "Đội định giá bảo hiểm",
+   "en": "Insurance Pricing",
+   "branch": "Chi nhánh cộng tác Zurich",
+   "title": "Mô hình phân tích dữ liệu: hồi quy (1)",
+   "ep": "Buổi 09",
+   "biz": "Bộ phận xây dựng mô hình hồi quy dự đoán \"bao nhiêu\" như phí bảo hiểm, chi tiêu, và đo sai số bằng MSE·RMSE·R².",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng hồi quy KNN",
+    "Xưởng khớp đường cong",
+    "Phòng đo sai số",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Hồi quy và hồi quy KNN",
+    "Bước ② Tuyến tính·phi tuyến",
+    "Bước ③ Chỉ số hiệu năng",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "10": {
+   "dept": "Phòng mô hình hóa rủi ro tín dụng",
+   "en": "Credit Risk Modeling",
+   "branch": "Chi nhánh cộng tác London",
+   "title": "Mô hình phân tích dữ liệu: Mô hình hồi quy (2) — Logistic·cây quyết định·kỹ thuật đặc trưng",
+   "ep": "Bài 10",
+   "biz": "Đây là bộ phận chuyên về hồi quy logistic cho ra xác suất, cây quyết định dễ giải thích, và kỹ thuật đặc trưng để tạo đặc trưng tốt.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng đường cong xác suất",
+    "Vườn cây quyết định",
+    "Xưởng đặc trưng",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Hồi quy logistic",
+    "Bước ② Cây quyết định",
+    "Bước ③ Kỹ thuật đặc trưng",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "11": {
+   "dept": "Phòng dữ liệu thị trường",
+   "en": "Market Data Lab",
+   "branch": "Chi nhánh cộng tác New York",
+   "title": "Mô hình học sâu và phân tích dữ liệu chuỗi thời gian",
+   "ep": "Bài 11",
+   "biz": "Phòng thí nghiệm giúp bạn nắm nguyên lý mạng nơ-ron và xử lý chuỗi thời gian như giá cổ phiếu bằng tính dừng, AR và ARIMA. (Chỉ phục vụ giáo dục · không tư vấn đầu tư)",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng thí nghiệm nơ-ron",
+    "Trạm quan sát chuỗi thời gian",
+    "Bộ mô phỏng dự báo",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Mạng nơ-ron",
+    "Bước ② Chuỗi thời gian và tính dừng",
+    "Bước ③ Mô hình AR",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "12": {
+   "dept": "Studio trực quan hóa dữ liệu",
+   "en": "Visualization Studio",
+   "branch": "Chi nhánh cộng tác Paris",
+   "title": "Trực quan hóa dữ liệu tài chính",
+   "ep": "Bài 12",
+   "biz": "Đây là studio thể hiện giá trị đại diện, độ phân tán và tương quan bằng hình ảnh, rồi chọn biểu đồ phù hợp để làm báo cáo.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng trưng bày phân phối",
+    "Phòng bản đồ nhiệt tương quan",
+    "Phòng chọn biểu đồ",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Giá trị đại diện và độ lệch",
+    "Bước ② Tương quan và nhân quả",
+    "Bước ③ Chọn biểu đồ",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "13": {
+   "dept": "Bộ phận robo-advisor",
+   "en": "Robo-Advisory",
+   "branch": "Chi nhánh cộng tác Singapore",
+   "title": "Thiết kế dịch vụ fintech dựa trên dữ liệu — Robo-advisor",
+   "ep": "Bài 13",
+   "biz": "Đây là bộ phận dịch vụ nhận khảo sát khẩu vị đầu tư của khách hàng bằng dữ liệu, phân chia tài sản, và đánh giá hiệu quả của giao dịch theo quy tắc. (Chỉ phục vụ giáo dục · không phải tư vấn đầu tư)",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng tư vấn khẩu vị đầu tư",
+    "Phòng so sánh phí",
+    "Phòng nghiên cứu quy tắc giao dịch",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① Dịch vụ dựa trên dữ liệu",
+    "Bước ② Lập kế hoạch dịch vụ",
+    "Bước ③ Thuật toán và hiệu quả",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "14": {
+   "dept": "Trung tâm bảo mật thông tin·quản trị dữ liệu",
+   "en": "Security & Data Governance",
+   "branch": "Trực thuộc trụ sở Yeouido",
+   "title": "Bảo mật và quản lý chất lượng dữ liệu",
+   "ep": "Bài 14",
+   "biz": "Trung tâm tuân thủ ba yếu tố bảo mật và luật, quản lý dữ liệu đáng tin cậy bằng biện pháp khử nhận dạng và kiểm tra chất lượng.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng kiểm soát an ninh",
+    "Phòng xử lý ẩn danh",
+    "Phòng chẩn đoán chất lượng",
+    "Phòng điều hành",
+    "Sảnh đối đầu",
+    "Bàn tổng kết",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Bước ① An ninh và quản trị",
+    "Bước ② Ẩn danh và quyền riêng tư",
+    "Bước ③ Chất lượng và chuẩn hóa",
+    "Bảng điều khiển tổng quan",
+    "Đối đầu Ruồi giấm và AbaBot",
+    "Tổng kết",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "15": {
+   "dept": "Đài quan sát · kiểm tra cuối kỳ",
+   "en": "Observatory & Final Review",
+   "branch": "Không gian chung của mọi chi nhánh",
+   "title": "Tổng kết cuối kỳ và câu hỏi — Bài 9~14",
+   "ep": "Kiểm tra buổi 9~14",
+   "biz": "Sau khi đi qua các tầng 9–14, từ đài quan sát trên cùng nhìn xuống toàn tòa nhà để tóm tắt và kết thúc bằng câu hỏi.",
+   "rooms": [
+    "Quầy hướng dẫn",
+    "Phòng nhóm",
+    "Phòng trưng bày tóm tắt",
+    "Phòng thi câu hỏi giáo trình",
+    "Phòng tính toán nghiệp vụ",
+    "Bảng điểm",
+    "Phòng tài liệu"
+   ],
+   "secs": [
+    "Tóm tắt 3 dòng",
+    "Thành viên phòng nghiên cứu",
+    "Tóm tắt phần 1",
+    "Câu hỏi giáo trình phần 2",
+    "Tính toán nghiệp vụ phần 3",
+    "Điểm theo buổi",
+    "Chỉ mục tri thức · bộ tổng hợp"
+   ]
+  },
+  "_company": {
+   "ko": "Nhóm Pindata",
+   "en": "FinData Group",
+   "hq": "Tòa trụ sở Yeouido",
+   "motto": "Công ty fintech thiết kế dịch vụ tài chính từ dữ liệu khách hàng",
+   "note": "Đây là một công ty fintech hư cấu. Mỗi tầng có một bộ phận, và mỗi bộ phận làm việc bằng công cụ phân tích dữ liệu của buổi học đó."
+  }
+ }
+}

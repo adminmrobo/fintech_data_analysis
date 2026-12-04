@@ -456,8 +456,8 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 <nav class="top" aria-label="Jump to section"><div class="wrap"><a class="logo" href="index.html"><i></i>Fintech Data Lab 02</a><div class="links"><a href="#tower">Building guide</a><a href="#three">Three-line summary</a><a href="#cast">Lab members</a><a href="#lv1">1 Data characteristics</a><a href="#lv2">2 Collection techniques</a><a href="#lv3">3 Considerations</a><a href="#dash">Dashboards</a><a href="#duel">Duel</a><a href="#sum">Summary</a><a href="#kg">Index</a><a href="#export">Bundle</a></div></div></nav>
 <!--tower:start-->
 <style>
-/* 핀데이터 그룹 본사 타워 — 3D 첫 화면 (흰 연구실 테마에 맞춤) */
-.tower{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#eef3fb 0%,#f8fafd 60%,#fff 100%)}
+/* 핀데이터 그룹 지하 데이터센터 — 3D 첫 화면 (흰 연구실 테마에 맞춤) */
+.tower{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(300px,1fr);border-bottom:1px solid var(--rule);background:linear-gradient(180deg,#eef3fb 0%,#f6f4f0 30%,#efe9e1 100%)}
 .tw-stage{position:relative;height:min(78vh,720px);min-height:460px;overflow:hidden}
 .tw-cv{position:absolute;inset:0}
 .tw-cv canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}
@@ -539,31 +539,76 @@ details.code .colab{margin:10px 0 0;font-size:14px}
 .tw-light .tw-stage{height:200px;min-height:200px}
 .tw-light .tw-tools{display:none}
 
+/* 1F data center 창구: 탭 · Data inventory · Colab */
+.tw-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;position:sticky;top:-20px;z-index:2;background:#fff;padding:6px 0;margin:0 -2px}
+.tw-tabs button{font:inherit;font-size:13px;font-weight:700;border:1px solid var(--rule);background:var(--panel);color:var(--muted);border-radius:8px;padding:7px 4px;cursor:pointer}
+.tw-tabs button[aria-selected=true]{background:var(--seq);border-color:var(--seq);color:#fff}
+.tw-pane{display:flex;flex-direction:column;gap:8px}
+.tw-pane[hidden]{display:none}
+.tw-pane code,.tw-panel code{font-size:12px;background:var(--panel2);border-radius:4px;padding:0 4px}
+.tw-dsl,.tw-use,.tw-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.tw-ds{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;border:1px solid var(--rule);border-radius:9px;padding:7px 9px;background:#fff}
+.tw-dsi{min-width:0;display:flex;flex-direction:column}
+.tw-dsi b{font-size:13px;overflow-wrap:anywhere}
+.tw-dsi span{font-size:12px;color:#3a3f55}
+.tw-dsi small{font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tw-fls{margin:3px 0 0;display:flex;flex-wrap:wrap;gap:3px}
+.tw-fls a,.tw-ho{font-size:11px;font-weight:700;line-height:1;padding:3px 5px;border-radius:5px;text-decoration:none}
+.tw-fls a{color:#fff;background:var(--c)}
+.tw-ho{color:var(--muted);border:1px dashed var(--rule)}
+.tw-act{display:flex;flex-direction:column;gap:4px}
+.tw-act button,.tw-act a,.tw-use button,.tw-code button{font:inherit;font-size:12px;white-space:nowrap;text-align:center;border:1px solid var(--rule);border-radius:7px;padding:5px 8px;background:#fff;color:var(--text);text-decoration:none;cursor:pointer}
+.tw-act button,.tw-use button,.tw-code button{border-color:#f2a516;background:#fff7e6;color:#7a4b00;font-weight:700}
+.tw-act button:hover,.tw-use button:hover,.tw-code button:hover{background:#ffe9b8}
+.tw-act a:hover{border-color:var(--seq)}
+.tw-act button.ok,.tw-use button.ok,.tw-code button.ok{background:#138a52;border-color:#138a52;color:#fff}
+.tw-dup{font-size:12px;color:var(--muted)}
+.tw-dup ul{margin:4px 0 0;padding-left:18px}
+.tw-btn{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:#fff;background:#e8710a;border-radius:8px;padding:6px 11px;margin:2px 0}
+.tw-btn:hover{background:#c95f04}
+.tw-steps>li{font-size:13px;border-left:3px solid #f2a516;padding:4px 0 4px 10px}
+.tw-code{position:relative;margin-top:6px}
+.tw-code pre{margin:0;max-height:220px;overflow:auto;background:#1d2433;color:#e6edf7;border-radius:8px;padding:10px 10px 10px 12px;font-size:11px;line-height:1.5;white-space:pre}
+.tw-code button{position:absolute;right:6px;top:6px}
+.tw-use li{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;border:1px solid var(--rule);border-radius:8px;padding:6px 8px;background:#fff}
+.tw-use li div{display:flex;flex-direction:column;min-width:0}
+.tw-use li code{overflow-wrap:anywhere}
+.tw-use li span{font-size:12px;color:var(--muted)}
+.tw-nb a b{font-size:13px}
+.tw-elev{order:0}
+@media (max-width:900px){.tw-dc .tw-pane{max-height:62vh;overflow:auto;padding-right:2px}}
+
 </style>
-<section class="tower" id="tower" data-floor="02" aria-label="FinData Group headquarters tower: building guide">
-<div class="tw-stage" role="img" aria-label="Floor plan of the M-Robo Group HQ 3D model, showing the 2F Data Collection Team pulled out and displayed beside the building">
+<section class="tower" id="tower" data-floor="02" aria-label="Pindata Group data center — building guide">
+<div class="tw-stage" role="img" aria-label="Pindata Group data center 3D cross-section: Data Collection Team (B2) pulled out of the ground as a floor plan">
 <div class="tw-cv" aria-hidden="true"></div><div class="tw-labels" aria-hidden="true"></div>
-<div class="tw-tools"><button type="button" data-v="b">Whole building</button><button type="button" data-v="p" class="on">This floor plan</button></div>
-<p class="tw-hint">Press a room to go down to it · drag to rotate</p>
+<div class="tw-tools"><button type="button" data-v="b">Cross-section</button><button type="button" data-v="p" class="on">Floor plan</button></div>
+<p class="tw-hint">Click a room to jump there · drag to rotate</p>
 <div class="tw-card" hidden></div>
-<div class="tw-err" hidden>Could not load the 3D building (check internet connection and WebGL). You can still use the guide panel on the right to move around.</div>
-<div class="tw-load">Building under construction…</div>
+<div class="tw-err" hidden>Could not load the 3D data center (check internet connection and WebGL). You can still move and get data from the panel beside it.</div>
+<div class="tw-load">Opening the data center…</div>
 </div>
-<aside class="tw-panel" aria-label="2F floor guide">
-<p class="tw-co"><b>FinData Group</b> Yeouido headquarters tower · <span>FinData Group</span></p>
-<div class="tw-fl"><span class="tw-badge" style="--c:#138a52">2F</span><div><h2>Data Collection Team</h2><p class="tw-en">Data Acquisition · Partner office in Singapore</p></div></div>
+<aside class="tw-panel" aria-label="B2 floor guide">
+<p class="tw-co"><b>Pindata Group</b> Yeouido underground data center · <span>FinData Group</span></p>
+<div class="tw-fl"><span class="tw-badge" style="--c:#138a52">B2</span><div><h2>Data Collection Team</h2><p class="tw-en">Data Acquisition · Basement 2 · Partner branch Singapore</p></div></div>
 <p class="tw-ep"><b>Session 02</b> Fintech Data Collection Techniques</p>
 <p class="tw-biz">This is the team that gathers data through surveys, Open APIs, public datasets, and web scraping, and checks whether personal information is adequately protected.</p>
-<h3>How to tour this floor</h3>
-<p class="tw-tip">Stop by the information desk (3-line summary) first when you step out of the elevator. The walking figure follows the suggested tour order.</p>
-<ol class="tw-route"><li data-i="0"><a href="#three"><i>EV</i><b>Information desk</b><span>3-line summary</span></a></li><li data-i="1"><a href="#cast"><i>1</i><b>Team lounge</b><span>Lab team</span></a></li><li data-i="2"><a href="#lv1"><i>2</i><b>Data Map Lab</b><span>Step ① Data characteristics</span></a></li><li data-i="3"><a href="#lv2"><i>3</i><b>Collection Method Lab</b><span>Step ② Collection techniques</span></a></li><li data-i="4"><a href="#lv3"><i>4</i><b>Privacy Review Room</b><span>Step ③ Considerations during collection</span></a></li><li data-i="5"><a href="#dash"><i>5</i><b>Situation room</b><span>Dashboard at a glance</span></a></li><li data-i="6"><a href="#duel"><i>6</i><b>Showdown hall</b><span>Fruit Fly vs AbaBot showdown</span></a></li><li data-i="7"><a href="#sum"><i>7</i><b>Summary desk</b><span>Summary</span></a></li><li data-i="8"><a href="#kg"><i>8</i><b>Archive</b><span>Knowledge index · kit</span></a></li></ol>
-<nav class="tw-elev" aria-label="Elevator — move between floors"><a class="dn" href="01_fintech_industry.html" title="Understanding the fintech industry and fintech data">▼ 1F Fintech Strategy Office</a><a class="lob" href="index.html">Lobby · Contents</a><a class="up" href="03_collection_plan.html" title="Preparing for data analysis — collection plan">▲ 3F Data Planning Office</a></nav>
+<nav class="tw-elev" aria-label="Elevator — change floors"><a class="up" href="01_fintech_industry.html" title="Understanding the Fintech Industry and Fintech Data">▲ B1 Fintech Strategy Planning Office</a><a class="lob" href="index.html">1F data center</a><a class="dn" href="03_collection_plan.html" title="Preparing data for analysis — collection planning">▼ B3 Data Planning Office</a></nav>
+<h3>Touring route on this floor</h3>
+<p class="tw-tip">Step off the elevator and stop by the information desk (3-line summary) first. The walking figure follows the touring route.</p>
+<ol class="tw-route"><li data-i="0"><a href="#three"><i>EV</i><b>Information desk</b><span>3-line summary</span></a></li><li data-i="1"><a href="#cast"><i>1</i><b>Team lounge</b><span>Lab cast</span></a></li><li data-i="2"><a href="#lv1"><i>2</i><b>Data map room</b><span>Step ① Data characteristics</span></a></li><li data-i="3"><a href="#lv2"><i>3</i><b>Collection method lab</b><span>Step ② Collection techniques</span></a></li><li data-i="4"><a href="#lv3"><i>4</i><b>Privacy inspection room</b><span>Step ③ Collection considerations</span></a></li><li data-i="5"><a href="#dash"><i>5</i><b>Situation room</b><span>Dashboard at a glance</span></a></li><li data-i="6"><a href="#duel"><i>6</i><b>Showdown hall</b><span>Fruit Fly vs AbaBot showdown</span></a></li><li data-i="7"><a href="#sum"><i>7</i><b>Summary desk</b><span>Summary</span></a></li><li data-i="8"><a href="#kg"><i>8</i><b>Reference room</b><span>Knowledge index · Bundle</span></a></li></ol>
+<h3>Data used on this floor</h3><p class="tw-tip">This data came down by elevator from the 1F data center. Copy the code and paste it into a Colab cell to read it right away.</p><ul class="tw-use"><li><div><code>insurance.csv</code><span>Insurance charges by age, sex, BMI, children, smoking and region</span></div><button type="button" data-copy="import pandas as pd
+insurance = pd.read_csv(&#x27;https://raw.githubusercontent.com/adminmrobo/fintech_data_analysis/main/data/Revolution/insurance.csv&#x27;)
+insurance.head()">Copy code</button></li><li><div><code>Website Phishing.csv</code><span>9 website features and phishing flag</span></div><button type="button" data-copy="import pandas as pd
+phishing = pd.read_csv(&#x27;https://raw.githubusercontent.com/adminmrobo/fintech_data_analysis/main/data/Revolution2/Website%20Phishing.csv&#x27;)
+phishing.head()">Copy code</button></li></ul><a class="tw-btn" href="https://colab.research.google.com/github/adminmrobo/fintech_data_analysis/blob/main/notebooks/02_data_collection.ipynb" target="_blank" rel="noopener">Open this session’s notebook in Colab ↗</a>
 </aside>
 </section>
-<script type="application/json" id="towerData">{"cur": "02", "company": {"ko": "Pindata Group", "en": "FinData Group", "hq": "Yeouido headquarters tower", "motto": "A fintech company that designs financial services with customer data", "note": "A fictional fintech company. Each floor houses one department, and each department works with that session's data analysis tools."}, "floors": [{"key": "00", "label": "L", "dept": "Lobby · information desk", "en": "Lobby & Directory", "branch": "Yeouido headquarters", "title": "Contents — Fundamentals of Fintech Data Analysis", "ep": "Contents", "file": "index.html", "biz": "The lobby of the headquarters tower. Pick a department (session) from the floor directory to go up to that floor.", "color": "#5d6278", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "map", "name": "Floor directory", "sec": "Session map"}, {"id": "keys", "name": "One-line key points board", "sec": "One-line key points collection"}, {"id": "dash", "name": "Overall situation room", "sec": "Overall dashboard"}, {"id": "path", "name": "Concept staircase", "sec": "Concept flow"}, {"id": "data", "name": "Data warehouse", "sec": "Practice data"}, {"id": "how", "name": "Team lounge", "sec": "Team · How to use"}, {"id": "about", "name": "Document archive", "sec": "Sources and principles"}]}, {"key": "01", "label": "1F", "dept": "Fintech Strategy Planning Office", "en": "Fintech Strategy", "branch": "Partner branch Seoul", "title": "Understanding the Fintech Industry and Fintech Data", "ep": "Session 01", "file": "01_fintech_industry.html", "biz": "This office sorts out how fintech differs from traditional finance and what data internet banks, simple payments, and robo-advisors use to make money.", "color": "#3f5fa8", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Bank comparison meeting room", "sec": "Step ① What is fintech"}, {"id": "lv2", "name": "Payment flow dashboard", "sec": "Step ② Business model"}, {"id": "lv3", "name": "Customer data reading room", "sec": "Step ③ Fintech data"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "02", "label": "2F", "dept": "Data Collection Team", "en": "Data Acquisition", "branch": "Partner branch Singapore", "title": "Fintech Data Collection Techniques", "ep": "Session 02", "file": "02_data_collection.html", "biz": "This is the team that gathers data through surveys, Open APIs, public datasets, and web scraping, and checks whether personal information is adequately protected.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Data map room", "sec": "Step ① Data characteristics"}, {"id": "lv2", "name": "Collection method lab", "sec": "Step ② Collection techniques"}, {"id": "lv3", "name": "Privacy inspection room", "sec": "Step ③ Collection considerations"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "03", "label": "3F", "dept": "Data Planning Office", "en": "Data Planning", "branch": "Partner branch London", "title": "Preparing data for analysis — collection planning", "ep": "Session 03", "file": "03_collection_plan.html", "biz": "This is the department that sets analysis goals first, then writes the plan for what to collect, how often, and from where.", "color": "#d23f2c", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Planning room", "sec": "Step ① Collection plan"}, {"id": "lv2", "name": "Platform analysis room", "sec": "Step ② Services and platforms"}, {"id": "lv3", "name": "Data dictionary archive", "sec": "Step ③ Detailed plan"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "04", "label": "4F", "dept": "Analysis Tools Support Desk", "en": "Analytics Enablement", "branch": "Partner branch New York", "title": "Understanding data analysis concepts", "ep": "Session 04", "file": "04_analysis_concepts.html", "biz": "This department picks the tools from Excel to Python and sets the standards for how AI models are built and validated.", "color": "#2563c9", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Tool consultation room", "sec": "Step ① Analysis tools"}, {"id": "lv2", "name": "Model classification board", "sec": "Step ② Types of AI models"}, {"id": "lv3", "name": "Validation lab", "sec": "Step ③ Development and validation process"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "05", "label": "5F", "dept": "Data Preparation Center", "en": "Data Preparation", "branch": "Partner branch Seoul", "title": "Classification model (1): Colab and data preprocessing", "ep": "Session 05", "file": "05_preprocessing.html", "biz": "A \"kitchen\"-style department where you set up the analysis environment, load data, and fix missing values, outliers, and labels.", "color": "#a8329f", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Colab workroom", "sec": "Step ① Environment and data structure"}, {"id": "lv2", "name": "Outlier inspection room", "sec": "Step ② Missing values and outliers"}, {"id": "lv3", "name": "Labeling workbench", "sec": "Step ③ Labels and data setup"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "06", "label": "6F", "dept": "Customer Churn Analysis Team", "en": "Churn Analytics", "branch": "Partner branch Toronto", "title": "Data analysis practice: KNN, SVM, splitting, standardization", "ep": "Session 06", "file": "06_knn_svm.html", "biz": "This team uses nearest neighbors (KNN) and dividing boundaries (SVM) to identify which customers will leave.", "color": "#b77800", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Neighbor voting room", "sec": "Step ① KNN"}, {"id": "lv2", "name": "Boundary design room", "sec": "Step ② SVM"}, {"id": "lv3", "name": "Scale balancing room", "sec": "Step ③ Splitting and standardization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "07", "label": "7F", "dept": "Model Validation Lab", "en": "Model Validation", "branch": "Partner branch Frankfurt", "title": "Evaluating data analysis models", "ep": "Session 07", "file": "07_model_evaluation.html", "biz": "The department that checks with confusion matrices, ROC, and cross-validation whether a model is truly usable, and stamps it before release.", "color": "#14899a", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Confusion matrix review room", "sec": "Step ① Confusion matrix and metrics"}, {"id": "lv2", "name": "ROC outlook room", "sec": "Step ② ROC and AUC"}, {"id": "lv3", "name": "Cross-validation lab", "sec": "Step ③ Optimization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "08", "label": "8F", "dept": "Midterm Check Lounge", "en": "Sky Bridge Lounge", "branch": "Skybridge connecting the main and annex buildings", "title": "Midterm summary and quiz — lessons 1–7", "ep": "Checkpoint for sessions 1–7", "file": "08_midterm_review.html", "biz": "A skybridge lounge where staff who toured floors 1–7 of the main building rest before crossing to the east building, reviewing summaries and checking themselves with textbook questions and work calculations.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "summary", "name": "Summary gallery", "sec": "Part 1 summary"}, {"id": "orig", "name": "Course question exam hall", "sec": "Part 2 course questions"}, {"id": "calc", "name": "Business calculation room", "sec": "Part 3 business calculations"}, {"id": "score", "name": "Scoreboard", "sec": "Score per session"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "09", "label": "9F", "dept": "Insurance Pricing Team", "en": "Insurance Pricing", "branch": "Partner branch Zurich", "title": "Data analysis models: regression (1)", "ep": "Session 09", "file": "09_regression.html", "biz": "A department that builds regression models predicting \"how much\" (such as insurance premiums or spending) and measures error with MSE, RMSE, and R².", "color": "#3f5fa8", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "KNN regression room", "sec": "Step ① Regression and KNN regression"}, {"id": "lv2", "name": "Curve-fitting workshop", "sec": "Step ② Linear and nonlinear"}, {"id": "lv3", "name": "Error measurement room", "sec": "Step ③ Performance metrics"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "10", "label": "10F", "dept": "Credit Risk Modeling Lab", "en": "Credit Risk Modeling", "branch": "Partner branch London", "title": "Data analysis model: Regression model (2) — logistic, decision tree, feature engineering", "ep": "Session 10", "file": "10_logistic_tree.html", "biz": "This department handles logistic regression, which outputs probabilities; decision trees, which are easy to explain; and feature engineering, which creates good features.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Probability curve room", "sec": "Step ① Logistic regression"}, {"id": "lv2", "name": "Decision tree garden", "sec": "Step ② Decision trees"}, {"id": "lv3", "name": "Feature workshop", "sec": "Step ③ Feature engineering"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "11", "label": "11F", "dept": "Market Data Lab", "en": "Market Data Lab", "branch": "Partner branch New York", "title": "Deep learning models and time series data analysis", "ep": "Session 11", "file": "11_deep_learning_timeseries.html", "biz": "A lab for learning the principles of neural networks and handling time series such as stock prices with stationarity, AR, and ARIMA. (Educational only · not investment advice)", "color": "#d23f2c", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Neuron lab", "sec": "Step ① Neural networks"}, {"id": "lv2", "name": "Time series observatory", "sec": "Step ② Time series and stationarity"}, {"id": "lv3", "name": "Forecast simulator", "sec": "Step ③ AR models"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "12", "label": "12F", "dept": "Data Visualization Studio", "en": "Visualization Studio", "branch": "Partner branch Paris", "title": "FinTech data visualization", "ep": "Session 12", "file": "12_visualization.html", "biz": "A studio where you show the center, spread, and correlation with pictures, and pick the right chart for your purpose to build a report.", "color": "#2563c9", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Distribution gallery", "sec": "Step ① Central tendency and skew"}, {"id": "lv2", "name": "Correlation heatmap room", "sec": "Step ② Correlation and causation"}, {"id": "lv3", "name": "Chart selection room", "sec": "Step ③ Choosing charts"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "13", "label": "13F", "dept": "Robo-advisor business unit", "en": "Robo-Advisory", "branch": "Partner branch Singapore", "title": "Data-driven fintech service planning — robo-advisors", "ep": "Session 13", "file": "13_robo_advisor.html", "biz": "This is the service division that takes customers' investment profiles as data, divides assets, and evaluates rule-based trading and performance. (Educational only · not investment advice)", "color": "#a8329f", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Investment profile consultation room", "sec": "Step ① Data-based services"}, {"id": "lv2", "name": "Fee comparison room", "sec": "Step ② Service planning"}, {"id": "lv3", "name": "Trading rules lab", "sec": "Step ③ Algorithms and performance"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "14", "label": "14F", "dept": "Information Security and Data Governance Center", "en": "Security & Data Governance", "branch": "Yeouido headquarters direct", "title": "Data security and quality management", "ep": "Session 14", "file": "14_security_quality.html", "biz": "This center upholds the three security pillars and laws, and manages data to make it trustworthy through de-identification and quality checks.", "color": "#b77800", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Security control room", "sec": "Step ① Security and governance"}, {"id": "lv2", "name": "De-identification room", "sec": "Step ② De-identification and privacy"}, {"id": "lv3", "name": "Quality diagnosis room", "sec": "Step ③ Quality and standardization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "15", "label": "15F", "dept": "Observation deck · final check", "en": "Observatory & Final Review", "branch": "Shared space for all branches", "title": "Final summary review and quiz — Sessions 9–14", "ep": "Checkpoint for sessions 9–14", "file": "15_final_review.html", "biz": "After walking through floors 9–14, this is where you look out over the whole building from the top-floor observatory to wrap up with a summary and quiz.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "summary", "name": "Summary gallery", "sec": "Part 1 summary"}, {"id": "orig", "name": "Course question exam hall", "sec": "Part 2 course questions"}, {"id": "calc", "name": "Business calculation room", "sec": "Part 3 business calculations"}, {"id": "score", "name": "Scoreboard", "sec": "Score per session"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}]}</script>
+<script type="application/json" id="towerData">{"cur": "02", "company": {"ko": "Pindata Group", "en": "FinData Group", "hq": "Yeouido underground data center", "motto": "A fintech company that designs financial services with customer data", "note": "A fictional fintech company. The ground floor is the data center that hands out data; basement floors 1–15 are analysis departments next to the server rooms, one session per floor."}, "floors": [{"key": "00", "label": "1F", "dept": "Data Center · Information Desk", "en": "Data Center Desk", "branch": "Ground floor", "title": "Contents — Fundamentals of Fintech Data Analysis", "ep": "Contents", "file": "index.html", "biz": "The ground-floor data center. Check the data inventory and load the data you need straight into Colab. The analysis departments (sessions) are downstairs by elevator.", "color": "#5d6278", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "map", "name": "Floor directory", "sec": "Session map"}, {"id": "keys", "name": "One-line key points board", "sec": "One-line key points collection"}, {"id": "dash", "name": "Overall situation room", "sec": "Overall dashboard"}, {"id": "path", "name": "Concept staircase", "sec": "Concept flow"}, {"id": "data", "name": "Data inventory counter", "sec": "Practice data"}, {"id": "how", "name": "Team lounge", "sec": "Team · How to use"}, {"id": "about", "name": "Document archive", "sec": "Sources and principles"}]}, {"key": "01", "label": "B1", "dept": "Fintech Strategy Planning Office", "en": "Fintech Strategy", "branch": "Partner branch Seoul", "title": "Understanding the Fintech Industry and Fintech Data", "ep": "Session 01", "file": "01_fintech_industry.html", "biz": "This office sorts out how fintech differs from traditional finance and what data internet banks, simple payments, and robo-advisors use to make money.", "color": "#3f5fa8", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Bank comparison meeting room", "sec": "Step ① What is fintech"}, {"id": "lv2", "name": "Payment flow dashboard", "sec": "Step ② Business model"}, {"id": "lv3", "name": "Customer data reading room", "sec": "Step ③ Fintech data"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "02", "label": "B2", "dept": "Data Collection Team", "en": "Data Acquisition", "branch": "Partner branch Singapore", "title": "Fintech Data Collection Techniques", "ep": "Session 02", "file": "02_data_collection.html", "biz": "This is the team that gathers data through surveys, Open APIs, public datasets, and web scraping, and checks whether personal information is adequately protected.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Data map room", "sec": "Step ① Data characteristics"}, {"id": "lv2", "name": "Collection method lab", "sec": "Step ② Collection techniques"}, {"id": "lv3", "name": "Privacy inspection room", "sec": "Step ③ Collection considerations"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "03", "label": "B3", "dept": "Data Planning Office", "en": "Data Planning", "branch": "Partner branch London", "title": "Preparing data for analysis — collection planning", "ep": "Session 03", "file": "03_collection_plan.html", "biz": "This is the department that sets analysis goals first, then writes the plan for what to collect, how often, and from where.", "color": "#d23f2c", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Planning room", "sec": "Step ① Collection plan"}, {"id": "lv2", "name": "Platform analysis room", "sec": "Step ② Services and platforms"}, {"id": "lv3", "name": "Data dictionary archive", "sec": "Step ③ Detailed plan"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "04", "label": "B4", "dept": "Analysis Tools Support Desk", "en": "Analytics Enablement", "branch": "Partner branch New York", "title": "Understanding data analysis concepts", "ep": "Session 04", "file": "04_analysis_concepts.html", "biz": "This department picks the tools from Excel to Python and sets the standards for how AI models are built and validated.", "color": "#2563c9", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Tool consultation room", "sec": "Step ① Analysis tools"}, {"id": "lv2", "name": "Model classification board", "sec": "Step ② Types of AI models"}, {"id": "lv3", "name": "Validation lab", "sec": "Step ③ Development and validation process"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "05", "label": "B5", "dept": "Data Preparation Center", "en": "Data Preparation", "branch": "Partner branch Seoul", "title": "Classification model (1): Colab and data preprocessing", "ep": "Session 05", "file": "05_preprocessing.html", "biz": "A \"kitchen\"-style department where you set up the analysis environment, load data, and fix missing values, outliers, and labels.", "color": "#a8329f", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Colab workroom", "sec": "Step ① Environment and data structure"}, {"id": "lv2", "name": "Outlier inspection room", "sec": "Step ② Missing values and outliers"}, {"id": "lv3", "name": "Labeling workbench", "sec": "Step ③ Labels and data setup"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "06", "label": "B6", "dept": "Customer Churn Analysis Team", "en": "Churn Analytics", "branch": "Partner branch Toronto", "title": "Data analysis practice: KNN, SVM, splitting, standardization", "ep": "Session 06", "file": "06_knn_svm.html", "biz": "This team uses nearest neighbors (KNN) and dividing boundaries (SVM) to identify which customers will leave.", "color": "#b77800", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Neighbor voting room", "sec": "Step ① KNN"}, {"id": "lv2", "name": "Boundary design room", "sec": "Step ② SVM"}, {"id": "lv3", "name": "Scale balancing room", "sec": "Step ③ Splitting and standardization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "07", "label": "B7", "dept": "Model Validation Lab", "en": "Model Validation", "branch": "Partner branch Frankfurt", "title": "Evaluating data analysis models", "ep": "Session 07", "file": "07_model_evaluation.html", "biz": "The department that checks with confusion matrices, ROC, and cross-validation whether a model is truly usable, and stamps it before release.", "color": "#14899a", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Confusion matrix review room", "sec": "Step ① Confusion matrix and metrics"}, {"id": "lv2", "name": "ROC outlook room", "sec": "Step ② ROC and AUC"}, {"id": "lv3", "name": "Cross-validation lab", "sec": "Step ③ Optimization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "08", "label": "B8", "dept": "Midterm Checkpoint", "en": "Mid-level Checkpoint", "branch": "Transfer floor between Part 1 and Part 2", "title": "Midterm summary and quiz — lessons 1–7", "ep": "Checkpoint for sessions 1–7", "file": "08_midterm_review.html", "biz": "A lounge beside the cooling plant where staff who toured basement floors 1–7 rest before going deeper, review summaries, and check themselves with textbook questions and work calculations.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "summary", "name": "Summary gallery", "sec": "Part 1 summary"}, {"id": "orig", "name": "Course question exam hall", "sec": "Part 2 course questions"}, {"id": "calc", "name": "Business calculation room", "sec": "Part 3 business calculations"}, {"id": "score", "name": "Scoreboard", "sec": "Score per session"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "09", "label": "B9", "dept": "Insurance Pricing Team", "en": "Insurance Pricing", "branch": "Partner branch Zurich", "title": "Data analysis models: regression (1)", "ep": "Session 09", "file": "09_regression.html", "biz": "A department that builds regression models predicting \"how much\" (such as insurance premiums or spending) and measures error with MSE, RMSE, and R².", "color": "#3f5fa8", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "KNN regression room", "sec": "Step ① Regression and KNN regression"}, {"id": "lv2", "name": "Curve-fitting workshop", "sec": "Step ② Linear and nonlinear"}, {"id": "lv3", "name": "Error measurement room", "sec": "Step ③ Performance metrics"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "10", "label": "B10", "dept": "Credit Risk Modeling Lab", "en": "Credit Risk Modeling", "branch": "Partner branch London", "title": "Data analysis model: Regression model (2) — logistic, decision tree, feature engineering", "ep": "Session 10", "file": "10_logistic_tree.html", "biz": "This department handles logistic regression, which outputs probabilities; decision trees, which are easy to explain; and feature engineering, which creates good features.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Probability curve room", "sec": "Step ① Logistic regression"}, {"id": "lv2", "name": "Decision tree garden", "sec": "Step ② Decision trees"}, {"id": "lv3", "name": "Feature workshop", "sec": "Step ③ Feature engineering"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "11", "label": "B11", "dept": "Market Data Lab", "en": "Market Data Lab", "branch": "Partner branch New York", "title": "Deep learning models and time series data analysis", "ep": "Session 11", "file": "11_deep_learning_timeseries.html", "biz": "A lab for learning the principles of neural networks and handling time series such as stock prices with stationarity, AR, and ARIMA. (Educational only · not investment advice)", "color": "#d23f2c", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Neuron lab", "sec": "Step ① Neural networks"}, {"id": "lv2", "name": "Time series observatory", "sec": "Step ② Time series and stationarity"}, {"id": "lv3", "name": "Forecast simulator", "sec": "Step ③ AR models"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "12", "label": "B12", "dept": "Data Visualization Studio", "en": "Visualization Studio", "branch": "Partner branch Paris", "title": "FinTech data visualization", "ep": "Session 12", "file": "12_visualization.html", "biz": "A studio where you show the center, spread, and correlation with pictures, and pick the right chart for your purpose to build a report.", "color": "#2563c9", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Distribution gallery", "sec": "Step ① Central tendency and skew"}, {"id": "lv2", "name": "Correlation heatmap room", "sec": "Step ② Correlation and causation"}, {"id": "lv3", "name": "Chart selection room", "sec": "Step ③ Choosing charts"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "13", "label": "B13", "dept": "Robo-advisor business unit", "en": "Robo-Advisory", "branch": "Partner branch Singapore", "title": "Data-driven fintech service planning — robo-advisors", "ep": "Session 13", "file": "13_robo_advisor.html", "biz": "This is the service division that takes customers' investment profiles as data, divides assets, and evaluates rule-based trading and performance. (Educational only · not investment advice)", "color": "#a8329f", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Investment profile consultation room", "sec": "Step ① Data-based services"}, {"id": "lv2", "name": "Fee comparison room", "sec": "Step ② Service planning"}, {"id": "lv3", "name": "Trading rules lab", "sec": "Step ③ Algorithms and performance"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "14", "label": "B14", "dept": "Information Security and Data Governance Center", "en": "Security & Data Governance", "branch": "Yeouido headquarters direct", "title": "Data security and quality management", "ep": "Session 14", "file": "14_security_quality.html", "biz": "This center upholds the three security pillars and laws, and manages data to make it trustworthy through de-identification and quality checks.", "color": "#b77800", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "lv1", "name": "Security control room", "sec": "Step ① Security and governance"}, {"id": "lv2", "name": "De-identification room", "sec": "Step ② De-identification and privacy"}, {"id": "lv3", "name": "Quality diagnosis room", "sec": "Step ③ Quality and standardization"}, {"id": "dash", "name": "Situation room", "sec": "Dashboard at a glance"}, {"id": "duel", "name": "Showdown hall", "sec": "Fruit Fly vs AbaBot showdown"}, {"id": "sum", "name": "Summary desk", "sec": "Summary"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}, {"key": "15", "label": "B15", "dept": "Core Vault · Final Check", "en": "Core Vault & Final Review", "branch": "Lowest level of the data center", "title": "Final summary review and quiz — Sessions 9–14", "ep": "Checkpoint for sessions 9–14", "file": "15_final_review.html", "biz": "The core server vault on the deepest floor, where all data comes together. After touring basement floors 9–14, wrap up here with a summary and quiz.", "color": "#138a52", "rooms": [{"id": "three", "name": "Information desk", "sec": "3-line summary"}, {"id": "cast", "name": "Team lounge", "sec": "Lab cast"}, {"id": "summary", "name": "Summary gallery", "sec": "Part 1 summary"}, {"id": "orig", "name": "Course question exam hall", "sec": "Part 2 course questions"}, {"id": "calc", "name": "Business calculation room", "sec": "Part 3 business calculations"}, {"id": "score", "name": "Scoreboard", "sec": "Score per session"}, {"id": "kg", "name": "Reference room", "sec": "Knowledge index · Bundle"}]}]}</script>
 <script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
 <script type="module">
-// 핀데이터 그룹 본사 타워 — 3D 첫 화면 (three.js). 목차: 건물 전체, 회차: 그 층을 꺼내 평면으로 안내
+// 핀데이터 그룹 지하 데이터센터 — 3D 첫 화면 (three.js).
+// 목차: 지상 1층 데이터 센터 + 땅속 단면(지하 1~15층), 회차: 그 층을 땅속에서 꺼내 평면으로 안내
 const TW = document.getElementById('tower');
 const TD = JSON.parse(document.getElementById('towerData').textContent);
 const $t = s => TW.querySelector(s);
@@ -571,11 +616,40 @@ const stage = $t('.tw-stage'), cvBox = $t('.tw-cv'), lbBox = $t('.tw-labels'), c
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const IDX = TD.cur === '00';
 
-// 세계 지사 시각(목차)
-TW.querySelectorAll('.tw-clock span').forEach(el => {
-  const f = new Intl.DateTimeFormat('ko-KR', { timeZone: el.dataset.tz, hour: '2-digit', minute: '2-digit', hour12: false });
-  const tick = () => { try { el.querySelector('i').textContent = f.format(new Date()); } catch (e) {} };
-  tick(); setInterval(tick, 30000);
+// ── 1층 창구 탭(Data inventory · Load in Colab · Floors below) ──────────
+const tabs = [...TW.querySelectorAll('.tw-tabs [role=tab]')];
+function selTab(b, focus) {
+  tabs.forEach(x => {
+    const on = x === b;
+    x.setAttribute('aria-selected', on ? 'true' : 'false'); x.tabIndex = on ? 0 : -1;
+    const p = document.getElementById(x.getAttribute('aria-controls')); if (p) p.hidden = !on;
+  });
+  if (focus) b.focus();
+}
+tabs.forEach((b, i) => {
+  b.addEventListener('click', () => selTab(b));
+  b.addEventListener('keydown', ev => {
+    const d = ev.key === 'ArrowRight' ? 1 : ev.key === 'ArrowLeft' ? -1 : 0;
+    if (d) { ev.preventDefault(); selTab(tabs[(i + d + tabs.length) % tabs.length], true); }
+  });
+});
+const dirTab = document.getElementById('twt-dir');
+
+// ── Copy code(Colab 셀에 붙여 넣기용) ───────────────────────────
+function copyText(t) {
+  if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(t);
+  return new Promise((ok, no) => {
+    const a = document.createElement('textarea'); a.value = t; a.setAttribute('readonly', ''); a.style.position = 'fixed'; a.style.opacity = '0';
+    document.body.appendChild(a); a.select();
+    try { document.execCommand('copy') ? ok() : no(); } catch (e) { no(e); } finally { a.remove(); }
+  });
+}
+TW.addEventListener('click', ev => {
+  const b = ev.target.closest('button[data-copy]'); if (!b) return;
+  const t0 = b.dataset.t0 || (b.dataset.t0 = b.textContent);
+  copyText(b.dataset.copy).then(() => { b.textContent = 'Copied ✓'; b.classList.add('ok'); })
+    .catch(() => { b.textContent = 'Copy failed — select manually'; })
+    .finally(() => setTimeout(() => { b.textContent = t0; b.classList.remove('ok'); }, 1800));
 });
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -592,7 +666,7 @@ if (LIGHT) {
   $t('.tw-load').hidden = true;
   const bt = document.createElement('button');
   bt.type = 'button'; bt.className = 'tw-go3d';
-  bt.textContent = 'View 3D tower';
+  bt.textContent = 'View 3D data center';
   TW.classList.add('tw-light');
   bt.addEventListener('click', () => { bt.remove(); TW.classList.remove('tw-light'); $t('.tw-load').hidden = false; start(); });
   cvBox.appendChild(bt);
@@ -605,23 +679,16 @@ async function build() {
   const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
   const W = 7, DP = 5, PULL = DP + 2.6;
   const FL = TD.floors;
-  const FH = k => k === '00' ? 1.7 : k === '08' ? 0.8 : k === '15' ? 0.55 : 1.15;
-  // 쌍둥이 타워: 서관(1~7층) · 8층 스카이브리지 · 동관 고층부(9~14층, 15층 전망대)
-  const GAP = 5, XO = (W + GAP) / 2, SPAN = 2 * XO + W;
-  let yW = 0, YB = 0;
+  const KEYS = FL.map(f => f.key);
+  const FH = k => k === '00' ? 1.8 : k === '08' ? 0.95 : k === '15' ? 1.35 : 1.0;
+  // 지상 1층(데이터 센터) 아래로 지하 1층 → 지하 15층
+  let yy = 0;
   FL.forEach(f => {
-    const n = +f.key;
-    if (n === 0) { f.y = 0; f.h = FH('00'); f.tx = 0; f.w = SPAN; yW = f.h; }
-    else if (n <= 7) { f.tx = -XO; f.w = W; f.y = yW; f.h = FH(f.key); yW += f.h; }
+    f.tx = 0; f.w = W; f.h = FH(f.key);
+    if (f.key === '00') f.y = 0;
+    else { yy -= f.h; f.y = yy; }
   });
-  YB = yW;
-  let yE = YB + FH('08');
-  FL.forEach(f => {
-    const n = +f.key;
-    if (n === 8) { f.tx = 0; f.w = GAP; f.y = YB; f.h = FH('08'); }
-    else if (n >= 9) { f.tx = XO; f.w = W; f.y = yE; f.h = FH(f.key); yE += f.h; }
-  });
-  const TOP = yE;
+  const BOT = yy, ROOF = FH('00') + 0.7, SPAN = W;
   const cur = FL.find(f => f.key === TD.cur);
 
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
@@ -629,37 +696,20 @@ async function build() {
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   cvBox.appendChild(renderer.domElement);
   const scene = new THREE.Scene();
-  scene.fog = new THREE.Fog(0xf4f7fc, 60, 140);
+  scene.fog = new THREE.Fog(0xf4f1ec, 70, 150);
   const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 400);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.dampingFactor = 0.08; controls.enablePan = false;
-  controls.minPolarAngle = 0.15; controls.maxPolarAngle = Math.PI / 2 - 0.04;
+  controls.minPolarAngle = 0.15; controls.maxPolarAngle = Math.PI / 2 + 0.05;
   controls.minDistance = 6; controls.maxDistance = 120;
   controls.autoRotateSpeed = 0.55;
 
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xc9d3e3, 1.6));
-  const sun = new THREE.DirectionalLight(0xffffff, 1.7); sun.position.set(18, 30, 22); scene.add(sun);
-  const fill = new THREE.DirectionalLight(0xdfe8ff, 0.6); fill.position.set(-20, 10, -12); scene.add(fill);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc4b6, 1.5));
+  const sun = new THREE.DirectionalLight(0xffffff, 1.6); sun.position.set(16, 30, 26); scene.add(sun);
+  const fill = new THREE.DirectionalLight(0xdfe8ff, 0.7); fill.position.set(-14, -6, 20); scene.add(fill);
 
   const M = (c, o = {}) => new THREE.MeshStandardMaterial(Object.assign({ color: c, roughness: 0.75, metalness: 0.05 }, o));
   const box = (w, h, d, mat) => new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
-
-  // 땅 · 광장 · 나무
-  const ground = new THREE.Mesh(new THREE.CircleGeometry(48, 64), M(0xe9edf4, { roughness: 1 }));
-  ground.rotation.x = -Math.PI / 2; ground.position.y = -0.02; scene.add(ground);
-  const plaza = box(SPAN + 5, 0.04, DP + PULL + 5, M(0xf5f6f9, { roughness: 1 })); plaza.position.set(0, 0, (PULL) / 2); scene.add(plaza);
-  const road = box(60, 0.03, 3, M(0xd5dbe6, { roughness: 1 })); road.position.set(0, 0, DP / 2 + PULL + 4.5); scene.add(road);
-  const treeG = new THREE.ConeGeometry(0.55, 1.6, 10), trunkG = new THREE.CylinderGeometry(0.08, 0.08, 0.5, 6);
-  const treeM = M(0x6fae84), trunkM = M(0x9b7b5c);
-  [[-12, 2], [-12, 5], [-12, 8], [12, 2], [12, 5], [12, 8], [-3, 7.5], [3, 7.5], [0, 7.5]].forEach(([x, z]) => {
-    const t = new THREE.Mesh(treeG, treeM); t.position.set(x, 1.05, z); scene.add(t);
-    const k = new THREE.Mesh(trunkG, trunkM); k.position.set(x, 0.25, z); scene.add(k);
-  });
-  // 뒤편 낮은 건물(여의도 거리 느낌)
-  [[-17, -6, 5, 3.2, 4], [17, -5, 4, 2.4, 5]].forEach(([x, z, w, h, d]) => {
-    const a = box(w, h, d, M(0xdfe5ef)); a.position.set(x, h / 2, z); scene.add(a);
-    const g = box(w + 0.02, h * 0.55, d + 0.02, M(0xa9bfdc, { transparent: true, opacity: 0.55, roughness: 0.2 })); g.position.set(x, h * 0.55, z); scene.add(g);
-  });
 
   // 글자 판(캔버스)
   function signTex(lines, w = 1024, h = 256, bg = '#1d2a44', fg = '#ffffff') {
@@ -670,63 +720,106 @@ async function build() {
     const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
   }
 
-  // 코어(엘리베이터 샤프트)
-  [[-XO, YB + 0.9], [XO, TOP + 0.9]].forEach(([x, h]) => { const c = box(1.4, h, 1.0, M(0xcfd6e3)); c.position.set(x, h / 2, -DP / 2 - 0.45); scene.add(c); });
-  { // 동관 아랫부분: 강의 층이 아닌 공용 층(회의실·식당) — 누를 수 없음
-    const y0 = FH('00'), h = YB + FH('08') - y0;
-    const lowM = M(0xb9c6d6, { transparent: true, opacity: 0.5, roughness: 0.2, metalness: 0.2, depthWrite: false });
-    const low = box(W, h, DP, lowM); low.position.set(XO, y0 + h / 2, 0); scene.add(low);
-    const lp = [];
-    for (let yy = y0; yy <= y0 + h + 0.01; yy += h / 7) lp.push(XO - W / 2, yy, DP / 2 + 0.002, XO + W / 2, yy, DP / 2 + 0.002, XO + W / 2, yy, DP / 2 + 0.002, XO + W / 2, yy, -DP / 2);
-    const lg = new THREE.BufferGeometry(); lg.setAttribute('position', new THREE.Float32BufferAttribute(lp, 3));
-    scene.add(new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: 0x8796ae, transparent: true, opacity: 0.45 })));
-  }
+  // ── 땅 단면: 건물 둘레의 흙(뒤·왼쪽·오른쪽), 앞면은 잘라서 지하 층이 보이게 ──
+  const EV_X = -W / 2 - 0.75;                 // 왼쪽 앞 유리 엘리베이터 샤프트
+  const DEEP = BOT - 1.2, FZ = DP / 2 + 0.3;   // 흙 바닥 · 잘린 앞면
+  const strata = [[0, -0.5, 0x6f8f5a], [-0.5, -4.2, 0xb08b62], [-4.2, -10, 0x9c7a58], [-10, DEEP, 0x8a8a8f]];
+  const soilParts = [   // [x0, x1, z0, z1]
+    [-14, 14, -13, -DP / 2 - 0.3],
+    [-14, EV_X - 0.55, -DP / 2 - 0.3, FZ],
+    [W / 2 + 0.3, 14, -DP / 2 - 0.3, FZ],
+  ];
+  soilParts.forEach(([x0, x1, z0, z1]) => strata.forEach(([y0, y1, c]) => {
+    const h = y0 - y1; if (h <= 0) return;
+    const b = box(x1 - x0, h, z1 - z0, M(c, { roughness: 1 })); b.position.set((x0 + x1) / 2, (y0 + y1) / 2, (z0 + z1) / 2); scene.add(b);
+  }));
+  const grass = M(0xd8e3cc, { roughness: 1 });
+  soilParts.forEach(([x0, x1, z0, z1]) => { const g = box(x1 - x0, 0.04, z1 - z0, grass); g.position.set((x0 + x1) / 2, 0.02, (z0 + z1) / 2); scene.add(g); });
+  // 앞면 단면 위 가는 테두리(지표선)
+  { const lg = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-14, 0.04, FZ + 0.01), new THREE.Vector3(14, 0.04, FZ + 0.01)]);
+    scene.add(new THREE.Line(lg, new THREE.LineBasicMaterial({ color: 0x5b6b4b }))); }
+  // 바닥 암반 아래 판
+  { const bed = box(28, 0.3, 13 + FZ, M(0x7d7d84, { roughness: 1 })); bed.position.set(0, DEEP - 0.15, (FZ - 13) / 2); scene.add(bed); }
+  // 지상: 나무 · 냉각탑 · 뒤편 낮은 건물
+  const treeG = new THREE.ConeGeometry(0.55, 1.6, 10), trunkG = new THREE.CylinderGeometry(0.08, 0.08, 0.5, 6);
+  const treeM = M(0x6fae84), trunkM = M(0x9b7b5c);
+  [[-11, -2], [-11, 1.5], [-8.5, -7], [10.5, -1], [10.5, 1.8], [8, -8], [-3, -9], [3, -9.5]].forEach(([x, z]) => {
+    const t = new THREE.Mesh(treeG, treeM); t.position.set(x, 1.05, z); scene.add(t);
+    const k = new THREE.Mesh(trunkG, trunkM); k.position.set(x, 0.25, z); scene.add(k);
+  });
+  [[-9, -10, 4, 2.6, 3], [9.5, -10.5, 3.5, 2, 3.5]].forEach(([x, z, w, h, d]) => {
+    const a = box(w, h, d, M(0xdfe5ef)); a.position.set(x, h / 2, z); scene.add(a);
+    const g = box(w + 0.02, h * 0.55, d + 0.02, M(0xa9bfdc, { transparent: true, opacity: 0.55, roughness: 0.2 })); g.position.set(x, h * 0.55, z); scene.add(g);
+  });
+
+  // 유리 엘리베이터 샤프트(지붕 ~ 최하층)와 엘리베이터 칸
+  const shaftH = ROOF - BOT;
+  const shaft = box(0.9, shaftH, 0.9, M(0xbfd6e6, { transparent: true, opacity: 0.28, roughness: 0.1, depthWrite: false }));
+  shaft.position.set(EV_X, BOT + shaftH / 2, DP / 2 - 0.55); scene.add(shaft);
+  { const se = new THREE.LineSegments(new THREE.EdgesGeometry(shaft.geometry), new THREE.LineBasicMaterial({ color: 0x6d7f99 })); se.position.copy(shaft.position); scene.add(se); }
+  const carM = M(0xf2a516, { emissive: new THREE.Color(0xf2a516), emissiveIntensity: 0.35 });
+  const evCar = box(0.7, 0.62, 0.7, carM); evCar.position.set(EV_X, FH('00') * 0.2, DP / 2 - 0.55); scene.add(evCar);
+  const carStop = f => f.y + 0.12;
 
   const tower = new THREE.Group(); scene.add(tower);
   const hits = [], floorObj = {};
-  const glassM = M(0x8cc3c4, { transparent: true, opacity: 0.4, roughness: 0.15, metalness: 0.2, depthWrite: false });
+  const glassUp = M(0x8cc3c4, { transparent: true, opacity: 0.4, roughness: 0.15, metalness: 0.2, depthWrite: false });
+  const glassDn = M(0x9fb0c8, { transparent: true, opacity: 0.34, roughness: 0.2, metalness: 0.15, depthWrite: false });
   const glassG = M(0xa7d4bb, { transparent: true, opacity: 0.42, roughness: 0.2, depthWrite: false });
-  const slabM = M(0xe3e7ef), mullM = new THREE.LineBasicMaterial({ color: 0x8796ae, transparent: true, opacity: 0.55 });
+  const slabM = M(0xd9dde6), mullM = new THREE.LineBasicMaterial({ color: 0x7d8aa3, transparent: true, opacity: 0.6 });
+  const rackM = M(0x2b3446, { roughness: 0.5, metalness: 0.3 });
 
   FL.forEach(f => {
     const g = new THREE.Group(); g.position.set(f.tx, f.y, 0); tower.add(g);
-    const W = f.w, DP0 = DP; // 이 층의 폭
     const col = new THREE.Color(f.color);
     const bandM = M(col, { emissive: col.clone(), emissiveIntensity: 0.0 });
     const band = box(W + 0.3, 0.1, DP + 0.3, bandM); band.position.y = 0.06; g.add(band);
     const slab = box(W + 0.2, 0.04, DP + 0.2, slabM); slab.position.y = 0.12; g.add(slab);
-    const o = { f, g, bandM, glass: null, mats: [] };
-    if (f.key === '15') {
-      // 옥상: 난간 · 지구본 · 간판
-      const pm = M(0xdfe5ee);
-      [[W + 0.2, 0.4, 0.12, 0, DP / 2 + 0.04], [W + 0.2, 0.4, 0.12, 0, -DP / 2 - 0.04], [0.12, 0.4, DP + 0.2, W / 2 + 0.04, 0], [0.12, 0.4, DP + 0.2, -W / 2 - 0.04, 0]]
-        .forEach(([w, h, d, x, z]) => { const p = box(w, h, d, pm); p.position.set(x, 0.3, z); g.add(p); });
-      const deck = box(W - 0.4, 0.02, DP - 0.4, M(0xcfe7d8)); deck.position.y = 0.11; g.add(deck);
-      const globe = new THREE.Mesh(new THREE.IcosahedronGeometry(0.9, 2), new THREE.MeshBasicMaterial({ color: 0x3f5fa8, wireframe: true, transparent: true, opacity: 0.7 }));
-      globe.position.set(1.9, 1.35, -0.6); g.add(globe); o.globe = globe; o.deco = [globe];
-      const stand = box(0.12, 0.6, 0.12, pm); stand.position.set(1.9, 0.4, -0.6); g.add(stand); o.deco.push(stand);
-      const sign = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 0.9), new THREE.MeshBasicMaterial({ map: signTex(['FINDATA GROUP', 'Data · Finance']), side: THREE.DoubleSide }));
-      sign.position.set(-1.4, 1.25, -DP / 2 + 0.25); g.add(sign); o.deco.push(sign);
-      const sl = box(0.08, 0.7, 0.08, pm); sl.position.set(-2.8, 0.45, -DP / 2 + 0.25); g.add(sl);
-      const sr = sl.clone(); sr.position.x = 0; g.add(sr); o.deco.push(sl, sr);
+    const o = { f, g, bandM, glass: null, deco: [] };
+    const gh = f.h - 0.12;
+    const gm = f.key === '00' ? glassUp.clone() : f.key === '08' ? glassG.clone() : glassDn.clone();
+    const glass = box(W, gh, DP, gm); glass.position.y = 0.12 + gh / 2; g.add(glass); o.glass = glass;
+    const edges = new THREE.LineSegments(new THREE.EdgesGeometry(glass.geometry), mullM); edges.position.copy(glass.position); g.add(edges);
+    const pts = []; const hw = W / 2, hd = DP / 2;
+    for (let x = -hw + 1; x < hw - 0.01; x += 1) pts.push(x, 0.12, hd + 0.001, x, 0.12 + gh, hd + 0.001);
+    const mg = new THREE.BufferGeometry(); mg.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
+    g.add(new THREE.LineSegments(mg, mullM));
+
+    if (f.key === '00') {
+      // 지상 1층 데이터 센터: 앞 차양 · 간판 · 지붕 냉각기 · 데이터 창구 책상
+      const can = box(3.6, 0.1, 1.0, M(0xdfe5ee)); can.position.set(0.6, 1.3, DP / 2 + 0.5); g.add(can);
+      const sign = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 0.42), new THREE.MeshBasicMaterial({ map: signTex(['FINDATA DATA CENTER  ·  1F'], 1024, 128) }));
+      sign.position.set(0.6, 1.5, DP / 2 + 1.01); g.add(sign);
+      const roof = box(W + 0.2, 0.1, DP + 0.2, M(0xc9d0dc)); roof.position.y = FH('00') + 0.05; g.add(roof);
+      const fanM = M(0x9aa6b8), bladeM = new THREE.MeshBasicMaterial({ color: 0x3f4a5e });
+      o.fans = [];
+      [-2, 0, 2].forEach(x => {
+        const u = box(1.4, 0.45, 1.4, fanM); u.position.set(x, FH('00') + 0.33, -0.9); g.add(u);
+        const fan = new THREE.Mesh(new THREE.CylinderGeometry(0.5, 0.5, 0.04, 3), bladeM); fan.position.set(x, FH('00') + 0.57, -0.9); g.add(fan); o.fans.push(fan);
+      });
+      const desk = box(2.2, 0.45, 0.5, M(0xf2a516)); desk.position.set(0.8, 0.35, 0.6); g.add(desk); o.deco.push(desk);
+      [-1.4, 3.0].forEach(x => { const s = box(0.5, 1.2, 0.8, rackM); s.position.set(x, 0.72, -1.2); g.add(s); o.deco.push(s); });
     } else {
-      const inset = 0;
-      const gh = f.h - 0.12;
-      const glass = box(W - inset + (f.key === '08' ? 0.4 : 0), gh, DP - (f.key === '08' ? 1.2 : 0), f.key === '08' ? glassG.clone() : glassM.clone());
-      glass.position.y = 0.12 + gh / 2; g.add(glass); o.glass = glass;
-      const edges = new THREE.LineSegments(new THREE.EdgesGeometry(glass.geometry), mullM); edges.position.copy(glass.position); g.add(edges);
-      // 세로 창살
-      const pts = []; const hw = (W - inset) / 2, hd = (DP - (f.key === '08' ? 1.2 : 0)) / 2;
-      for (let x = -hw + 1; x < hw - 0.01; x += 1) { pts.push(x, 0.12, hd + 0.001, x, 0.12 + gh, hd + 0.001, x, 0.12, -hd - 0.001, x, 0.12 + gh, -hd - 0.001); }
-      for (let z = -hd + 1; z < hd - 0.01; z += 1) { pts.push(hw + 0.001, 0.12, z, hw + 0.001, 0.12 + gh, z, -hw - 0.001, 0.12, z, -hw - 0.001, 0.12 + gh, z); }
-      const mg = new THREE.BufferGeometry(); mg.setAttribute('position', new THREE.Float32BufferAttribute(pts, 3));
-      g.add(new THREE.LineSegments(mg, mullM));
-      if (f.key === '08') { [[-1.8, 1.4], [1.8, 1.4], [-1.8, -1.4], [1.8, -1.4]].forEach(([x, z]) => { const t = new THREE.Mesh(new THREE.SphereGeometry(0.28, 10, 8), treeM); t.position.set(x, 0.42, z); g.add(t); (o.deco = o.deco || []).push(t); }); }
-      if (f.key === '00') {
-        const can = box(3.6, 0.1, 1.6, M(0xdfe5ee)); can.position.set(0, 1.25, DP / 2 + 0.8); g.add(can);
-        [-1.6, 1.6].forEach(x => { const p = box(0.1, 1.2, 0.1, M(0xb8c2d3)); p.position.set(x, 0.62, DP / 2 + 1.5); g.add(p); });
-        const sign = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 0.42), new THREE.MeshBasicMaterial({ map: signTex(['FINDATA GROUP · Yeouido HQ'], 1024, 128) }));
-        sign.position.set(0, 1.45, DP / 2 + 1.61); g.add(sign);
+      // 지하 층: 서버 랙 두 줄 + 층 색 표시등
+      const n = 6, rh = Math.min(0.7, gh * 0.72);
+      const rG = new THREE.BoxGeometry(0.62, rh, 0.6), lG = new THREE.BoxGeometry(0.5, 0.05, 0.02);
+      const racks = new THREE.InstancedMesh(rG, rackM, n * 2);
+      const leds = new THREE.InstancedMesh(lG, new THREE.MeshBasicMaterial({ color: col }), n * 2);
+      const m4 = new THREE.Matrix4(); let k = 0;
+      [-1.35, 0.15].forEach(z => { for (let i = 0; i < n; i++) {
+        const x = -W / 2 + 0.95 + i * ((W - 1.6) / (n - 1)) * 0.86 + 0.3;
+        m4.makeTranslation(x, 0.14 + rh / 2, z); racks.setMatrixAt(k, m4);
+        m4.makeTranslation(x, 0.14 + rh * 0.75, z + 0.31); leds.setMatrixAt(k, m4); k++;
+      } });
+      g.add(racks, leds); o.deco.push(racks, leds); o.leds = leds;
+      if (f.key === '08') { [[-2.6, 1.6], [2.6, 1.6]].forEach(([x, z]) => { const t = new THREE.Mesh(new THREE.SphereGeometry(0.28, 10, 8), treeM); t.position.set(x, 0.42, z); g.add(t); o.deco.push(t); }); }
+      if (f.key === '15') {
+        // 코어 볼트: 빛나는 데이터 코어
+        const core = new THREE.Mesh(new THREE.IcosahedronGeometry(0.5, 1), new THREE.MeshBasicMaterial({ color: 0x3f5fa8, wireframe: true, transparent: true, opacity: 0.85 }));
+        core.position.set(2.3, 0.75, 1.3); g.add(core); o.globe = core; o.deco.push(core);
+        const ped = box(0.7, 0.2, 0.7, M(0x5d6278)); ped.position.set(2.3, 0.22, 1.3); g.add(ped); o.deco.push(ped);
+        const vs = new THREE.Mesh(new THREE.PlaneGeometry(2.4, 0.36), new THREE.MeshBasicMaterial({ map: signTex(['CORE VAULT  ·  B15'], 1024, 150, '#138a52') }));
+        vs.position.set(-1.2, gh - 0.1, -DP / 2 + 0.05); g.add(vs); o.deco.push(vs);
       }
     }
     const hit = new THREE.Mesh(new THREE.BoxGeometry(W + 0.4, Math.max(f.h, 0.6), DP + 0.4), new THREE.MeshBasicMaterial({ visible: false }));
@@ -749,7 +842,6 @@ async function build() {
     const evs = new THREE.Mesh(new THREE.PlaneGeometry(0.8, 0.3), new THREE.MeshBasicMaterial({ map: signTex(['EV  ▲▼'], 512, 192, '#5d6a85') }));
     evs.position.set(hall0 + 0.65, PY + 0.7, -0.89); plan.add(evs);
     const rs = cur.rooms;
-    // 안내 데스크(rooms[0])
     desk = { r: rs[0], i: 0, x: hall0 + 0.75, z: 1.0 };
     const dm = M(cur.color, { transparent: true, opacity: 0.85 });
     const dk = box(1.0, 0.4, 0.5, dm); dk.position.set(desk.x, PY + 0.2, desk.z); dk.userData.room = 0; plan.add(dk);
@@ -761,7 +853,7 @@ async function build() {
     rest.forEach((r, j) => {
       const top = j < n1, k = top ? j : j - n1, n = top ? n1 : n2;
       const w = (x1 - x0) / n;
-      const xi = top ? k : (n - 1 - k);          // 아래 줄은 오른쪽에서 왼쪽으로(ㄷ자 동선)
+      const xi = top ? k : (n - 1 - k);
       const cx = x0 + w * (xi + 0.5), d = DP / 2 - cw, cz = top ? -(cw + d / 2) : (cw + d / 2);
       const c = new THREE.Color(roomCol(r));
       const fm = M(c, { transparent: true, opacity: 0.28, emissive: c.clone(), emissiveIntensity: 0, depthWrite: false });
@@ -774,21 +866,18 @@ async function build() {
       const tb = box(Math.min(0.9, w * 0.45), 0.22, 0.5, M(0xffffff)); tb.position.set(cx, PY + 0.14, cz); plan.add(tb);
       rooms.push({ r, i: rooms.length, x: cx, z: cz, w, top, fm, wm, pos: new THREE.Vector3(cx, PY + 0.75, cz), meshes: [tile, wall] });
     });
-    // 동선: 엘리베이터 → 데스크 → 위 줄(→) → 끝에서 돌아 아래 줄(←) → 엘리베이터
     const P = [[hall0 + 0.65, -0.6], [hall0 + 0.75, 0.45], [x0, -0.18], [x1 - 0.3, -0.18], [x1 - 0.3, 0.18], [x0, 0.18], [hall0 + 0.9, 0.18], [hall0 + 0.65, -0.6]]
       .map(([x, z]) => new THREE.Vector3(x, PY + 0.05, z));
     route = new THREE.CurvePath(); for (let i = 0; i < P.length - 1; i++) route.add(new THREE.LineCurve3(P[i], P[i + 1]));
     routeLen = route.getLength();
     const rg = new THREE.BufferGeometry().setFromPoints(route.getSpacedPoints(160));
     const rl = new THREE.Line(rg, new THREE.LineDashedMaterial({ color: new THREE.Color(cur.color), dashSize: 0.18, gapSize: 0.12 })); rl.computeLineDistances(); plan.add(rl);
-    // 화살표
     const arG = new THREE.ConeGeometry(0.09, 0.22, 8), arM = new THREE.MeshBasicMaterial({ color: new THREE.Color(cur.color) });
     for (let t = 0.04; t < 1; t += 0.06) {
       const p = route.getPointAt(t), q = route.getTangentAt(t);
       const a = new THREE.Mesh(arG, arM); a.position.copy(p); a.position.y += 0.02;
       a.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), q); plan.add(a);
     }
-    // 걷는 사람
     walker = new THREE.Group();
     const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.13, 0.28, 4, 10), M(new THREE.Color(cur.color), { emissive: new THREE.Color(cur.color), emissiveIntensity: 0.25 }));
     body.position.y = 0.27; walker.add(body);
@@ -804,7 +893,7 @@ async function build() {
     lbBox.appendChild(el); return el;
   }
   FL.forEach(f => {
-    const short = f.key === '00' ? 'Lobby' : f.dept;
+    const short = f.key === '00' ? 'Data center' : f.dept;
     const el = mkLabel('fl' + (f.key === TD.cur ? ' cur' : ''), `<b>${esc(f.label)}</b><span>${esc(short)}</span><small>${esc(f.ep)}</small>`, f.color, () => openCard(f.key));
     labels.push({ el, kind: 'fl', key: f.key, f });
   });
@@ -812,15 +901,17 @@ async function build() {
     const el = mkLabel('rm', `<b>${i === 0 ? 'EV' : i}</b><span>${esc(rm.r.name)}</span><small>${esc(rm.r.sec)}</small>`, rm.i === 0 ? cur.color : (rm.fm ? '#' + rm.fm.color.getHexString() : cur.color), () => goSec(rm.r.id));
     labels.push({ el, kind: 'rm', rm, i });
   });
+  const lbGround = mkLabel('fl gl', '<b>▼</b><span>Ground level · underground below</span>', '#5b6b4b');
 
   // ── 카메라 시점 ───────────────────────────────────────
   const tmp = new THREE.Vector3();
   function viewBuilding() {
     const a = Math.max(camera.aspect, 0.45), t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
     const narrow = camera.aspect < 0.9;
-    const d = Math.max((TOP + 4) / 2 / t, (SPAN * 1.75) / 2 / (t * a)) * (narrow ? 1.12 : 1.04);
-    const dir = new THREE.Vector3(0.78, 0.36, 1).normalize();
-    const tg = new THREE.Vector3(0, TOP / 2 + (narrow ? 0.6 : -0.2), 1.0);
+    const H = ROOF - BOT;
+    const d = Math.max((H + 3) / 2 / t, (SPAN * 2.6) / 2 / (t * a)) * (narrow ? 1.1 : 1.02);
+    const dir = new THREE.Vector3(0.62, 0.3, 1).normalize();
+    const tg = new THREE.Vector3(narrow ? 0 : 1.2, (ROOF + BOT) / 2, 1.0);
     return { pos: tg.clone().addScaledVector(dir, d), tg };
   }
   function viewPlan() {
@@ -838,13 +929,13 @@ async function build() {
   }
   const ease = x => x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 
-  let mode = IDX ? 'b' : 'b', pull = 0, pullTo = 0;
+  let mode = 'b', pull = 0, pullTo = 0;
   function setMode(m, fly = true) {
     mode = m;
     TW.querySelectorAll('.tw-tools button[data-v=b],.tw-tools button[data-v=p]').forEach(b => b.classList.toggle('on', b.dataset.v === m));
     if (!IDX) pullTo = m === 'p' ? 1 : 0;
     if (m === 'p') { controls.autoRotate = false; closeCard(); }
-    $t('.tw-hint').textContent = m === 'p' ? 'Press a room to go down to it · drag to rotate' : (IDX ? 'Drag to rotate and view; tap a floor to open its guide card' : 'Press a floor to open its info card · back to "this floor plan"');
+    $t('.tw-hint').textContent = m === 'p' ? 'Click a room to jump there · drag to rotate' : (IDX ? 'Drag to rotate; click a basement floor to open its guide card' : 'Click a floor to open its guide card · go back with “Floor plan”');
     if (fly) flyTo(m === 'p' ? viewPlan() : viewBuilding(), m === 'p' ? 1700 : 1300);
   }
 
@@ -855,13 +946,16 @@ async function build() {
     if (!IDX && mode === 'p') return;
     cardKey = key; card.style.setProperty('--c', f.color);
     const here = key === TD.cur;
-    const go = here ? (IDX ? `<a class="go" href="#map">View session map by floor ↓</a>` : `<a class="go" href="#" data-plan>View this floor plan</a>`)
-      : `<a class="go" href="${esc(f.file)}">${esc(f.label)} ${key === '00' ? '로비(목차)' : '이 층으로 올라가기'} →</a>`;
-    card.innerHTML = `<button class="x" type="button" aria-label="Close">×</button><span class="k">${esc(f.label)} · ${esc(f.en)} · ${esc(f.branch)}</span><h4>${esc(f.dept)}</h4><p><b>${esc(f.ep)}</b> ${esc(f.title)}</p><p>${esc(f.biz)}</p>${here && !IDX ? '<p class="k">지금 계신 층입니다.</p>' : ''}${go}`;
+    const upward = KEYS.indexOf(key) < KEYS.indexOf(TD.cur);
+    const go = here ? (IDX ? `<a class="go" href="#" data-dir>View data inventory · floor guide</a>` : `<a class="go" href="#" data-plan>View this floor plan</a>`)
+      : `<a class="go" href="${esc(f.file)}">${esc(f.label)} ${key === '00' ? 'Go up to the data center (contents)' : upward ? 'Go up to this floor' : 'Go down to this floor'} →</a>`;
+    const where = key === '00' ? 'Ground floor' : `Basement ${esc(f.label.slice(1))}`;
+    card.innerHTML = `<button class="x" type="button" aria-label="Close">×</button><span class="k">${where} · ${esc(f.en)} · ${esc(f.branch)}</span><h4>${esc(f.dept)}</h4><p><b>${esc(f.ep)}</b> ${esc(f.title)}</p><p>${esc(f.biz)}</p>${here && !IDX ? '<p class="k">You are on this floor.</p>' : ''}${go}`;
     card.hidden = false;
     card.querySelector('.x').onclick = closeCard;
     const pl = card.querySelector('[data-plan]'); if (pl) pl.onclick = ev => { ev.preventDefault(); setMode('p'); };
-    if (IDX) markDir(key);
+    const dr = card.querySelector('[data-dir]'); if (dr) dr.onclick = ev => { ev.preventDefault(); const t0 = document.getElementById('twt-inv'); if (t0) selTab(t0, true); };
+    if (IDX) { markDir(key); evTo = f; }
   }
   function closeCard() { card.hidden = true; cardKey = null; if (IDX) markDir(null); }
   function markDir(k) { TW.querySelectorAll('.tw-dir li').forEach(li => li.classList.toggle('on', li.dataset.k === k)); }
@@ -896,11 +990,11 @@ async function build() {
     else closeCard();
   });
 
-  // 안내판과 연동
-  TW.querySelectorAll('.tw-dir li').forEach(li => {
-    li.addEventListener('mouseenter', () => { hoverKey = li.dataset.k; });
+  // 안내판과 연동(목록에 마우스를 올리면 그 층이 빛나고 엘리베이터가 그 층으로)
+  TW.querySelectorAll('.tw-dir li[data-k]').forEach(li => {
+    const on = () => { hoverKey = li.dataset.k; const f = FL.find(x => x.key === li.dataset.k); if (f && IDX) evTo = f; };
+    li.addEventListener('mouseenter', on); li.addEventListener('focusin', on);
     li.addEventListener('mouseleave', () => { hoverKey = null; });
-    li.addEventListener('focusin', () => { hoverKey = li.dataset.k; });
   });
   const routeLis = [...TW.querySelectorAll('.tw-route li')];
   routeLis.forEach((li, i) => { li.addEventListener('mouseenter', () => { hoverRoom = i; }); li.addEventListener('mouseleave', () => { hoverRoom = -1; }); });
@@ -924,13 +1018,17 @@ async function build() {
   let visible = true;
   new IntersectionObserver(es => { visible = es[0].isIntersecting; }, { threshold: 0.01 }).observe(stage);
 
+  // 엘리베이터: 목차에서는 천천히 오르내리고, 회차 쪽에서는 1층에서 그 층까지 내려간다
+  let evTo = IDX ? null : cur;
+  if (REDUCED && evTo) evCar.position.y = carStop(evTo);
+
   // 첫 시점
   const vb = viewBuilding(); camera.position.copy(vb.pos); controls.target.copy(vb.tg); controls.update();
   if (IDX) { setSpin(true); }
   else {
     floorObj[cur.key].bandM.emissiveIntensity = 0.6;
     if (REDUCED) { setMode('p'); pull = 1; }
-    else setTimeout(() => { if (mode === 'b' && !tween) setMode('p'); }, 1100);
+    else setTimeout(() => { if (mode === 'b' && !tween) setMode('p'); }, 1500);
   }
 
   // ── 그리기 ───────────────────────────────────────────
@@ -948,6 +1046,11 @@ async function build() {
       if (k >= 1) tween = null;
     }
     controls.update();
+    // 엘리베이터 칸
+    if (!REDUCED) {
+      const ty = evTo ? carStop(evTo) : (FH('00') * 0.2 + (BOT - FH('00') * 0.2) * (0.5 - 0.5 * Math.cos(now / 9000)));
+      evCar.position.y += (ty - evCar.position.y) * Math.min(1, dt * (evTo ? 2.2 : 6));
+    }
     // 층 꺼내기
     if (!IDX) {
       pull += (pullTo - pull) * Math.min(1, dt * (REDUCED ? 60 : 3.2));
@@ -956,16 +1059,18 @@ async function build() {
       plan.visible = pull > 0.55;
       if (o.glass) { o.glass.visible = pull < 0.35; }
       if (o.deco) o.deco.forEach(m => { m.visible = pull < 0.35; });
-      FL.forEach(f => { const g = floorObj[f.key].glass; if (g && f.key !== cur.key) g.material.opacity = (f.key === '08' ? 0.42 : 0.38) * (1 - 0.45 * pull); });
+      FL.forEach(f => { const g = floorObj[f.key].glass; if (g && f.key !== cur.key) g.material.opacity = (f.key === '00' ? 0.4 : f.key === '08' ? 0.42 : 0.34) * (1 - 0.45 * pull); });
     }
-    // 강조
-    FL.forEach(f => {
+    // 강조 · 서버 표시등 깜빡임
+    FL.forEach((f, i) => {
       const o = floorObj[f.key];
       const on = f.key === hoverKey || f.key === cardKey;
       const base = (!IDX && f.key === cur.key) ? 0.35 + 0.3 * Math.sin(now / 380) : 0;
       o.bandM.emissiveIntensity = on ? 0.9 : base;
       if (o.glass) o.glass.material.emissive?.set(on ? f.color : 0x000000), o.glass.material.emissiveIntensity = on ? 0.25 : 0;
-      if (o.globe) o.globe.rotation.y += dt * 0.4;
+      if (o.globe) { o.globe.rotation.y += dt * 0.6; o.globe.rotation.x += dt * 0.25; }
+      if (o.fans) o.fans.forEach(fn => { fn.rotation.y += dt * (REDUCED ? 0 : 3); });
+      if (o.leds && !REDUCED) o.leds.material.color.setStyle(f.color).multiplyScalar(0.75 + 0.25 * Math.sin(now / 260 + i * 1.7));
     });
     // 걷는 사람
     let nowRoom = -1;
@@ -986,30 +1091,30 @@ async function build() {
     // 라벨 위치
     const cw = stage.clientWidth, ch = stage.clientHeight;
     camera.getWorldDirection(fwd); right.crossVectors(fwd, up).normalize();
+    const place = (el, vis, left) => {
+      el.classList.toggle('hide', !vis);
+      if (vis) el.style.transform = `translate(${((tmp.x + 1) / 2 * cw).toFixed(1)}px,${((1 - tmp.y) / 2 * ch).toFixed(1)}px) ${left === 'c' ? 'translate(-50%,-100%)' : left ? 'translate(-100%,-50%)' : 'translate(0,-50%)'}`;
+    };
     labels.forEach(L => {
       let show;
       if (L.kind === 'fl') {
         show = IDX || mode === 'b' || L.key === TD.cur;
         if (!IDX && mode === 'p' && L.key === TD.cur) show = false;
         const f = L.f, o = floorObj[f.key];
-        L.mid = f.key === '08' && (IDX || mode === 'b');
-        if (L.mid) { tmp.set(0, f.y + f.h + 0.75, o.g.position.z); L.left = false; }   // 스카이브리지: 다리 위 가운데
-        else {
-          const lx = f.key === '00' ? XO : f.tx, side = (f.tx < 0 || f.key === '08') ? -1 : 1;
-          L.left = side < 0;
-          tmp.set(lx, f.y + Math.max(f.h, 0.6) / 2, o.g.position.z).addScaledVector(right, side * (W * 0.62 + 0.35));
-        }
+        tmp.set(f.tx, f.y + Math.max(f.h, 0.6) / 2, o.g.position.z + DP / 2).addScaledVector(right, W * 0.55 + 0.35);
       } else {
         show = mode === 'p' && plan.visible;
         tmp.copy(L.rm.pos); plan.localToWorld(tmp);
       }
       tmp.project(camera);
       const vis = show && tmp.z < 1 && tmp.x > -1.2 && tmp.x < 1.2 && tmp.y > -1.2 && tmp.y < 1.2;
-      L.el.classList.toggle('hide', !vis);
-      if (vis) L.el.style.transform = `translate(${((tmp.x + 1) / 2 * cw).toFixed(1)}px,${((1 - tmp.y) / 2 * ch).toFixed(1)}px) ${L.kind === 'fl' ? (L.mid ? 'translate(-50%,-100%)' : L.left ? 'translate(-100%,-50%)' : 'translate(0,-50%)') : 'translate(-50%,-100%)'}`;
+      place(L.el, vis, L.kind === 'fl' ? false : 'c');
       const on = L.kind === 'fl' ? (L.key === hoverKey || L.key === cardKey) : (L.i === hoverRoom || L.i === nowRoom);
       L.el.classList.toggle('on', on);
     });
+    // 지표면 표시(왼쪽)
+    tmp.set(-14, 0.05, FZ); tmp.project(camera);
+    place(lbGround, (IDX || mode === 'b') && tmp.z < 1 && tmp.x > -1.05 && tmp.x < 1.2 && tmp.y > -1 && tmp.y < 1, false);
     renderer.render(scene, camera);
   }
   frame();

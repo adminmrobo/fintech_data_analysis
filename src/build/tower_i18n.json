@@ -1,0 +1,824 @@
+{
+ "en": {
+  "company": {
+   "hq": "Yeouido underground data center",
+   "note": "A fictional fintech company. The ground floor is the data center that hands out data; basement floors 1–15 are analysis departments next to the server rooms, one session per floor."
+  },
+  "floor": {
+   "00": {
+    "dept": "Data Center · Information Desk",
+    "branch": "Ground floor",
+    "biz": "The ground-floor data center. Check the data inventory and load the data you need straight into Colab. The analysis departments (sessions) are downstairs by elevator.",
+    "rooms": {
+     "data": "Data inventory counter"
+    }
+   },
+   "08": {
+    "dept": "Midterm Checkpoint",
+    "branch": "Transfer floor between Part 1 and Part 2",
+    "biz": "A lounge beside the cooling plant where staff who toured basement floors 1–7 rest before going deeper, review summaries, and check themselves with textbook questions and work calculations."
+   },
+   "15": {
+    "dept": "Core Vault · Final Check",
+    "branch": "Lowest level of the data center",
+    "biz": "The core server vault on the deepest floor, where all data comes together. After touring basement floors 9–14, wrap up here with a summary and quiz."
+   }
+  },
+  "ds": [
+   "Credit card customers: 20 columns and churn flag",
+   "Insurance charges by age, sex, BMI, children, smoking and region",
+   "Travel insurance policies and claim flag",
+   "Shoppers’ salary, purchase history and annual spending",
+   "9 website features and phishing flag",
+   "Auto insurance claims and fraud flag",
+   "Daily closes of Amazon, Domino’s, Bitcoin, Netflix",
+   "Daily closes of Amazon, Domino’s, Google, Netflix",
+   "Dow, VIX, KOSPI, gold, dollar and other 2020 indicators",
+   "LendingClub loan data dictionary (column descriptions)",
+   "Bank customer data — no header row (for quality checks)",
+   "Despite the name, bank customer data — byte-identical to the file above",
+   "95 financial ratios and bankruptcy flag",
+   "Financial news sentences and sentiment labels",
+   "Whether two security descriptions refer to the same security (train)",
+   "Security description pairs (test)",
+   "100,000 movie ratings (for recommendation practice)"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "Ground floor data center guide",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "This data came down by elevator from the 1F data center. Copy the code and paste it into a Colab cell to read it right away.",
+   "1층 데이터 센터 창구": "1F data center counter",
+   "3D 데이터센터 보기": "View 3D data center",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "Could not load the 3D data center (check internet connection and WebGL). You can still move and get data from the panel beside it.",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "You get data on the ground floor and analyze it as you go down by elevator. Basement floors 1–7 are Part 1; past the B8 midterm checkpoint, floors 9–14 are Part 2; the final check is in the B15 core vault, the deepest floor. Click a floor in the building or pick one below to go down.",
+   "CSV 받기": "Download CSV",
+   "Colab 새 노트 열기 ↗": "Open a new Colab notebook ↗",
+   "Colab 코드 복사": "Copy Colab code",
+   "Colab으로 받기": "Load in Colab",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · Ground floor · Analysis departments downstairs (B1–B15)",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "Large files stored with Git LFS (loan.csv, raw news and movie data) are not in this repository. Get them from the Hands-on #01 bundle downloads or the original fintech-data repositories.",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "data center 3D cross-section: below the ground-floor data center, from basement 1 down to the B15 core vault, one department (session) per floor",
+   "데이터센터 — 건물 안내": "data center — building guide",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "Copy the pandas loading code and paste it into a Colab cell",
+   "① 새 노트 열기": "① Open a new notebook",
+   "② 코드 붙여 넣기": "② Paste the code",
+   "③ 실행": "③ Run",
+   "▲ 바로 위가 1F": "▲ 1F is right above",
+   "▼ 여기가 최하층": "▼ This is the lowest floor",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "3 duplicate copies left out of the inventory",
+   "건물 단면": "Cross-section",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b> are the basement floors (sessions) that use the data; <b>Lab A–F</b> are the Hands-on #01 bundles. Row and column counts are read from the files at build time.",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": " public data, copied into this repository’s <code>data/</code> folder.",
+   "닫기": "Close",
+   "데이터 내역서 · 층 안내 보기": "View data inventory · floor guide",
+   "데이터 센터(목차)로 올라가기": "Go up to the data center (contents)",
+   "데이터센터를 여는 중…": "Opening the data center…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "Drag to rotate; click a basement floor to open its guide card",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "Click a room to jump there · drag to rotate",
+   "복사 실패 — 직접 선택": "Copy failed — select manually",
+   "복사됨 ✓": "Copied ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "Press ▶ at the left of the cell or Shift+Enter. The data is read straight from this repository — no need to download and upload files.",
+   "\">실습 ": "\">Lab ",
+   "title=\"실습편 #01 묶음\"": "title=\"Hands-on #01 bundle\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "The notebooks for <a href=\"hands_on_01.html\">Hands-on #01</a> (six bundles A–F), which works through real data from start to finish, can also be opened in Colab from that page.",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "Copy the code below and paste it into the first cell to load all practice data as tables (DataFrames). If you need just one file, copy only its code from the “Data inventory” tab.",
+   "아래층 안내": "Floors below",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "Data used on earlier floors can all be downloaded from the data inventory at the <a href=\"index.html#tower\">1F data center</a>.",
+   "엘리베이터 — 층 이동": "Elevator — change floors",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "Step off the elevator and stop by the information desk (3-line summary) first. The walking figure follows the touring route.",
+   "이 층 둘러보는 순서": "Touring route on this floor",
+   "이 층 평면 보기": "View this floor plan",
+   "이 층 평면": "Floor plan",
+   "이 층에서 쓰는 데이터": "Data used on this floor",
+   "이 층으로 내려가기": "Go down to this floor",
+   "이 층으로 올라가기": "Go up to this floor",
+   "이 회차 노트북 Colab에서 열기 ↗": "Open this session’s notebook in Colab ↗",
+   "자동 회전": "Auto-rotate",
+   "전체 코드 복사": "Copy all code",
+   "지금 계신 곳 · 이 목차 쪽": "You are here · this contents page",
+   "지금 계신 층입니다.": "You are on this floor.",
+   "'데이터 센터' : f.dept": "'Data center' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? 'Ground floor' : `Basement ${esc(f.label.slice(1))}`;",
+   "지표면 · 여기부터 지하": "Ground level · underground below",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "Click a floor to open its guide card · go back with “Floor plan”",
+   "코드 복사": "Copy code",
+   "회차 노트북을 Colab에서 바로 열기": "Open session notebooks in Colab",
+   " 노트북 ↗": " notebook ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# FinData data center 1F — load all practice data at once (paste into a Colab cell and run)",
+   "데이터 내역서": "Data inventory",
+   "데이터 센터 · 안내 데스크": "Data Center · Information Desk",
+   "<h2>데이터 센터</h2>": "<h2>Data center</h2>",
+   "1F 데이터 센터": "1F data center"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1 rows × \\2 cols"
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · Basement \\1 · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "\\1 floor guide"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "data center 3D cross-section: \\2 (\\1) pulled out of the ground as a floor plan"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "\\1 files · \\2 rows in total."
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    " rows x {df.shape[1]:\\g<1>3} cols"
+   ]
+  ]
+ },
+ "zh": {
+  "company": {
+   "hq": "汝矣岛地下数据中心",
+   "note": "虚构的金融科技公司。地上1层是提供数据的数据中心，地下1~15层是服务器机房旁的分析部门，每层对应一讲。"
+  },
+  "floor": {
+   "00": {
+    "dept": "数据中心 · 服务台",
+    "branch": "地上1层",
+    "biz": "地上1层的数据中心。查看数据清单，并把需要的数据直接载入 Colab。分析部门（各讲）在楼下，乘电梯前往。",
+    "rooms": {
+     "data": "数据清单窗口"
+    }
+   },
+   "08": {
+    "dept": "期中检查室",
+    "branch": "第1部与第2部之间的换乘层",
+    "biz": "参观完地下1~7层的员工在继续下行前休息的冷却设备旁休息室，在这里看总结，并用教材习题和业务计算进行检查。"
+   },
+   "15": {
+    "dept": "核心金库 · 期末检查",
+    "branch": "数据中心最底层",
+    "biz": "位于最深层、汇集所有数据的核心服务器金库。参观完地下9~14层后，在这里总结并用测验收尾。"
+   }
+  },
+  "ds": [
+   "信用卡客户20列与流失标记",
+   "按年龄·性别·BMI·子女·吸烟·地区的保险费",
+   "旅行保险投保信息与理赔标记",
+   "购物客户的年薪·购买记录与年消费额",
+   "网站特征9项与钓鱼标记",
+   "汽车保险理赔与欺诈申报标记",
+   "亚马逊·达美乐·比特币·奈飞每日收盘价",
+   "亚马逊·达美乐·谷歌·奈飞每日收盘价",
+   "道琼斯·VIX·KOSPI·黄金·美元等2020年指标",
+   "LendingClub 贷款数据字典（列说明）",
+   "银行客户数据 — 没有列名行（用于质量诊断）",
+   "名称不符，实为银行客户数据 — 与上一个文件逐字节相同",
+   "公司财务比率95项与破产标记",
+   "金融新闻句子与情感标签",
+   "两段证券描述是否指同一证券（训练用）",
+   "两段证券描述比较（测试用）",
+   "电影评分10万条（推荐练习用）"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "地上1层数据中心指南",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "这是从1F数据中心乘电梯下来的数据。复制代码粘贴到 Colab 单元格即可直接读取。",
+   "1층 데이터 센터 창구": "1层数据中心窗口",
+   "3D 데이터센터 보기": "查看3D数据中心",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "无法加载3D数据中心（请检查网络连接和 WebGL）。仍可通过旁边的指南板移动并获取数据。",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "在地上1层领取数据，再乘电梯往下分析。地下1~7层是第1部，经过地下8层期中检查室后，地下9~14层是第2部，在最深的地下15层核心金库进行期末检查。点击建筑的楼层，或在下方选择后下楼。",
+   "CSV 받기": "下载 CSV",
+   "Colab 새 노트 열기 ↗": "打开 Colab 新笔记本 ↗",
+   "Colab 코드 복사": "复制 Colab 代码",
+   "Colab으로 받기": "用 Colab 获取",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · 地上1层 · 分析部门在楼下（B1~B15）",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "用 Git LFS 上传的大文件（loan.csv、新闻·电影原始数据）未放入本仓库。请通过实践篇 #01 的打包下载或 fintech-data 原仓库获取。",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "数据中心3D剖面：地上1层数据中心之下，从地下1层到地下15层核心金库，每层一个部门（一讲）",
+   "데이터센터 — 건물 안내": "数据中心 — 建筑指南",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "复制用 pandas 读取的代码，粘贴到 Colab 单元格",
+   "① 새 노트 열기": "① 打开新笔记本",
+   "② 코드 붙여 넣기": "② 粘贴代码",
+   "③ 실행": "③ 运行",
+   "▲ 바로 위가 1F": "▲ 上面就是1F",
+   "▼ 여기가 최하층": "▼ 这里是最底层",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "因内容相同而从清单中省略的副本3个",
+   "건물 단면": "建筑剖面",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b>是使用该数据的地下楼层（讲次），<b>实践 A~F</b>是实践篇 #01 的数据包。行数和列数在构建时直接从文件中统计。",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": "的公开数据已复制到本仓库的 <code>data/</code> 文件夹。",
+   "닫기": "关闭",
+   "데이터 내역서 · 층 안내 보기": "查看数据清单 · 楼层指南",
+   "데이터 센터(목차)로 올라가기": "上到数据中心（目录）",
+   "데이터센터를 여는 중…": "正在打开数据中心…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "拖动旋转，点击地下楼层可打开指南卡片",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "点击房间即可跳到该处 · 拖动旋转",
+   "복사 실패 — 직접 선택": "复制失败 — 请手动选择",
+   "복사됨 ✓": "已复制 ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "点击单元格左侧 ▶ 或按 Shift+Enter。无需下载再上传文件，直接从本仓库读取。",
+   "\">실습 ": "\">实践 ",
+   "title=\"실습편 #01 묶음\"": "title=\"实践篇 #01 数据包\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "用真实数据从头到尾做一遍的<a href=\"hands_on_01.html\">实践篇 #01</a>（A~F 六个数据包）的笔记本，也可以在该页面用 Colab 打开。",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "复制下面的代码粘贴到第一个单元格，所有练习数据都会以表格（DataFrame）载入。如果只需要一个文件，请在「数据清单」中只复制该文件的代码。",
+   "아래층 안내": "楼下指南",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "前面各层用过的数据都可以在<a href=\"index.html#tower\">1F数据中心</a>的数据清单中获取。",
+   "엘리베이터 — 층 이동": "电梯 — 楼层移动",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "出电梯后先到服务台（三行摘要）。行走的小人会沿参观路线移动。",
+   "이 층 둘러보는 순서": "本层参观顺序",
+   "이 층 평면 보기": "查看本层平面",
+   "이 층 평면": "本层平面",
+   "이 층에서 쓰는 데이터": "本层使用的数据",
+   "이 층으로 내려가기": "下到这一层",
+   "이 층으로 올라가기": "上到这一层",
+   "이 회차 노트북 Colab에서 열기 ↗": "在 Colab 中打开本讲笔记本 ↗",
+   "자동 회전": "自动旋转",
+   "전체 코드 복사": "复制全部代码",
+   "지금 계신 곳 · 이 목차 쪽": "当前位置 · 本目录页",
+   "지금 계신 층입니다.": "您就在这一层。",
+   "'데이터 센터' : f.dept": "'数据中心' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? '地上1层' : `地下${esc(f.label.slice(1))}层`;",
+   "지표면 · 여기부터 지하": "地表 · 以下为地下",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "点击楼层可打开指南卡片 · 用「本层平面」返回",
+   "코드 복사": "复制代码",
+   "회차 노트북을 Colab에서 바로 열기": "在 Colab 中直接打开各讲笔记本",
+   " 노트북 ↗": " 笔记本 ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# FinData 数据中心 1F — 一次性获取全部练习数据（粘贴到 Colab 单元格后运行）",
+   "데이터 내역서": "数据清单",
+   "데이터 센터 · 안내 데스크": "数据中心 · 服务台",
+   "<h2>데이터 센터</h2>": "<h2>数据中心</h2>",
+   "1F 데이터 센터": "1F数据中心"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1行 × \\2列"
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · 地下\\1层 · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "\\1 层指南"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "数据中心3D剖面中从地下取出的 \\1 \\2 楼层平面"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "共 \\1 个文件 · 合计 \\2 行。"
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    "行 x {df.shape[1]:\\g<1>3}列"
+   ]
+  ]
+ },
+ "ja": {
+  "company": {
+   "hq": "汝矣島 地下データセンター",
+   "note": "架空のフィンテック企業です。地上1階はデータを提供するデータセンター、地下1〜15階はサーバー室の隣の分析部署で、1フロアが1回分です。"
+  },
+  "floor": {
+   "00": {
+    "dept": "データセンター · 案内デスク",
+    "branch": "地上1階",
+    "biz": "地上1階のデータセンターです。データ明細書を確認し、必要なデータをColabにそのまま読み込んでください。分析部署（各回）はエレベーターで下の階にあります。",
+    "rooms": {
+     "data": "データ明細書窓口"
+    }
+   },
+   "08": {
+    "dept": "中間チェック室",
+    "branch": "第1部と第2部の間の乗り換え階",
+    "biz": "地下1〜7階を回った社員が、さらに深い階へ降りる前に休みながら要約を見て、教材の問題と業務計算で確認する冷却設備横のラウンジです。"
+   },
+   "15": {
+    "dept": "コアボールト · 期末チェック",
+    "branch": "データセンター最下層",
+    "biz": "すべてのデータが集まる最も深い階のコアサーバー保管庫です。地下9〜14階を回った後、ここで要約し、クイズで締めくくります。"
+   }
+  },
+  "ds": [
+   "クレジットカード顧客20列と離脱フラグ",
+   "年齢·性別·BMI·子ども·喫煙·地域別の保険料",
+   "旅行保険の加入情報と保険金請求フラグ",
+   "ショッピングモール顧客の年収·購入履歴と年間支出額",
+   "ウェブサイトの特徴9項目とフィッシングフラグ",
+   "自動車保険の請求と不正申告フラグ",
+   "Amazon·ドミノ·ビットコイン·Netflixの日次終値",
+   "Amazon·ドミノ·Google·Netflixの日次終値",
+   "ダウ·VIX·KOSPI·金·ドルなど2020年の指標",
+   "LendingClub融資データ辞書（列の説明）",
+   "銀行顧客データ — 列名の行なし（品質診断用）",
+   "名前と違い銀行顧客データ — 上のファイルとバイト単位で同一",
+   "企業の財務比率95項目と倒産フラグ",
+   "金融ニュースの文と感情ラベル",
+   "2つの銘柄説明が同じ証券か（学習用）",
+   "2つの銘柄説明の比較（テスト用）",
+   "映画評価10万件（推薦の実習用）"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "地上1階データセンター案内",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "1Fデータセンターからエレベーターで降りてきたデータです。コードをコピーしてColabのセルに貼り付ければすぐ読み込めます。",
+   "1층 데이터 센터 창구": "1階データセンター窓口",
+   "3D 데이터센터 보기": "3Dデータセンターを見る",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "3Dデータセンターを読み込めませんでした（インターネット接続·WebGLを確認）。横の案内板からそのまま移動し、データを受け取れます。",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "地上1階でデータを受け取り、エレベーターで降りながら分析します。地下1〜7階が第1部、地下8階の中間チェック室を過ぎて地下9〜14階が第2部、最も深い地下15階のコアボールトで期末チェックをします。建物の階を押すか、下から選んで降りてください。",
+   "CSV 받기": "CSVダウンロード",
+   "Colab 새 노트 열기 ↗": "Colabで新しいノートを開く ↗",
+   "Colab 코드 복사": "Colabコードをコピー",
+   "Colab으로 받기": "Colabで受け取る",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · 地上1階 · 分析部署は下の階（B1〜B15）",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "Git LFSで上げられた大容量ファイル（loan.csv、ニュース·映画の原本）はこのリポジトリに入れていません。実習編 #01 のまとめダウンロードか fintech-data の元リポジトリから入手してください。",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "データセンター3D断面：地上1階データセンターの下に、地下1階から地下15階コアボールトまで、各階に1部署（1回分）",
+   "데이터센터 — 건물 안내": "データセンター — 建物案内",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "pandasで読み込むコードをコピーしてColabのセルに貼り付けてください",
+   "① 새 노트 열기": "① 新しいノートを開く",
+   "② 코드 붙여 넣기": "② コードを貼り付ける",
+   "③ 실행": "③ 実行",
+   "▲ 바로 위가 1F": "▲ すぐ上が1F",
+   "▼ 여기가 최하층": "▼ ここが最下層",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "同じ内容のため明細書から除いたコピー3件",
+   "건물 단면": "建物断面",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b>はそのデータを使う地下の階（回）、<b>実習 A〜F</b>は実習編 #01 のまとめです。行数·列数はビルド時にファイルから直接数えます。",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": "の公開データをこのリポジトリの <code>data/</code> にコピーしました。",
+   "닫기": "閉じる",
+   "데이터 내역서 · 층 안내 보기": "データ明細書 · 階の案内を見る",
+   "데이터 센터(목차)로 올라가기": "データセンター（目次）へ上がる",
+   "데이터센터를 여는 중…": "データセンターを開いています…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "ドラッグで回し、地下の階を押すと案内カードが開きます",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "部屋を押すとその場所へ移動します · ドラッグで回す",
+   "복사 실패 — 직접 선택": "コピー失敗 — 手動で選択",
+   "복사됨 ✓": "コピーしました ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "セル左の ▶ または Shift+Enter。ファイルをダウンロードしてアップロードする必要なく、このリポジトリから直接読み込みます。",
+   "\">실습 ": "\">実習 ",
+   "title=\"실습편 #01 묶음\"": "title=\"実習編 #01 のまとめ\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "実データで最初から最後までやってみる<a href=\"hands_on_01.html\">実習編 #01</a>（A〜F の6まとめ）のノートブックも、そのページからColabで開けます。",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "下のコードをコピーして最初のセルに貼り付けると、実習データすべてが表（DataFrame）として読み込まれます。1つだけ必要なら「データ明細書」でそのファイルのコードだけコピーしてください。",
+   "아래층 안내": "下の階の案内",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "前の階で使ったデータはすべて<a href=\"index.html#tower\">1Fデータセンター</a>のデータ明細書から受け取れます。",
+   "엘리베이터 — 층 이동": "エレベーター — 階の移動",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "エレベーターを降りたら、まず案内デスク（3行要約）へ。歩く人のマークが見て回る順に動きます。",
+   "이 층 둘러보는 순서": "この階の見て回る順",
+   "이 층 평면 보기": "この階の平面を見る",
+   "이 층 평면": "この階の平面",
+   "이 층에서 쓰는 데이터": "この階で使うデータ",
+   "이 층으로 내려가기": "この階へ降りる",
+   "이 층으로 올라가기": "この階へ上がる",
+   "이 회차 노트북 Colab에서 열기 ↗": "この回のノートブックをColabで開く ↗",
+   "자동 회전": "自動回転",
+   "전체 코드 복사": "コードをすべてコピー",
+   "지금 계신 곳 · 이 목차 쪽": "現在地 · この目次ページ",
+   "지금 계신 층입니다.": "今いる階です。",
+   "'데이터 센터' : f.dept": "'データセンター' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? '地上1階' : `地下${esc(f.label.slice(1))}階`;",
+   "지표면 · 여기부터 지하": "地表 · ここから地下",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "階を押すと案内カードが開きます · 「この階の平面」で戻る",
+   "코드 복사": "コードをコピー",
+   "회차 노트북을 Colab에서 바로 열기": "各回のノートブックをColabで直接開く",
+   " 노트북 ↗": " ノートブック ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# FinData データセンター 1F — 実習データをまとめて取得（Colabのセルに貼り付けて実行）",
+   "데이터 내역서": "データ明細書",
+   "데이터 센터 · 안내 데스크": "データセンター · 案内デスク",
+   "<h2>데이터 센터</h2>": "<h2>データセンター</h2>",
+   "1F 데이터 센터": "1Fデータセンター"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1行 × \\2列"
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · 地下\\1階 · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "\\1 階の案内"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "データセンター3D断面で地中から取り出した \\1 \\2 の平面"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "ファイル\\1件 · 合計\\2行。"
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    "行 x {df.shape[1]:\\g<1>3}列"
+   ]
+  ]
+ },
+ "uz": {
+  "company": {
+   "hq": "Yeouido yer osti maʼlumotlar markazi",
+   "note": "Xayoliy fintex kompaniya. Birinchi qavat — maʼlumot beruvchi maʼlumotlar markazi, yer osti 1–15-qavatlar — server xonalari yonidagi tahlil boʻlimlari; har bir qavat bitta mashgʻulot."
+  },
+  "floor": {
+   "00": {
+    "dept": "Maʼlumotlar markazi · maʼlumot stoli",
+    "branch": "Birinchi qavat",
+    "biz": "Birinchi qavatdagi maʼlumotlar markazi. Maʼlumotlar roʻyxatini koʻring va kerakli maʼlumotni toʻgʻridan-toʻgʻri Colabga yuklang. Tahlil boʻlimlari (mashgʻulotlar) liftda pastki qavatlarda.",
+    "rooms": {
+     "data": "Maʼlumotlar roʻyxati darchasi"
+    }
+   },
+   "08": {
+    "dept": "Oraliq tekshiruv xonasi",
+    "branch": "1- va 2-qism orasidagi oʻtish qavati",
+    "biz": "Yer osti 1–7-qavatlarni aylanib chiqqan xodimlar chuqurroq tushishdan oldin dam oladigan, xulosalarni koʻrib, darslik masalalari va ish hisoblari bilan oʻzini tekshiradigan sovutish uskunasi yonidagi zal."
+   },
+   "15": {
+    "dept": "Yadro xazinasi · yakuniy tekshiruv",
+    "branch": "Maʼlumotlar markazining eng pastki qavati",
+    "biz": "Barcha maʼlumotlar yigʻiladigan eng chuqur qavatdagi yadro server xazinasi. Yer osti 9–14-qavatlardan soʻng shu yerda xulosa qilib, viktorina bilan yakunlaysiz."
+   }
+  },
+  "ds": [
+   "Kredit karta mijozlari: 20 ustun va ketish belgisi",
+   "Yosh, jins, BMI, farzand, chekish va hudud boʻyicha sugʻurta toʻlovi",
+   "Sayohat sugʻurtasi maʼlumotlari va daʼvo belgisi",
+   "Doʻkon mijozlarining maoshi, xarid tarixi va yillik xarajati",
+   "Veb-saytning 9 belgisi va fishing belgisi",
+   "Avtosugʻurta daʼvolari va firibgarlik belgisi",
+   "Amazon, Dominoʼs, Bitcoin, Netflix kunlik yopilish narxi",
+   "Amazon, Dominoʼs, Google, Netflix kunlik yopilish narxi",
+   "Dow, VIX, KOSPI, oltin, dollar va boshqa 2020-yil koʻrsatkichlari",
+   "LendingClub kredit maʼlumotlari lugʻati (ustun tavsiflari)",
+   "Bank mijozlari maʼlumoti — sarlavha qatori yoʻq (sifat tekshiruvi uchun)",
+   "Nomiga qaramay bank mijozlari maʼlumoti — yuqoridagi fayl bilan baytigacha bir xil",
+   "Kompaniyalarning 95 ta moliyaviy koeffitsiyenti va bankrotlik belgisi",
+   "Moliyaviy yangilik jumlalari va kayfiyat belgilari",
+   "Ikki qimmatli qogʻoz tavsifi bir xil qogʻozmi (oʻqitish uchun)",
+   "Ikki qimmatli qogʻoz tavsifini solishtirish (test uchun)",
+   "100 ming film bahosi (tavsiya mashqi uchun)"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "Birinchi qavat maʼlumotlar markazi yoʻriqnomasi",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "Bu maʼlumot 1F maʼlumotlar markazidan liftda tushgan. Kodni nusxalab Colab katagiga qoʻysangiz, darhol oʻqiladi.",
+   "1층 데이터 센터 창구": "1-qavat maʼlumotlar markazi darchasi",
+   "3D 데이터센터 보기": "3D maʼlumotlar markazini koʻrish",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "3D maʼlumotlar markazini yuklab boʻlmadi (internet va WebGL ni tekshiring). Yondagi panel orqali baribir oʻtish va maʼlumot olish mumkin.",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "Maʼlumotni birinchi qavatda olib, liftda pastga tushgancha tahlil qilasiz. Yer osti 1–7-qavatlar 1-qism, B8 oraliq tekshiruv xonasidan keyin 9–14-qavatlar 2-qism, eng chuqur B15 yadro xazinasida yakuniy tekshiruv boʻladi. Binodagi qavatni bosing yoki pastdan tanlab tushing.",
+   "CSV 받기": "CSV yuklab olish",
+   "Colab 새 노트 열기 ↗": "Colabda yangi daftar ochish ↗",
+   "Colab 코드 복사": "Colab kodini nusxalash",
+   "Colab으로 받기": "Colabga yuklash",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · Birinchi qavat · Tahlil boʻlimlari pastda (B1–B15)",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "Git LFS orqali yuklangan katta fayllar (loan.csv, yangilik va film manbalari) bu omborga kiritilmagan. Ularni Amaliyot #01 toʻplamlaridan yoki fintech-data asl omboridan oling.",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "maʼlumotlar markazi 3D kesimi: birinchi qavatdagi maʼlumotlar markazi ostida yer osti 1-qavatdan B15 yadro xazinasigacha, har qavatda bitta boʻlim (mashgʻulot)",
+   "데이터센터 — 건물 안내": "maʼlumotlar markazi — bino yoʻriqnomasi",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "pandas bilan yuklash kodini nusxalab Colab katagiga qoʻying",
+   "① 새 노트 열기": "① Yangi daftar oching",
+   "② 코드 붙여 넣기": "② Kodni qoʻying",
+   "③ 실행": "③ Ishga tushiring",
+   "▲ 바로 위가 1F": "▲ Tepada 1F",
+   "▼ 여기가 최하층": "▼ Bu eng pastki qavat",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "Mazmuni bir xil boʻlgani uchun roʻyxatdan chiqarilgan 3 ta nusxa",
+   "건물 단면": "Bino kesimi",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b> — shu maʼlumotdan foydalanadigan yer osti qavatlari (mashgʻulotlar), <b>Amaliyot A–F</b> — Amaliyot #01 toʻplamlari. Qator va ustunlar soni qurishda fayldan bevosita sanaladi.",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": " ochiq maʼlumotlari ushbu omborning <code>data/</code> papkasiga nusxalangan.",
+   "닫기": "Yopish",
+   "데이터 내역서 · 층 안내 보기": "Maʼlumotlar roʻyxati · qavatlar yoʻriqnomasi",
+   "데이터 센터(목차)로 올라가기": "Maʼlumotlar markaziga (mundarija) chiqish",
+   "데이터센터를 여는 중…": "Maʼlumotlar markazi ochilmoqda…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "Aylantirish uchun torting; yer osti qavatini bossangiz yoʻriqnoma kartasi ochiladi",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "Xonani bossangiz oʻsha joyga oʻtasiz · aylantirish uchun torting",
+   "복사 실패 — 직접 선택": "Nusxalab boʻlmadi — qoʻlda tanlang",
+   "복사됨 ✓": "Nusxalandi ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "Katak chapidagi ▶ yoki Shift+Enter. Faylni yuklab olib qayta yuklash shart emas — maʼlumot shu ombordan toʻgʻridan-toʻgʻri oʻqiladi.",
+   "\">실습 ": "\">Amaliyot ",
+   "title=\"실습편 #01 묶음\"": "title=\"Amaliyot #01 toʻplami\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "Haqiqiy maʼlumot bilan boshidan oxirigacha bajariladigan <a href=\"hands_on_01.html\">Amaliyot #01</a> (A–F oltita toʻplam) daftarlarini ham oʻsha sahifadan Colabda ochish mumkin.",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "Quyidagi kodni nusxalab birinchi katakka qoʻysangiz, barcha mashq maʼlumotlari jadval (DataFrame) sifatida yuklanadi. Faqat bittasi kerak boʻlsa, «Maʼlumotlar roʻyxati»dan oʻsha fayl kodini nusxalang.",
+   "아래층 안내": "Pastki qavatlar",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "Oldingi qavatlarda ishlatilgan barcha maʼlumotlarni <a href=\"index.html#tower\">1F maʼlumotlar markazi</a> roʻyxatidan olish mumkin.",
+   "엘리베이터 — 층 이동": "Lift — qavat almashtirish",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "Liftdan tushgach, avval maʼlumot stoliga (3 qatorli xulosa) kiring. Yurayotgan odam belgisi aylanish tartibi boʻyicha harakatlanadi.",
+   "이 층 둘러보는 순서": "Bu qavatni aylanish tartibi",
+   "이 층 평면 보기": "Bu qavat rejasini koʻrish",
+   "이 층 평면": "Qavat rejasi",
+   "이 층에서 쓰는 데이터": "Bu qavatda ishlatiladigan maʼlumotlar",
+   "이 층으로 내려가기": "Shu qavatga tushish",
+   "이 층으로 올라가기": "Shu qavatga chiqish",
+   "이 회차 노트북 Colab에서 열기 ↗": "Bu mashgʻulot daftarini Colabda ochish ↗",
+   "자동 회전": "Avto aylanish",
+   "전체 코드 복사": "Butun kodni nusxalash",
+   "지금 계신 곳 · 이 목차 쪽": "Siz shu yerdasiz · mundarija sahifasi",
+   "지금 계신 층입니다.": "Siz shu qavatdasiz.",
+   "'데이터 센터' : f.dept": "'Maʼlumotlar markazi' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? 'Birinchi qavat' : `Yer osti ${esc(f.label.slice(1))}-qavat`;",
+   "지표면 · 여기부터 지하": "Yer sathi · pasti yer osti",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "Qavatni bossangiz yoʻriqnoma kartasi ochiladi · «Qavat rejasi» bilan qayting",
+   "코드 복사": "Kodni nusxalash",
+   "회차 노트북을 Colab에서 바로 열기": "Mashgʻulot daftarlarini Colabda ochish",
+   " 노트북 ↗": " daftari ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# FinData maʼlumotlar markazi 1F — barcha mashq maʼlumotlarini birdan yuklash (Colab katagiga qoʻyib ishga tushiring)",
+   "데이터 내역서": "Maʼlumotlar roʻyxati",
+   "데이터 센터 · 안내 데스크": "Maʼlumotlar markazi · maʼlumot stoli",
+   "<h2>데이터 센터</h2>": "<h2>Maʼlumotlar markazi</h2>",
+   "1F 데이터 센터": "1F maʼlumotlar markazi"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1 qator × \\2 ustun"
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · Yer osti \\1-qavat · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "\\1 qavat yoʻriqnomasi"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "maʼlumotlar markazi 3D kesimidan yerdan chiqarilgan \\1 \\2 qavat rejasi"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "\\1 ta fayl · jami \\2 qator."
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    " qator x {df.shape[1]:\\g<1>3} ustun"
+   ]
+  ]
+ },
+ "ru": {
+  "company": {
+   "hq": "Подземный дата-центр на Ёыйдо",
+   "note": "Вымышленная финтех-компания. Первый этаж — дата-центр, выдающий данные, подземные этажи 1–15 — аналитические отделы рядом с серверными; один этаж — одно занятие."
+  },
+  "floor": {
+   "00": {
+    "dept": "Дата-центр · справочная",
+    "branch": "Первый этаж",
+    "biz": "Дата-центр на первом этаже. Посмотрите реестр данных и загрузите нужные данные прямо в Colab. Аналитические отделы (занятия) — ниже, на лифте.",
+    "rooms": {
+     "data": "Окно реестра данных"
+    }
+   },
+   "08": {
+    "dept": "Зал промежуточной проверки",
+    "branch": "Пересадочный этаж между частями 1 и 2",
+    "biz": "Зал у системы охлаждения, где сотрудники, обошедшие подземные этажи 1–7, отдыхают перед спуском глубже, смотрят итоги и проверяют себя задачами из пособия и рабочими расчётами."
+   },
+   "15": {
+    "dept": "Хранилище ядра · итоговая проверка",
+    "branch": "Самый нижний уровень дата-центра",
+    "biz": "Серверное хранилище ядра на самом глубоком этаже, где собираются все данные. После подземных этажей 9–14 здесь подводятся итоги и проходит тест."
+   }
+  },
+  "ds": [
+   "Клиенты кредитных карт: 20 столбцов и признак оттока",
+   "Страховые платежи по возрасту, полу, ИМТ, детям, курению и региону",
+   "Полисы страхования путешествий и признак страхового случая",
+   "Зарплата, история покупок и годовые траты покупателей",
+   "9 признаков сайта и признак фишинга",
+   "Автостраховые требования и признак мошенничества",
+   "Дневные цены закрытия Amazon, Domino’s, Bitcoin, Netflix",
+   "Дневные цены закрытия Amazon, Domino’s, Google, Netflix",
+   "Dow, VIX, KOSPI, золото, доллар и другие показатели 2020 года",
+   "Словарь данных о кредитах LendingClub (описания столбцов)",
+   "Данные клиентов банка — без строки заголовков (для проверки качества)",
+   "Вопреки названию — данные клиентов банка, побайтно совпадают с файлом выше",
+   "95 финансовых коэффициентов компаний и признак банкротства",
+   "Предложения из финансовых новостей и метки тональности",
+   "Относятся ли два описания к одной ценной бумаге (обучение)",
+   "Сравнение двух описаний ценных бумаг (тест)",
+   "100 тыс. оценок фильмов (для практики рекомендаций)"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "Справка дата-центра на первом этаже",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "Эти данные спустились на лифте из дата-центра 1F. Скопируйте код и вставьте в ячейку Colab — данные сразу загрузятся.",
+   "1층 데이터 센터 창구": "Окна дата-центра на 1-м этаже",
+   "3D 데이터센터 보기": "Открыть 3D дата-центр",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "Не удалось загрузить 3D дата-центр (проверьте интернет и WebGL). Переходить и получать данные можно через панель рядом.",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "Данные вы получаете на первом этаже и анализируете, спускаясь на лифте. Подземные этажи 1–7 — часть 1; после зала промежуточной проверки B8 этажи 9–14 — часть 2; итоговая проверка — в самом глубоком хранилище ядра B15. Нажмите этаж на здании или выберите ниже, чтобы спуститься.",
+   "CSV 받기": "Скачать CSV",
+   "Colab 새 노트 열기 ↗": "Открыть новый блокнот Colab ↗",
+   "Colab 코드 복사": "Копировать код Colab",
+   "Colab으로 받기": "Загрузить в Colab",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · первый этаж · аналитические отделы ниже (B1–B15)",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "Крупные файлы, загруженные через Git LFS (loan.csv, исходные новости и фильмы), в этот репозиторий не включены. Возьмите их из архивов практикума #01 или из исходных репозиториев fintech-data.",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "дата-центр, 3D-разрез: под дата-центром первого этажа — от подземного 1-го этажа до хранилища ядра B15, на каждом этаже один отдел (занятие)",
+   "데이터센터 — 건물 안내": "дата-центр — путеводитель по зданию",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "Скопируйте код загрузки через pandas и вставьте в ячейку Colab",
+   "① 새 노트 열기": "① Откройте новый блокнот",
+   "② 코드 붙여 넣기": "② Вставьте код",
+   "③ 실행": "③ Запустите",
+   "▲ 바로 위가 1F": "▲ Прямо над нами 1F",
+   "▼ 여기가 최하층": "▼ Это самый нижний этаж",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "3 копии с тем же содержимым, исключённые из реестра",
+   "건물 단면": "Разрез здания",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b> — подземные этажи (занятия), где используются эти данные; <b>Практикум A–F</b> — наборы практикума #01. Число строк и столбцов считается прямо по файлам при сборке.",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": " — открытые данные, скопированные в папку <code>data/</code> этого репозитория.",
+   "닫기": "Закрыть",
+   "데이터 내역서 · 층 안내 보기": "Реестр данных · путеводитель по этажам",
+   "데이터 센터(목차)로 올라가기": "Подняться в дата-центр (оглавление)",
+   "데이터센터를 여는 중…": "Открываем дата-центр…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "Перетаскивайте для поворота; нажмите подземный этаж, чтобы открыть карточку",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "Нажмите комнату, чтобы перейти к ней · перетаскивайте для поворота",
+   "복사 실패 — 직접 선택": "Не скопировалось — выделите вручную",
+   "복사됨 ✓": "Скопировано ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "Нажмите ▶ слева от ячейки или Shift+Enter. Скачивать и загружать файлы не нужно — данные читаются прямо из этого репозитория.",
+   "\">실습 ": "\">Практикум ",
+   "title=\"실습편 #01 묶음\"": "title=\"Набор практикума #01\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "Блокноты <a href=\"hands_on_01.html\">практикума #01</a> (шесть наборов A–F), где реальные данные разбираются от начала до конца, тоже можно открыть в Colab с той страницы.",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "Скопируйте код ниже в первую ячейку — все учебные данные загрузятся как таблицы (DataFrame). Если нужен один файл, скопируйте только его код во вкладке «Реестр данных».",
+   "아래층 안내": "Этажи ниже",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "Все данные с предыдущих этажей можно получить в реестре <a href=\"index.html#tower\">дата-центра 1F</a>.",
+   "엘리베이터 — 층 이동": "Лифт — переход между этажами",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "Выйдя из лифта, сначала загляните в справочную (итог в 3 строках). Фигурка идёт по маршруту осмотра.",
+   "이 층 둘러보는 순서": "Маршрут по этажу",
+   "이 층 평면 보기": "Показать план этажа",
+   "이 층 평면": "План этажа",
+   "이 층에서 쓰는 데이터": "Данные этого этажа",
+   "이 층으로 내려가기": "Спуститься на этот этаж",
+   "이 층으로 올라가기": "Подняться на этот этаж",
+   "이 회차 노트북 Colab에서 열기 ↗": "Открыть блокнот занятия в Colab ↗",
+   "자동 회전": "Автоповорот",
+   "전체 코드 복사": "Копировать весь код",
+   "지금 계신 곳 · 이 목차 쪽": "Вы здесь · эта страница оглавления",
+   "지금 계신 층입니다.": "Вы на этом этаже.",
+   "'데이터 센터' : f.dept": "'Дата-центр' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? 'Первый этаж' : `Подземный этаж ${esc(f.label.slice(1))}`;",
+   "지표면 · 여기부터 지하": "Уровень земли · ниже подземные этажи",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "Нажмите этаж, чтобы открыть карточку · вернуться — «План этажа»",
+   "코드 복사": "Копировать код",
+   "회차 노트북을 Colab에서 바로 열기": "Открыть блокноты занятий в Colab",
+   " 노트북 ↗": ": блокнот ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# Дата-центр FinData 1F — загрузить все учебные данные сразу (вставьте в ячейку Colab и запустите)",
+   "데이터 내역서": "Реестр данных",
+   "데이터 센터 · 안내 데스크": "Дата-центр · справочная",
+   "<h2>데이터 센터</h2>": "<h2>Дата-центр</h2>",
+   "1F 데이터 센터": "Дата-центр 1F"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1 стр. × \\2 столб."
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · подземный этаж \\1 · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "Этаж \\1: путеводитель"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "дата-центр, 3D-разрез: план этажа \\1 \\2, извлечённого из-под земли"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "Файлов: \\1 · всего строк: \\2."
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    " стр. x {df.shape[1]:\\g<1>3} столб."
+   ]
+  ]
+ },
+ "vi": {
+  "company": {
+   "hq": "Trung tâm dữ liệu ngầm Yeouido",
+   "note": "Công ty fintech hư cấu. Tầng 1 là trung tâm dữ liệu cấp phát dữ liệu, tầng hầm 1–15 là các phòng phân tích cạnh phòng máy chủ; mỗi tầng là một buổi học."
+  },
+  "floor": {
+   "00": {
+    "dept": "Trung tâm dữ liệu · Quầy hướng dẫn",
+    "branch": "Tầng 1",
+    "biz": "Trung tâm dữ liệu ở tầng 1. Xem bảng kê dữ liệu và tải dữ liệu cần dùng thẳng vào Colab. Các phòng phân tích (buổi học) ở tầng dưới, đi bằng thang máy.",
+    "rooms": {
+     "data": "Quầy bảng kê dữ liệu"
+    }
+   },
+   "08": {
+    "dept": "Phòng kiểm tra giữa kỳ",
+    "branch": "Tầng chuyển tiếp giữa Phần 1 và Phần 2",
+    "biz": "Phòng chờ cạnh hệ thống làm mát, nơi nhân viên đã đi hết tầng hầm 1–7 nghỉ ngơi trước khi xuống sâu hơn, xem tóm tắt và tự kiểm tra bằng bài tập giáo trình và bài tính nghiệp vụ."
+   },
+   "15": {
+    "dept": "Kho lõi · Kiểm tra cuối kỳ",
+    "branch": "Tầng thấp nhất của trung tâm dữ liệu",
+    "biz": "Kho máy chủ lõi ở tầng sâu nhất, nơi mọi dữ liệu hội tụ. Sau khi đi hết tầng hầm 9–14, bạn tóm tắt và kết thúc bằng câu đố tại đây."
+   }
+  },
+  "ds": [
+   "Khách hàng thẻ tín dụng: 20 cột và nhãn rời bỏ",
+   "Phí bảo hiểm theo tuổi, giới tính, BMI, con, hút thuốc, khu vực",
+   "Thông tin bảo hiểm du lịch và nhãn yêu cầu bồi thường",
+   "Lương, lịch sử mua và chi tiêu năm của khách mua sắm",
+   "9 đặc trưng website và nhãn lừa đảo (phishing)",
+   "Yêu cầu bồi thường bảo hiểm ô tô và nhãn gian lận",
+   "Giá đóng cửa hằng ngày Amazon, Domino’s, Bitcoin, Netflix",
+   "Giá đóng cửa hằng ngày Amazon, Domino’s, Google, Netflix",
+   "Dow, VIX, KOSPI, vàng, đô la và các chỉ số năm 2020",
+   "Từ điển dữ liệu khoản vay LendingClub (mô tả cột)",
+   "Dữ liệu khách hàng ngân hàng — không có dòng tên cột (để chẩn đoán chất lượng)",
+   "Tên khác nhưng là dữ liệu khách hàng ngân hàng — giống hệt tệp trên từng byte",
+   "95 chỉ số tài chính doanh nghiệp và nhãn phá sản",
+   "Câu tin tức tài chính và nhãn cảm xúc",
+   "Hai mô tả có cùng một chứng khoán không (huấn luyện)",
+   "So sánh hai mô tả chứng khoán (kiểm tra)",
+   "100 nghìn lượt chấm điểm phim (thực hành gợi ý)"
+  ],
+  "ui": {
+   "1F 데이터 센터 안내": "Hướng dẫn trung tâm dữ liệu tầng 1",
+   "1F 데이터 센터에서 엘리베이터로 내려온 데이터예요. 코드를 복사해 Colab 셀에 붙여 넣으면 바로 읽힙니다.": "Dữ liệu này đi thang máy xuống từ trung tâm dữ liệu 1F. Sao chép mã và dán vào ô Colab là đọc được ngay.",
+   "1층 데이터 센터 창구": "Quầy trung tâm dữ liệu tầng 1",
+   "3D 데이터센터 보기": "Xem trung tâm dữ liệu 3D",
+   "3D 데이터센터를 불러오지 못했습니다(인터넷 연결 · WebGL 확인). 옆 안내판으로 그대로 이동하고 데이터를 받을 수 있어요.": "Không tải được trung tâm dữ liệu 3D (kiểm tra kết nối internet · WebGL). Bạn vẫn có thể di chuyển và lấy dữ liệu qua bảng bên cạnh.",
+   "지상 1층에서 데이터를 받아, 엘리베이터로 내려가며 분석합니다. 지하 1~7층이 1부, 지하 8층 중간 점검실을 지나 지하 9~14층이 2부, 가장 깊은 지하 15층 코어 볼트에서 기말 점검을 해요. 건물의 층을 누르거나 아래에서 골라 내려가세요.": "Bạn nhận dữ liệu ở tầng 1 rồi phân tích khi đi thang máy xuống. Tầng hầm 1–7 là Phần 1; qua phòng kiểm tra giữa kỳ B8, tầng hầm 9–14 là Phần 2; kiểm tra cuối kỳ ở kho lõi B15 sâu nhất. Bấm vào tầng của tòa nhà hoặc chọn bên dưới để đi xuống.",
+   "CSV 받기": "Tải CSV",
+   "Colab 새 노트 열기 ↗": "Mở sổ tay Colab mới ↗",
+   "Colab 코드 복사": "Sao chép mã Colab",
+   "Colab으로 받기": "Tải vào Colab",
+   "Data Center Desk · 지상 1층 · 분석 부서는 아래층(B1~B15)": "Data Center Desk · Tầng 1 · Các phòng phân tích ở tầng dưới (B1–B15)",
+   "Git LFS로 올라간 대용량 파일(loan.csv, 뉴스·영화 원본)은 이 저장소에 넣지 않았어요. 실습편 #01의 묶음 내려받기나 fintech-data 원 저장소에서 받으세요.": "Các tệp lớn lưu bằng Git LFS (loan.csv, dữ liệu gốc tin tức · phim) không có trong kho này. Hãy lấy từ gói tải của Thực hành #01 hoặc kho gốc fintech-data.",
+   "데이터센터 3D 단면: 지상 1층 데이터 센터 아래로 지하 1층부터 지하 15층 코어 볼트까지, 층마다 한 부서(회차)": "trung tâm dữ liệu, mặt cắt 3D: dưới trung tâm dữ liệu tầng 1, từ tầng hầm 1 đến kho lõi B15, mỗi tầng một phòng (buổi học)",
+   "데이터센터 — 건물 안내": "trung tâm dữ liệu — hướng dẫn tòa nhà",
+   "pandas로 불러오는 코드를 복사해 Colab 셀에 붙여 넣으세요": "Sao chép mã đọc bằng pandas và dán vào ô Colab",
+   "① 새 노트 열기": "① Mở sổ tay mới",
+   "② 코드 붙여 넣기": "② Dán mã",
+   "③ 실행": "③ Chạy",
+   "▲ 바로 위가 1F": "▲ Ngay trên là 1F",
+   "▼ 여기가 최하층": "▼ Đây là tầng thấp nhất",
+   "같은 내용이라 내역서에서 뺀 사본 3개": "3 bản sao cùng nội dung đã bỏ khỏi bảng kê",
+   "건물 단면": "Mặt cắt",
+   "<b>B1·B2…</b>는 그 데이터를 쓰는 지하 층(회차), <b>실습 A~F</b>는 실습편 #01 묶음이에요. 행·열 수는 빌드할 때 파일에서 직접 셉니다.": "<b>B1·B2…</b> là các tầng hầm (buổi học) dùng dữ liệu đó, <b>Thực hành A–F</b> là các gói của Thực hành #01. Số dòng · cột được đếm trực tiếp từ tệp khi build.",
+   "의 공개 데이터를 이 저장소 <code>data/</code>로 복사했어요.": ": dữ liệu công khai được sao chép vào thư mục <code>data/</code> của kho này.",
+   "닫기": "Đóng",
+   "데이터 내역서 · 층 안내 보기": "Xem bảng kê dữ liệu · hướng dẫn tầng",
+   "데이터 센터(목차)로 올라가기": "Lên trung tâm dữ liệu (mục lục)",
+   "데이터센터를 여는 중…": "Đang mở trung tâm dữ liệu…",
+   "드래그로 돌려 보고 지하 층을 누르면 안내 카드가 열려요": "Kéo để xoay, bấm vào tầng hầm để mở thẻ hướng dẫn",
+   "방을 누르면 그 자리로 내려갑니다 · 드래그로 돌려 보기": "Bấm vào phòng để đến đó · kéo để xoay",
+   "복사 실패 — 직접 선택": "Sao chép thất bại — hãy tự chọn",
+   "복사됨 ✓": "Đã sao chép ✓",
+   "셀 왼쪽 ▶ 또는 Shift+Enter. 파일을 내려받아 올릴 필요 없이 이 저장소에서 바로 읽어 옵니다.": "Bấm ▶ bên trái ô hoặc Shift+Enter. Không cần tải tệp về rồi tải lên — dữ liệu được đọc thẳng từ kho này.",
+   "\">실습 ": "\">Thực hành ",
+   "title=\"실습편 #01 묶음\"": "title=\"Gói Thực hành #01\"",
+   "실제 데이터로 처음부터 끝까지 해 보는 <a href=\"hands_on_01.html\">실습편 #01</a>(A~F 여섯 묶음)의 노트북도 그 쪽에서 Colab으로 열 수 있어요.": "Sổ tay của <a href=\"hands_on_01.html\">Thực hành #01</a> (sáu gói A–F), nơi làm với dữ liệu thật từ đầu đến cuối, cũng có thể mở bằng Colab từ trang đó.",
+   "아래 코드를 복사해 첫 셀에 붙여 넣으면 실습 데이터 전부가 표(DataFrame)로 들어옵니다. 하나만 필요하면 「데이터 내역서」에서 그 파일의 코드만 복사하세요.": "Sao chép mã dưới đây và dán vào ô đầu tiên, toàn bộ dữ liệu thực hành sẽ được nạp thành bảng (DataFrame). Nếu chỉ cần một tệp, hãy sao chép mã của tệp đó trong «Bảng kê dữ liệu».",
+   "아래층 안내": "Các tầng dưới",
+   "앞 층들에서 쓴 데이터는 <a href=\"index.html#tower\">1F 데이터 센터</a>의 데이터 내역서에서 모두 받을 수 있어요.": "Dữ liệu dùng ở các tầng trước đều lấy được từ bảng kê của <a href=\"index.html#tower\">trung tâm dữ liệu 1F</a>.",
+   "엘리베이터 — 층 이동": "Thang máy — chuyển tầng",
+   "엘리베이터에서 내리면 안내 데스크(3줄 요약)부터 들러요. 걷는 사람 표시가 둘러보는 순서를 따라 움직입니다.": "Ra khỏi thang máy, hãy ghé quầy hướng dẫn (tóm tắt 3 dòng) trước. Hình người đi bộ di chuyển theo thứ tự tham quan.",
+   "이 층 둘러보는 순서": "Thứ tự tham quan tầng này",
+   "이 층 평면 보기": "Xem mặt bằng tầng này",
+   "이 층 평면": "Mặt bằng tầng",
+   "이 층에서 쓰는 데이터": "Dữ liệu dùng ở tầng này",
+   "이 층으로 내려가기": "Xuống tầng này",
+   "이 층으로 올라가기": "Lên tầng này",
+   "이 회차 노트북 Colab에서 열기 ↗": "Mở sổ tay buổi này trong Colab ↗",
+   "자동 회전": "Tự xoay",
+   "전체 코드 복사": "Sao chép toàn bộ mã",
+   "지금 계신 곳 · 이 목차 쪽": "Bạn đang ở đây · trang mục lục này",
+   "지금 계신 층입니다.": "Bạn đang ở tầng này.",
+   "'데이터 센터' : f.dept": "'Trung tâm dữ liệu' : f.dept",
+   "const where = key === '00' ? '지상 1층' : `지하 ${esc(f.label.slice(1))}층`;": "const where = key === '00' ? 'Tầng 1' : `Tầng hầm ${esc(f.label.slice(1))}`;",
+   "지표면 · 여기부터 지하": "Mặt đất · bên dưới là tầng hầm",
+   "층을 누르면 안내 카드가 열려요 · 「이 층 평면」으로 돌아가기": "Bấm vào tầng để mở thẻ hướng dẫn · quay lại bằng «Mặt bằng tầng»",
+   "코드 복사": "Sao chép mã",
+   "회차 노트북을 Colab에서 바로 열기": "Mở sổ tay các buổi trong Colab",
+   " 노트북 ↗": " · sổ tay ↗",
+   "# 핀데이터 데이터센터 1F — 실습 데이터 한꺼번에 받기 (Colab 셀에 붙여 넣고 실행)": "# Trung tâm dữ liệu FinData 1F — tải toàn bộ dữ liệu thực hành (dán vào ô Colab rồi chạy)",
+   "데이터 내역서": "Bảng kê dữ liệu",
+   "데이터 센터 · 안내 데스크": "Trung tâm dữ liệu · Quầy hướng dẫn",
+   "<h2>데이터 센터</h2>": "<h2>Trung tâm dữ liệu</h2>",
+   "1F 데이터 센터": "Trung tâm dữ liệu 1F"
+  },
+  "re": [
+   [
+    "([\\d,]+)행 × (\\d+)열",
+    "\\1 dòng × \\2 cột"
+   ],
+   [
+    " · 지하 (\\d+)층 · ",
+    " · Tầng hầm \\1 · "
+   ],
+   [
+    "(B\\d+) 층 안내",
+    "Hướng dẫn tầng \\1"
+   ],
+   [
+    "데이터센터 3D 단면에서 (B\\d+) (.+?)을\\(를\\) 땅속에서 꺼내 보여 주는 층 평면",
+    "trung tâm dữ liệu, mặt cắt 3D: mặt bằng \\1 \\2 kéo ra khỏi lòng đất"
+   ],
+   [
+    "파일 (\\d+)개 · 모두 ([\\d,]+)행\\.",
+    "\\1 tệp · tổng \\2 dòng."
+   ],
+   [
+    "행 x \\{df\\.shape\\[1\\]:(&gt;|>)3\\}열",
+    " dòng x {df.shape[1]:\\g<1>3} cột"
+   ]
+  ]
+ }
+}
