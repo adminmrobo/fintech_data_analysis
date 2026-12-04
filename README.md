@@ -171,6 +171,14 @@ python3 build/make_guide.py          # docs/INSTRUCTOR_GUIDE.md
 python3 hands_on/h01_build.py ..     # 실제로 해보는 데이터 분석편 #01 (hands_on_01.html)
 ```
 
+### 자매 사이트 연결 (기계학습 프로젝트 AI 소프트웨어 연구소)
+
+빌드한 뒤 한 번 더 돌리면 한국어 회차 쪽과 목차에 「연결된 강의」 블록이 들어갑니다. 두 사이트는 `data/` 폴더의 파일을 함께 씁니다(https://adminmrobo.github.io/ml_project_lab/ 의 층마다 「여기서 다룬 데이터」 코너가 이 저장소 데이터를 바로 읽음).
+
+```bash
+python3 src/build/add_mlproj.py      # 몇 번 돌려도 블록 하나만 남음 (<!--mlproj:start--> … <!--mlproj:end-->)
+```
+
 ### 표지 그림 넣기
 
 Genspark에서 받은 그림을 저장소 루트 `incoming/` 폴더에 `cover_00.png` ~ `cover_15.png` 이름으로 넣고:
